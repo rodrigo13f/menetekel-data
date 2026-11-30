@@ -1000,11 +1000,11 @@
                 "en": "Global mean sea level",
                 "es": "Nivel medio del mar"
               },
-              "nota": 7.0,
+              "nota": 7.1,
               "nota_texto": {
-                "pt": "7,0",
-                "en": "7.0",
-                "es": "7,0"
+                "pt": "7,1",
+                "en": "7.1",
+                "es": "7,1"
               },
               "peso_texto": {
                 "pt": "8%",
@@ -1017,9 +1017,9 @@
                 "es": "el nivel de 1880"
               },
               "fonte": {
-                "pt": "NOAA (satélites)",
-                "en": "NOAA (satellites)",
-                "es": "NOAA (satélites)"
+                "pt": "NASA e NOAA (satélites)",
+                "en": "NASA and NOAA (satellites)",
+                "es": "NASA y NOAA (satélites)"
               }
             },
             {

@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-30",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2026-11-30",
+      "selos_antes": 4.01,
+      "selos_depois": 4.02,
+      "ano_setimo_selo_antes": 2063,
+      "ano_setimo_selo_depois": 2063,
+      "tendencia_antes": 0.115,
+      "tendencia_depois": 0.117,
+      "itens": [
+        {
+          "indicador": "morte.ambiente.mar",
+          "novos_periodos": 21,
+          "ultimo_periodo": "2026-11-01",
+          "correcoes": 386,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": 0.01
+    },
     {
       "tipo": "metodologia",
       "data": "2026-11-27",
@@ -12,6 +32,26 @@
       "ano_setimo_selo_antes": 2063,
       "ano_setimo_selo_depois": 2063,
       "itens": []
+    },
+    {
+      "tipo": "dados",
+      "data": "2026-11-26",
+      "selos_antes": 3.9,
+      "selos_depois": 3.9,
+      "ano_setimo_selo_antes": 2066,
+      "ano_setimo_selo_depois": 2063,
+      "tendencia_antes": 0.113,
+      "tendencia_depois": 0.121,
+      "itens": [
+        {
+          "indicador": "conquista.compute",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 10,
+          "cavaleiro": "conquista"
+        }
+      ],
+      "delta_selos": 0.0
     },
     {
       "tipo": "dados",
@@ -62,6 +102,13 @@
       "tendencia_antes": 0.131,
       "tendencia_depois": 0.137,
       "itens": [
+        {
+          "indicador": "conquista.cves",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 1,
+          "cavaleiro": "conquista"
+        },
         {
           "indicador": "morte.ambiente.temperatura",
           "novos_periodos": 1,

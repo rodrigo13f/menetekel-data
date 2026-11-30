@@ -1,13 +1,13 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.2.0",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-30",
   "ano": 2026,
-  "selos": 4.01,
+  "selos": 4.02,
   "selo_atual": 5,
-  "fracao_selo_atual": 0.01,
+  "fracao_selo_atual": 0.02,
   "total": 5.74,
-  "tendencia_pontos_ano": 0.115,
+  "tendencia_pontos_ano": 0.117,
   "situacao": "piora",
   "ano_setimo_selo": 2063,
   "momento_historico": {
@@ -25,8 +25,8 @@
     "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy está en el peor nivel de la serie. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
   },
   "ritmo": {
-    "tendencia_pontos_ano": 0.115,
-    "anos_por_selo": 12.4,
+    "tendencia_pontos_ano": 0.117,
+    "anos_por_selo": 12.2,
     "comparacao_desde": 2025,
     "frase": {
       "pt": "No ritmo atual, um novo selo se rompe a cada 12 anos.",
@@ -39,7 +39,7 @@
       "id": "atual",
       "de": 2022,
       "ate": 2026,
-      "tendencia_pontos_ano": 0.115,
+      "tendencia_pontos_ano": 0.117,
       "situacao": "piora",
       "ano_setimo_selo": 2063,
       "ritmo": {
@@ -195,8 +195,8 @@
       ]
     },
     "morte": {
-      "nota": 6.57,
-      "cobertura": 0.43,
+      "nota": 6.58,
+      "cobertura": 0.57,
       "nome": {
         "pt": "Morte",
         "en": "Death",
@@ -736,15 +736,20 @@
       "estimado": false,
       "ultimo_dado": "2026-01-01",
       "ultimo_dado_texto": {
-        "pt": "2026",
-        "en": "2026",
-        "es": "2026"
+        "pt": "meados de 2026",
+        "en": "mid-2026",
+        "es": "mediados de 2026"
       },
       "valor": 118900779.0,
       "valor_formatado": {
         "pt": "119 milhões de pessoas",
         "en": "119 million people",
         "es": "119 millones de personas"
+      },
+      "valor_parcial": {
+        "pt": "situação em junho de 2026 (relatório semestral); o número do ano fechado sai em junho de 2027",
+        "en": "situation in June 2026 (mid-year report); the full-year figure comes out in June 2027",
+        "es": "situación en junio de 2026 (informe semestral); la cifra del año completo sale en junio de 2027"
       },
       "etiquetas": [
         "meta"
@@ -1091,34 +1096,38 @@
       "id": "morte.ambiente.mar",
       "cavaleiro": "morte",
       "subindice": "ambiente",
-      "nome": "Nível médio global do mar medido por satélite, média mensal sem o ciclo das estações (mm, relativo à média 1993–2008)",
-      "fonte": "NOAA Laboratory for Satellite Altimetry (TOPEX/Poseidon, Jason-1/2/3, Sentinel-6MF)",
-      "fonte_url": "https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/",
+      "nome": "Nível médio global do mar medido por satélite, média mensal (mm, relativo à média 1993–2008)",
+      "fonte": "NASA-SSH (PO.DAAC); reserva NOAA Laboratory for Satellite Altimetry",
+      "fonte_url": "https://podaac.jpl.nasa.gov/dataset/NASA_SSH_GMSL_INDICATOR",
       "nome_curto": {
         "pt": "Nível médio do mar",
         "en": "Global mean sea level",
         "es": "Nivel medio del mar"
       },
-      "licenca": "Uso livre com crédito (\"Altimetry data are provided by NOAA Laboratory for Satellite Altimetry.\")",
+      "licenca": "Domínio público (governo dos EUA); NOAA LSA com crédito",
       "peso": 0.5,
       "informativo": false,
-      "nota": 6.99,
-      "estimado": true,
-      "ultimo_dado": "2025-02-01",
+      "nota": 7.12,
+      "estimado": false,
+      "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
-        "pt": "fevereiro de 2025",
-        "en": "February 2025",
-        "es": "febrero de 2025"
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
       },
-      "valor": 79.566751,
+      "valor": 84.701332,
       "valor_formatado": {
-        "pt": "80 mm acima da média 1993–2008",
-        "en": "80 mm above the 1993–2008 average",
-        "es": "80 mm sobre el promedio 1993–2008"
+        "pt": "85 mm acima da média 1993–2008",
+        "en": "85 mm above the 1993–2008 average",
+        "es": "85 mm sobre el promedio 1993–2008"
+      },
+      "valor_parcial": {
+        "pt": "média de jan a nov",
+        "en": "average from Jan to Nov",
+        "es": "promedio de ene a nov"
       },
       "etiquetas": [
         "meio_peso",
-        "estimado",
         "regra"
       ],
       "peso_no_cavaleiro": 0.083,
@@ -1417,14 +1426,14 @@
     },
     "historica": {
       "titulo": {
-        "pt": "Comparado a 1990–2025",
-        "en": "Compared with 1990–2025",
-        "es": "Comparado con 1990–2025"
+        "pt": "Comparado ao próprio histórico",
+        "en": "Compared with its own record",
+        "es": "Comparado con su propio historial"
       },
       "texto": {
-        "pt": "Aqui não existe um zero que faça sentido. O 0 é o melhor nível registrado desde 1990, e o 10 fica um pouco além do pior. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-        "en": "There is no meaningful zero here. 0 is the best level recorded since 1990, and 10 sits a little beyond the worst. A low score means the best we have been, not a solved problem.",
-        "es": "Aquí no existe un cero con sentido. El 0 es el mejor nivel registrado desde 1990, y el 10 queda un poco más allá del peor. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+        "pt": "Aqui não existe um zero que faça sentido. O 0 é o melhor nível registrado na série (desde 1990, ou desde o início dela, quando é mais curta), e o 10 fica um pouco além do pior. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+        "en": "There is no meaningful zero here. 0 is the best level on record in the series (since 1990, or since it began, when it is shorter), and 10 sits a little beyond the worst. A low score means the best we have been, not a solved problem.",
+        "es": "Aquí no existe un cero con sentido. El 0 es el mejor nivel registrado en la serie (desde 1990, o desde su inicio, cuando es más corta), y el 10 queda un poco más allá del peor. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
       }
     },
     "limite": {

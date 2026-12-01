@@ -1,0 +1,151 @@
+{
+  "titulo": {
+    "pt": "Sobre",
+    "en": "About",
+    "es": "Acerca de"
+  },
+  "subtitulo": {
+    "pt": "Quem faz o Mene Tekel, por que ele existe e como conferir tudo.",
+    "en": "Who makes Mene Tekel, why it exists and how to check everything.",
+    "es": "Quién hace Mene Tekel, por qué existe y cómo verificarlo todo."
+  },
+  "secoes": [
+    {
+      "id": "por_que",
+      "titulo": {
+        "pt": "Por que existe",
+        "en": "Why it exists",
+        "es": "Por qué existe"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Os grandes riscos do mundo (guerras, fome, doenças, clima e tecnologia) costumam aparecer separados, cada um no seu relatório. O Mene Tekel junta tudo num só lugar e numa escala que qualquer pessoa entende, como um aviso dado a tempo. A história do nome e o que os dados contam hoje estão em [A leitura](/leitura).",
+            "en": "The world's great risks (war, hunger, disease, climate and technology) usually show up separately, each in its own report. Mene Tekel brings them together in one place and on a scale anyone can understand, as a warning given in time. The story of the name and what the data say today are in [The reading](/leitura).",
+            "es": "Los grandes riesgos del mundo (guerras, hambre, enfermedades, clima y tecnología) suelen aparecer por separado, cada uno en su informe. Mene Tekel los reúne en un solo lugar y en una escala que cualquiera entiende, como un aviso dado a tiempo. La historia del nombre y lo que los datos cuentan hoy están en [La lectura](/leitura)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "titulo": {
+        "pt": "Princípios",
+        "en": "Principles",
+        "es": "Principios"
+      },
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "pt": "**Dados oficiais e abertos.** Só usamos fontes públicas (ONU, Banco Mundial, OMS, NASA e outras). Cada número, cada conta e cada mudança de versão é publicado e pode ser conferido: veja [Como calculamos](/calculo) e [Dados](/dados).",
+              "en": "**Official, open data.** We only use public sources (UN, World Bank, WHO, NASA and others). Every number, every calculation and every version change is published and can be checked: see [How we calculate](/calculo) and [Data](/dados).",
+              "es": "**Datos oficiales y abiertos.** Solo usamos fuentes públicas (ONU, Banco Mundial, OMS, NASA y otras). Cada número, cada cuenta y cada cambio de versión se publica y puede verificarse: vea [Cómo calculamos](/calculo) y [Datos](/dados)."
+            },
+            {
+              "pt": "**Metáfora, não profecia.** As imagens do Apocalipse são uma referência cultural. Tradições cristãs e judaicas leem esses textos de formas diferentes; o Mene Tekel não adota nenhuma delas e não faz previsões religiosas.",
+              "en": "**Metaphor, not prophecy.** The images of Revelation are a cultural reference. Christian and Jewish traditions read these texts in different ways; Mene Tekel adopts none of them and makes no religious predictions.",
+              "es": "**Metáfora, no profecía.** Las imágenes del Apocalipsis son una referencia cultural. Las tradiciones cristianas y judías leen estos textos de formas distintas; Mene Tekel no adopta ninguna de ellas y no hace predicciones religiosas."
+            },
+            {
+              "pt": "**O \"fim\" é o colapso, não a extinção.** O índice mede o risco de colapso da civilização como a conhecemos. No próprio Apocalipse, depois das catástrofes vem a renovação.",
+              "en": "**The \"end\" means collapse, not extinction.** The index measures the risk of collapse of civilization as we know it. In Revelation itself, renewal comes after the catastrophes.",
+              "es": "**El \"fin\" es el colapso, no la extinción.** El índice mide el riesgo de colapso de la civilización tal como la conocemos. En el propio Apocalipsis, después de las catástrofes viene la renovación."
+            },
+            {
+              "pt": "**Um aviso igual para todos.** Não há \"escolhidos\".",
+              "en": "**The same warning for everyone.** There are no \"chosen ones\".",
+              "es": "**Un aviso igual para todos.** No hay \"elegidos\"."
+            },
+            {
+              "pt": "**Independente.** O projeto é gratuito, sem anúncios e sem ligação com governos, partidos ou igrejas.",
+              "en": "**Independent.** The project is free, has no ads and no ties to governments, parties or churches.",
+              "es": "**Independiente.** El proyecto es gratuito, sin anuncios y sin vínculos con gobiernos, partidos ni iglesias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quem_faz",
+      "titulo": {
+        "pt": "Quem faz",
+        "en": "Who makes it",
+        "es": "Quién lo hace"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "O Mene Tekel é um ensaio de análise de dados da [EForce](https://eforce.ia.br), empresa de inteligência artificial e automação. A coleta, as contas e a publicação são automáticas e rodam todos os dias.",
+            "en": "Mene Tekel is a data analysis project by [EForce](https://eforce.ia.br), an artificial intelligence and automation company. Collection, calculation and publication are automatic and run every day.",
+            "es": "Mene Tekel es un ensayo de análisis de datos de [EForce](https://eforce.ia.br), empresa de inteligencia artificial y automatización. La recolección, las cuentas y la publicación son automáticas y se ejecutan todos los días."
+          }
+        }
+      ]
+    },
+    {
+      "id": "creditos",
+      "titulo": {
+        "pt": "Créditos",
+        "en": "Credits",
+        "es": "Créditos"
+      },
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "pt": "**Dados:** ACNUR, UNRWA e IDMC; Banco Mundial; OMS e UNICEF; FAO; NASA e NOAA; V-Dem; UCDP; SIPRI; IUCN; NVD e CISA; Epoch AI e AI Incident Database, além do Our World in Data como intermediário de várias séries.",
+              "en": "**Data:** UNHCR, UNRWA and IDMC; World Bank; WHO and UNICEF; FAO; NASA and NOAA; V-Dem; UCDP; SIPRI; IUCN; NVD and CISA; Epoch AI and AI Incident Database, plus Our World in Data as the intermediary for several series.",
+              "es": "**Datos:** ACNUR, UNRWA e IDMC; Banco Mundial; OMS y UNICEF; FAO; NASA y NOAA; V-Dem; UCDP; SIPRI; UICN; NVD y CISA; Epoch AI y AI Incident Database, además de Our World in Data como intermediario de varias series."
+            },
+            {
+              "pt": "**Imagens:** gravura de Albrecht Dürer, *Os Quatro Cavaleiros do Apocalipse* (1498), da National Gallery of Art, em domínio público; ilustrações dos cavaleiros geradas com IA, inspiradas em Dürer.",
+              "en": "**Images:** engraving by Albrecht Dürer, *The Four Horsemen of the Apocalypse* (1498), National Gallery of Art, public domain; horsemen illustrations AI-generated, inspired by Dürer.",
+              "es": "**Imágenes:** grabado de Alberto Durero, *Los cuatro jinetes del Apocalipsis* (1498), National Gallery of Art, dominio público; ilustraciones de los jinetes generadas con IA, inspiradas en Durero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citar",
+      "titulo": {
+        "pt": "Como citar e licença",
+        "en": "How to cite and license",
+        "es": "Cómo citar y licencia"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "\"Mene Tekel (menetekel.eforce.ia.br), com dados das fontes oficiais listadas.\" Os dados do Mene Tekel estão sob a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR); os valores brutos seguem a licença de cada fonte.",
+            "en": "\"Mene Tekel (menetekel.eforce.ia.br), with data from the official sources listed.\" Mene Tekel's data are under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license; raw values follow each source's license.",
+            "es": "\"Mene Tekel (menetekel.eforce.ia.br), con datos de las fuentes oficiales listadas.\" Los datos de Mene Tekel están bajo la licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es); los valores brutos siguen la licencia de cada fuente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "contato",
+      "titulo": {
+        "pt": "Contato",
+        "en": "Contact",
+        "es": "Contacto"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "[contato@eforce.ia.br](mailto:contato@eforce.ia.br)",
+            "en": "[contato@eforce.ia.br](mailto:contato@eforce.ia.br)",
+            "es": "[contato@eforce.ia.br](mailto:contato@eforce.ia.br)"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,18 @@
   "atualizado_em": "2026-12-01",
   "eventos": [
     {
+      "tipo": "metodologia",
+      "data": "2026-12-01",
+      "versao_antes": "1.2.0",
+      "versao_depois": "1.3.0",
+      "selos_antes": 4.02,
+      "selos_depois": 4.11,
+      "delta_selos": 0.09,
+      "ano_setimo_selo_antes": 2061,
+      "ano_setimo_selo_depois": 2054,
+      "itens": []
+    },
+    {
       "tipo": "dados",
       "data": "2026-12-01",
       "selos_antes": 4.02,

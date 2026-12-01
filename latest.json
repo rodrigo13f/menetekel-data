@@ -1,23 +1,23 @@
 {
   "projeto": "Mene Tekel",
-  "versao_metodologia": "1.2.0",
+  "versao_metodologia": "1.3.0",
   "atualizado_em": "2026-12-01",
   "ano": 2026,
-  "selos": 4.02,
+  "selos": 4.11,
   "selo_atual": 5,
-  "fracao_selo_atual": 0.02,
-  "total": 5.75,
-  "tendencia_pontos_ano": 0.122,
+  "fracao_selo_atual": 0.11,
+  "total": 5.87,
+  "tendencia_pontos_ano": 0.149,
   "situacao": "piora",
-  "ano_setimo_selo": 2061,
+  "ano_setimo_selo": 2054,
   "momento_historico": {
     "tipo": "desde_inicio",
     "ano": 1990
   },
   "selos_texto": {
-    "pt": "4,02",
-    "en": "4.02",
-    "es": "4,02"
+    "pt": "4,11",
+    "en": "4.11",
+    "es": "4,11"
   },
   "apresentacao": {
     "pt": "No livro do Apocalipse, um rolo está fechado com sete selos. Ao abrir os quatro primeiros, saem quatro cavaleiros: Conquista, Guerra, Fome e Morte (Ap 6). Aqui, essa imagem é uma metáfora: os selos medem, com dados oficiais, o quanto o mundo se aproxima do colapso. Não é profecia.",
@@ -25,14 +25,14 @@
     "es": "En el libro del Apocalipsis, un rollo está cerrado con siete sellos. Al abrir los cuatro primeros, salen cuatro jinetes: Conquista, Guerra, Hambre y Muerte (Ap 6). Aquí esa imagen es una metáfora: los sellos miden, con datos oficiales, cuánto se acerca el mundo al colapso. No es una profecía."
   },
   "em_poucas_palavras": {
-    "pt": "O Mene Tekel reúne 21 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 12 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel brings together 21 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 12 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel reúne 21 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 12 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel reúne 22 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 10 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel brings together 22 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 10 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel reúne 22 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 10 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "em_poucas_palavras_curto": {
-    "pt": "O Mene Tekel mede o risco global com 21 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 12 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel measures global risk with 21 official indicators. At the current pace, a new seal breaks every 12 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel mide el riesgo global con 21 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 12 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel mede o risco global com 22 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 10 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel measures global risk with 22 official indicators. At the current pace, a new seal breaks every 10 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel mide el riesgo global con 22 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 10 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "resumo": {
     "pt": "O mundo melhorou de 1990 a 2013 e piora desde então: hoje está no pior nível da série. Quem mais pesa é a Conquista: inteligência artificial, cibersegurança e o recuo da democracia. Mas não está escrito: se o mundo voltasse ao ritmo de 1990–1999, os selos começariam a se fechar.",
@@ -40,13 +40,13 @@
     "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy está en el peor nivel de la serie. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
   },
   "ritmo": {
-    "tendencia_pontos_ano": 0.122,
-    "anos_por_selo": 11.7,
+    "tendencia_pontos_ano": 0.149,
+    "anos_por_selo": 9.6,
     "comparacao_desde": 2024,
     "frase": {
-      "pt": "No ritmo atual, um novo selo se rompe a cada 12 anos.",
-      "en": "At the current pace, a new seal breaks every 12 years.",
-      "es": "Al ritmo actual, un nuevo sello se rompe cada 12 años."
+      "pt": "No ritmo atual, um novo selo se rompe a cada 10 anos.",
+      "en": "At the current pace, a new seal breaks every 10 years.",
+      "es": "Al ritmo actual, un nuevo sello se rompe cada 10 años."
     }
   },
   "cenarios": [
@@ -54,13 +54,13 @@
       "id": "atual",
       "de": 2022,
       "ate": 2026,
-      "tendencia_pontos_ano": 0.122,
+      "tendencia_pontos_ano": 0.149,
       "situacao": "piora",
-      "ano_setimo_selo": 2061,
+      "ano_setimo_selo": 2054,
       "ritmo": {
-        "pt": "um novo selo se rompe a cada 12 anos",
-        "en": "a new seal breaks every 12 years",
-        "es": "un nuevo sello se rompe cada 12 años"
+        "pt": "um novo selo se rompe a cada 10 anos",
+        "en": "a new seal breaks every 10 years",
+        "es": "un nuevo sello se rompe cada 10 años"
       },
       "titulo": {
         "pt": "Ritmo atual (2022–2026)",
@@ -77,13 +77,13 @@
       "id": "decada_2010",
       "de": 2010,
       "ate": 2019,
-      "tendencia_pontos_ano": 0.049,
+      "tendencia_pontos_ano": 0.046,
       "situacao": "piora",
-      "ano_setimo_selo": 2114,
+      "ano_setimo_selo": 2116,
       "ritmo": {
-        "pt": "um novo selo se rompe a cada 29 anos",
-        "en": "a new seal breaks every 29 years",
-        "es": "un nuevo sello se rompe cada 29 años"
+        "pt": "um novo selo se rompe a cada 31 anos",
+        "en": "a new seal breaks every 31 years",
+        "es": "un nuevo sello se rompe cada 31 años"
       },
       "titulo": {
         "pt": "Se voltarmos ao ritmo de 2010–2019",
@@ -100,7 +100,7 @@
       "id": "decada_1990",
       "de": 1990,
       "ate": 1999,
-      "tendencia_pontos_ano": -0.095,
+      "tendencia_pontos_ano": -0.093,
       "situacao": "melhora",
       "ano_setimo_selo": null,
       "ritmo": {
@@ -122,8 +122,8 @@
   ],
   "cavaleiros": {
     "conquista": {
-      "nota": 8.63,
-      "cobertura": 0.5,
+      "nota": 8.7,
+      "cobertura": 0.33,
       "nome": {
         "pt": "Conquista",
         "en": "Conquest",
@@ -135,9 +135,9 @@
         "es": "Inteligencia artificial, ciberseguridad y el retroceso de la democracia."
       },
       "descricao": {
-        "pt": "O cavaleiro branco \"saiu vencendo, e para vencer\". Aqui ele representa o poder que se concentra e escapa ao controle. Medimos a fronteira da IA (a maior computação já usada para treinar um modelo), os incidentes em que sistemas de IA causaram ou quase causaram dano, as vulnerabilidades de software registradas e a qualidade da democracia liberal no mundo. A nota é a média ponderada desses indicadores. Incidentes e vulnerabilidades contam pela metade, porque crescem também com o próprio registro. Falhas já exploradas em ataques reais (catálogo KEV da CISA) aparecem só como informação: a série começa em 2022.",
-        "en": "The white rider \"went forth conquering, and to conquer\". Here he stands for power that concentrates and slips out of control. We measure the AI frontier (the largest compute ever used to train a model), incidents in which AI systems caused or nearly caused harm, recorded software vulnerabilities and the quality of liberal democracy worldwide. The score is the weighted average of these indicators. Incidents and vulnerabilities count half, because they also grow with reporting itself. Flaws already exploited in real attacks (CISA's KEV catalog) are shown for information only: the series starts in 2022.",
-        "es": "El jinete blanco \"salió victorioso, y para vencer\". Aquí representa el poder que se concentra y escapa al control. Medimos la frontera de la IA (la mayor computación usada para entrenar un modelo), los incidentes en que sistemas de IA causaron o casi causaron daño, las vulnerabilidades de software registradas y la calidad de la democracia liberal en el mundo. La nota es el promedio ponderado de estos indicadores. Incidentes y vulnerabilidades cuentan la mitad, porque también crecen con el propio registro. Las fallas ya explotadas en ataques reales (catálogo KEV de la CISA) se muestran solo como información: la serie empieza en 2022."
+        "pt": "O cavaleiro branco \"saiu vencendo, e para vencer\". Aqui ele representa o poder que se concentra e escapa ao controle. Medimos a qualidade da democracia liberal no mundo, os incidentes em que sistemas de IA causaram ou quase causaram dano e as vulnerabilidades de software registradas. A nota é meio a meio: metade democracia, metade risco digital (incidentes e vulnerabilidades, que também crescem com o próprio registro). Aparecem só como informação a fronteira da IA (a maior computação já usada para treinar um modelo), que mede capacidade e não dano, e as falhas já exploradas em ataques reais (catálogo KEV da CISA), cuja série começa em 2022.",
+        "en": "The white rider \"went forth conquering, and to conquer\". Here he stands for power that concentrates and slips out of control. We measure the quality of liberal democracy worldwide, incidents in which AI systems caused or nearly caused harm and recorded software vulnerabilities. The score is half and half: half democracy, half digital risk (incidents and vulnerabilities, which also grow with reporting itself). Shown for information only: the AI frontier (the largest compute ever used to train a model), which measures capability rather than harm, and flaws already exploited in real attacks (CISA's KEV catalog), whose series starts in 2022.",
+        "es": "El jinete blanco \"salió victorioso, y para vencer\". Aquí representa el poder que se concentra y escapa al control. Medimos la calidad de la democracia liberal en el mundo, los incidentes en que sistemas de IA causaron o casi causaron daño y las vulnerabilidades de software registradas. La nota es mitad y mitad: mitad democracia, mitad riesgo digital (incidentes y vulnerabilidades, que también crecen con el propio registro). Se muestran solo como información la frontera de la IA (la mayor computación usada para entrenar un modelo), que mide capacidad y no daño, y las fallas ya explotadas en ataques reales (catálogo KEV de la CISA), cuya serie empieza en 2022."
       },
       "mais_pesa": {
         "indicador": "conquista.democracia",
@@ -182,35 +182,36 @@
       ]
     },
     "fome": {
-      "nota": 4.12,
-      "cobertura": 0.33,
+      "nota": 4.8,
+      "cobertura": 0.25,
       "nome": {
         "pt": "Fome",
         "en": "Famine",
         "es": "Hambre"
       },
       "descricao_curta": {
-        "pt": "Fome, pobreza extrema e o preço dos alimentos.",
-        "en": "Hunger, extreme poverty and food prices.",
-        "es": "Hambre, pobreza extrema y el precio de los alimentos."
+        "pt": "Fome crônica, crises alimentares agudas, pobreza extrema e o preço dos alimentos.",
+        "en": "Chronic hunger, acute food crises, extreme poverty and food prices.",
+        "es": "Hambre crónica, crisis alimentarias agudas, pobreza extrema y el precio de los alimentos."
       },
       "descricao": {
-        "pt": "O cavaleiro preto traz a balança: \"uma medida de trigo por um dinheiro\". Medimos a parcela da população subnutrida (FAO), a pobreza extrema (Banco Mundial) e o preço real dos alimentos no mundo (índice da FAO, descontada a inflação). A nota é a média dos três: fome crônica, pobreza e choques de preço.",
-        "en": "The black rider holds the balances: \"a measure of wheat for a penny\". We measure the share of people who are undernourished (FAO), extreme poverty (World Bank) and the real price of food worldwide (FAO index, adjusted for inflation). The score is the average of the three: chronic hunger, poverty and price shocks.",
-        "es": "El jinete negro trae la balanza: \"un cheniz de trigo por un denario\". Medimos la parte de la población subalimentada (FAO), la pobreza extrema (Banco Mundial) y el precio real de los alimentos en el mundo (índice de la FAO, descontada la inflación). La nota es el promedio de los tres: hambre crónica, pobreza y choques de precios."
+        "pt": "O cavaleiro preto traz a balança: \"uma medida de trigo por um dinheiro\". Medimos a parcela da população subnutrida (FAO), as pessoas em crise alimentar aguda nos países com crises (Relatório Global sobre Crises Alimentares), a pobreza extrema (Banco Mundial) e o preço real dos alimentos no mundo (índice da FAO, descontada a inflação). A nota é a média ponderada: a crise aguda conta pela metade, porque a série começa em 2016 e os países analisados mudam a cada ano.",
+        "en": "The black rider holds the balances: \"a measure of wheat for a penny\". We measure the share of people who are undernourished (FAO), people in acute food crisis in countries with food crises (Global Report on Food Crises), extreme poverty (World Bank) and the real price of food worldwide (FAO index, adjusted for inflation). The score is the weighted average: the acute crisis counts half, because the series starts in 2016 and the countries analysed change every year.",
+        "es": "El jinete negro trae la balanza: \"un cheniz de trigo por un denario\". Medimos la parte de la población subalimentada (FAO), las personas en crisis alimentaria aguda en los países con crisis (Informe Mundial sobre las Crisis Alimentarias), la pobreza extrema (Banco Mundial) y el precio real de los alimentos en el mundo (índice de la FAO, descontada la inflación). La nota es el promedio ponderado: la crisis aguda cuenta la mitad, porque la serie empieza en 2016 y los países analizados cambian cada año."
       },
       "mais_pesa": {
         "indicador": "fome.fpi",
         "nota": 6.47
       },
       "indicadores": [
+        "fome.crise_aguda",
         "fome.fpi",
         "fome.pobreza",
         "fome.subnutricao"
       ]
     },
     "morte": {
-      "nota": 6.58,
+      "nota": 6.33,
       "cobertura": 0.57,
       "nome": {
         "pt": "Morte",
@@ -257,8 +258,8 @@
         "es": "Frontera de la IA (cómputo de entrenamiento)"
       },
       "licenca": "CC-BY 4.0",
-      "peso": 0.5,
-      "informativo": false,
+      "peso": 0.0,
+      "informativo": true,
       "nota": 8.36,
       "estimado": false,
       "ultimo_dado": "2026-01-01",
@@ -274,11 +275,11 @@
         "es": "940 mil millones de petaFLOP"
       },
       "etiquetas": [
-        "meio_peso",
+        "informativo",
         "regra",
         "escala_log"
       ],
-      "peso_no_cavaleiro": 0.2,
+      "peso_no_cavaleiro": 0.0,
       "ancora": {
         "tipo": "regra",
         "direcao": 1,
@@ -336,7 +337,7 @@
         "historica",
         "escala_log"
       ],
-      "peso_no_cavaleiro": 0.2,
+      "peso_no_cavaleiro": 0.25,
       "ancora": {
         "tipo": "historica",
         "direcao": 1,
@@ -396,7 +397,7 @@
         "estimado",
         "meta"
       ],
-      "peso_no_cavaleiro": 0.4,
+      "peso_no_cavaleiro": 0.5,
       "ancora": {
         "tipo": "meta",
         "direcao": -1,
@@ -444,7 +445,7 @@
         "historica",
         "escala_log"
       ],
-      "peso_no_cavaleiro": 0.2,
+      "peso_no_cavaleiro": 0.25,
       "ancora": {
         "tipo": "historica",
         "direcao": 1,
@@ -528,6 +529,46 @@
       }
     },
     {
+      "id": "fome.crise_aguda",
+      "cavaleiro": "fome",
+      "subindice": null,
+      "nome": "Pessoas em crise alimentar aguda (IPC/CH Fase 3 ou pior), % da população analisada",
+      "fonte": "Global Report on Food Crises (FAO, WFP e Global Network Against Food Crises)",
+      "fonte_url": "https://www.fsinplatform.org/global-report-food-crises",
+      "nome_curto": {
+        "pt": "Crise alimentar aguda",
+        "en": "Acute food crisis",
+        "es": "Crisis alimentaria aguda"
+      },
+      "licenca": "CC BY-NC-SA 3.0 IGO (FAO/WFP)",
+      "peso": 0.5,
+      "informativo": false,
+      "nota": 8.88,
+      "estimado": true,
+      "ultimo_dado": "2025-01-01",
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "etiquetas": [
+        "meio_peso",
+        "estimado",
+        "meta"
+      ],
+      "peso_no_cavaleiro": 0.143,
+      "ancora": {
+        "tipo": "meta",
+        "direcao": 1,
+        "escala_log": false,
+        "explicacao": {
+          "pt": "0 = ninguém em crise alimentar aguda. 10 = um pouco além do pior nível desde 2016, quando o relatório começou (a população analisada muda a cada ano).",
+          "en": "0 = no one in acute food crisis. 10 = a little beyond the worst level since 2016, when the report began (the population analysed changes every year).",
+          "es": "0 = nadie en crisis alimentaria aguda. 10 = un poco más allá del peor nivel desde 2016, cuando empezó el informe (la población analizada cambia cada año)."
+        }
+      }
+    },
+    {
       "id": "fome.fpi",
       "cavaleiro": "fome",
       "subindice": null,
@@ -558,7 +599,7 @@
       "etiquetas": [
         "historica"
       ],
-      "peso_no_cavaleiro": 0.333,
+      "peso_no_cavaleiro": 0.286,
       "ancora": {
         "tipo": "historica",
         "direcao": 1,
@@ -609,7 +650,7 @@
         "estimado",
         "meta"
       ],
-      "peso_no_cavaleiro": 0.333,
+      "peso_no_cavaleiro": 0.286,
       "ancora": {
         "tipo": "meta",
         "direcao": 1,
@@ -661,7 +702,7 @@
         "estimado",
         "meta"
       ],
-      "peso_no_cavaleiro": 0.333,
+      "peso_no_cavaleiro": 0.286,
       "ancora": {
         "tipo": "meta",
         "direcao": 1,
@@ -1351,7 +1392,7 @@
       "licenca": "CC-BY 4.0 (OWID)",
       "peso": 1.0,
       "informativo": false,
-      "nota": 4.0,
+      "nota": 2.5,
       "estimado": true,
       "ultimo_dado": "2025-01-01",
       "ultimo_dado_texto": {
@@ -1367,14 +1408,14 @@
       },
       "etiquetas": [
         "estimado",
-        "limite"
+        "meta"
       ],
       "peso_no_cavaleiro": 0.167,
       "ancora": {
-        "tipo": "limite",
+        "tipo": "meta",
         "direcao": -1,
         "escala_log": false,
-        "piso": 95.0,
+        "piso": 90.0,
         "teto": 70.0,
         "unidade": {
           "pt": "% de cobertura",
@@ -1382,9 +1423,9 @@
           "es": "% de cobertura"
         },
         "explicacao": {
-          "pt": "0 = 95% das crianças vacinadas, acima da meta global de 90% da Agenda de Imunização 2030 (OMS e UNICEF). 10 = só 70% vacinadas.",
-          "en": "0 = 95% of children vaccinated, above the 90% global target of the Immunization Agenda 2030 (WHO and UNICEF). 10 = only 70% vaccinated.",
-          "es": "0 = 95% de los niños vacunados, por encima de la meta mundial del 90% de la Agenda de Inmunización 2030 (OMS y UNICEF). 10 = solo 70% vacunados."
+          "pt": "0 = 90% das crianças vacinadas, a meta global da Agenda de Imunização 2030 (OMS e UNICEF). 10 = só 70% vacinadas.",
+          "en": "0 = 90% of children vaccinated, the global target of the Immunization Agenda 2030 (WHO and UNICEF). 10 = only 70% vaccinated.",
+          "es": "0 = 90% de los niños vacunados, la meta mundial de la Agenda de Inmunización 2030 (OMS y UNICEF). 10 = solo 70% vacunados."
         }
       }
     }

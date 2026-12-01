@@ -872,9 +872,9 @@
                 "es": "17%"
               },
               "zero": {
-                "pt": "a meta da OMS (95%)",
-                "en": "the WHO target (95%)",
-                "es": "la meta de la OMS (95%)"
+                "pt": "95% das crianças vacinadas",
+                "en": "95% of children vaccinated",
+                "es": "95% de los niños vacunados"
               },
               "fonte": {
                 "pt": "OMS e UNICEF (via Our World in Data)",

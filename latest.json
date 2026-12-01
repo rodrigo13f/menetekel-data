@@ -1382,9 +1382,9 @@
           "es": "% de cobertura"
         },
         "explicacao": {
-          "pt": "0 = a meta da OMS, 95% das crianças vacinadas. 10 = só 70% vacinadas.",
-          "en": "0 = the WHO target, 95% of children vaccinated. 10 = only 70% vaccinated.",
-          "es": "0 = la meta de la OMS, 95% de los niños vacunados. 10 = solo 70% vacunados."
+          "pt": "0 = 95% das crianças vacinadas, acima da meta global de 90% da Agenda de Imunização 2030 (OMS e UNICEF). 10 = só 70% vacinadas.",
+          "en": "0 = 95% of children vaccinated, above the 90% global target of the Immunization Agenda 2030 (WHO and UNICEF). 10 = only 70% vaccinated.",
+          "es": "0 = 95% de los niños vacunados, por encima de la meta mundial del 90% de la Agenda de Inmunización 2030 (OMS y UNICEF). 10 = solo 70% vacunados."
         }
       }
     }

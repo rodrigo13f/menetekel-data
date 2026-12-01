@@ -1,0 +1,1275 @@
+{
+  "ano": 2026,
+  "versao_metodologia": "1.2.0",
+  "passos": {
+    "indicador": {
+      "titulo": {
+        "pt": "1. De cada número oficial a uma nota de 0 a 10",
+        "en": "1. From each official number to a score from 0 to 10",
+        "es": "1. De cada número oficial a una nota de 0 a 10"
+      },
+      "texto": {
+        "pt": "Cada indicador tem uma régua com dois pontos fixos. O 0 é o mundo sem o problema (ou o melhor nível já registrado, quando não existe um zero que faça sentido) e o 10 é um pouco além do pior nível desde 1990. A nota diz onde o número de hoje cai entre esses dois pontos. Quando o número cresce multiplicando (como a computação de IA), a régua é logarítmica.",
+        "en": "Each indicator has a scale with two fixed points. 0 is the world without the problem (or the best level on record, when there is no meaningful zero) and 10 is a little beyond the worst level since 1990. The score says where today's number falls between those two points. When the number grows by multiplying (like AI compute), the scale is logarithmic.",
+        "es": "Cada indicador tiene una escala con dos puntos fijos. El 0 es el mundo sin el problema (o el mejor nivel registrado, cuando no existe un cero con sentido) y el 10 es un poco más allá del peor nivel desde 1990. La nota dice dónde cae el número de hoy entre esos dos puntos. Cuando el número crece multiplicando (como el cómputo de IA), la escala es logarítmica."
+      },
+      "formula": {
+        "pt": "nota = (valor − régua do 0) ÷ (régua do 10 − régua do 0) × 10, limitada entre 0 e 10",
+        "en": "score = (value − scale at 0) ÷ (scale at 10 − scale at 0) × 10, kept between 0 and 10",
+        "es": "nota = (valor − escala del 0) ÷ (escala del 10 − escala del 0) × 10, limitada entre 0 y 10"
+      }
+    },
+    "cavaleiro": {
+      "titulo": {
+        "pt": "2. Das notas à nota de cada cavaleiro",
+        "en": "2. From the scores to each horseman's score",
+        "es": "2. De las notas a la nota de cada jinete"
+      },
+      "texto": {
+        "pt": "A nota de um cavaleiro é a média das notas dos seus indicadores, com pesos. A maioria pesa 1; alguns pesam a metade, quando o número também cresce só porque se registra mais (vulnerabilidades, incidentes com IA) ou quando anda junto com outro (CO₂ e nível do mar com o aquecimento). Os informativos têm nota, mas peso 0. A Morte tem duas metades de peso igual, Peste e Ambiente.",
+        "en": "A horseman's score is the weighted average of its indicators' scores. Most weigh 1; some weigh half, when the number also grows just because more gets recorded (vulnerabilities, AI incidents) or when it moves together with another one (CO₂ and sea level with warming). Informational ones have a score but weight 0. Death has two halves of equal weight, Plague and Environment.",
+        "es": "La nota de un jinete es el promedio de las notas de sus indicadores, con pesos. La mayoría pesa 1; algunos pesan la mitad, cuando el número también crece solo porque se registra más (vulnerabilidades, incidentes con IA) o cuando avanza junto con otro (CO₂ y nivel del mar con el calentamiento). Los informativos tienen nota, pero peso 0. La Muerte tiene dos mitades de igual peso, Peste y Ambiente."
+      },
+      "formula": {
+        "pt": "cavaleiro = Σ (nota × peso) ÷ Σ peso",
+        "en": "horseman = Σ (score × weight) ÷ Σ weight",
+        "es": "jinete = Σ (nota × peso) ÷ Σ peso"
+      }
+    },
+    "total": {
+      "titulo": {
+        "pt": "3. Dos quatro cavaleiros ao total",
+        "en": "3. From the four horsemen to the total",
+        "es": "3. De los cuatro jinetes al total"
+      },
+      "texto": {
+        "pt": "Os quatro cavaleiros pesam igual. Alguns riscos se reforçam (a guerra destrói colheitas e encarece a comida, por exemplo), então cada par ligado soma um pequeno extra, maior quando os dois estão altos ao mesmo tempo. No fim, tudo é dividido por um fator que traz a escala de volta para 0 a 10.",
+        "en": "The four horsemen weigh the same. Some risks reinforce each other (war destroys harvests and makes food dearer, for example), so each linked pair adds a small extra, larger when both are high at the same time. At the end, everything is divided by a factor that brings the scale back to 0 to 10.",
+        "es": "Los cuatro jinetes pesan igual. Algunos riesgos se refuerzan (la guerra destruye cosechas y encarece la comida, por ejemplo), así que cada par ligado suma un pequeño extra, mayor cuando los dos están altos al mismo tiempo. Al final, todo se divide por un factor que devuelve la escala a 0 a 10."
+      },
+      "formula": {
+        "pt": "total = (média dos cavaleiros + Σ coeficiente × nota A × nota B ÷ 10) ÷ (1 + Σ coeficientes)",
+        "en": "total = (average of the horsemen + Σ coefficient × score A × score B ÷ 10) ÷ (1 + Σ coefficients)",
+        "es": "total = (promedio de los jinetes + Σ coeficiente × nota A × nota B ÷ 10) ÷ (1 + Σ coeficientes)"
+      }
+    },
+    "selos": {
+      "titulo": {
+        "pt": "4. Do total aos selos",
+        "en": "4. From the total to the seals",
+        "es": "4. Del total a los sellos"
+      },
+      "texto": {
+        "pt": "O total vai de 0 a 10 e os selos de 0 a 7. Cada selo corresponde a um sétimo da escala; quando o total passa do nível de um selo, ele se rompe, e se o total cair abaixo, o selo volta a se fechar.",
+        "en": "The total goes from 0 to 10 and the seals from 0 to 7. Each seal is one seventh of the scale; when the total passes a seal's level, it breaks, and if the total falls below it, the seal closes again.",
+        "es": "El total va de 0 a 10 y los sellos de 0 a 7. Cada sello corresponde a un séptimo de la escala; cuando el total pasa el nivel de un sello, se rompe, y si el total baja, el sello vuelve a cerrarse."
+      },
+      "formula": {
+        "pt": "selos = total × 7 ÷ 10",
+        "en": "seals = total × 7 ÷ 10",
+        "es": "sellos = total × 7 ÷ 10"
+      }
+    },
+    "projecao": {
+      "titulo": {
+        "pt": "5. Do ritmo à data do sétimo selo",
+        "en": "5. From the pace to the date of the seventh seal",
+        "es": "5. Del ritmo a la fecha del séptimo sello"
+      },
+      "texto": {
+        "pt": "O ritmo é quanto o total mudou por ano nos últimos 5 anos. Usamos a mediana das inclinações entre cada par de anos (método de Theil-Sen), que não se deixa levar por um único ano fora da curva. A data é uma conta simples, não uma previsão; responde à pergunta \"e se nada mudar?\".",
+        "en": "The pace is how much the total changed per year over the last 5 years. We use the median of the slopes between each pair of years (Theil-Sen method), which is not swayed by a single unusual year. The date is a simple calculation, not a forecast; it answers \"what if nothing changes?\".",
+        "es": "El ritmo es cuánto cambió el total por año en los últimos 5 años. Usamos la mediana de las pendientes entre cada par de años (método de Theil-Sen), que no se deja llevar por un solo año atípico. La fecha es una cuenta simple, no una previsión; responde a \"¿y si nada cambia?\"."
+      },
+      "formula": {
+        "pt": "anos até o 7º selo = (10 − total) ÷ ritmo",
+        "en": "years to the 7th seal = (10 − total) ÷ pace",
+        "es": "años hasta el 7º sello = (10 − total) ÷ ritmo"
+      }
+    }
+  },
+  "indicadores": [
+    {
+      "id": "conquista.compute",
+      "cavaleiro": "conquista",
+      "subindice": null,
+      "nome": {
+        "pt": "Fronteira da IA (computação de treino)",
+        "en": "AI frontier (training compute)",
+        "es": "Frontera de la IA (cómputo de entrenamiento)"
+      },
+      "fonte": "Epoch AI (via Our World in Data)",
+      "nota": 8.36,
+      "peso": 0.5,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.672,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": true,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "recorde acumulado até o ano",
+        "en": "record accumulated up to the year",
+        "es": "récord acumulado hasta el año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2026",
+        "en": "2026",
+        "es": "2026"
+      },
+      "avisos": [
+        {
+          "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
+          "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
+          "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
+        }
+      ],
+      "valor": 940000000000.0,
+      "valor_formatado": {
+        "pt": "940 bilhões de petaFLOP",
+        "en": "940 billion petaFLOP",
+        "es": "940 mil millones de petaFLOP"
+      },
+      "piso": 1449.4465,
+      "teto": 49999999999999.99,
+      "formula": {
+        "pt": "(11,97 − 3,16) ÷ (13,70 − 3,16) × 10 = 8,36",
+        "en": "(11.97 − 3.16) ÷ (13.70 − 3.16) × 10 = 8.36",
+        "es": "(11,97 − 3,16) ÷ (13,70 − 3,16) × 10 = 8,36"
+      }
+    },
+    {
+      "id": "conquista.cves",
+      "cavaleiro": "conquista",
+      "subindice": null,
+      "nome": {
+        "pt": "Vulnerabilidades de software registradas",
+        "en": "Recorded software vulnerabilities",
+        "es": "Vulnerabilidades de software registradas"
+      },
+      "fonte": "NVD (NIST)",
+      "nota": 9.78,
+      "peso": 0.5,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.956,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": true,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "soma dos meses do ano (o ano em curso é projetado)",
+        "en": "sum of the year's months (the current year is projected)",
+        "es": "suma de los meses del año (el año en curso se proyecta)"
+      },
+      "ultimo_dado_texto": {
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
+      },
+      "avisos": [
+        {
+          "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
+          "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
+          "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
+        }
+      ],
+      "valor": 116800.363636,
+      "valor_formatado": {
+        "pt": "116.800 CVEs no ano",
+        "en": "116,800 CVEs in the year",
+        "es": "116.800 CVE en el año"
+      },
+      "piso": 894.0,
+      "teto": 130443.4447,
+      "formula": {
+        "pt": "(5,07 − 2,95) ÷ (5,12 − 2,95) × 10 = 9,78",
+        "en": "(5.07 − 2.95) ÷ (5.12 − 2.95) × 10 = 9.78",
+        "es": "(5,07 − 2,95) ÷ (5,12 − 2,95) × 10 = 9,78"
+      }
+    },
+    {
+      "id": "conquista.democracia",
+      "cavaleiro": "conquista",
+      "subindice": null,
+      "nome": {
+        "pt": "Democracia liberal no mundo",
+        "en": "Liberal democracy worldwide",
+        "es": "Democracia liberal en el mundo"
+      },
+      "fonte": "V-Dem (via Our World in Data)",
+      "nota": 8.5,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.4,
+      "contribuicao": 3.402,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": -1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 0.371754,
+      "valor_formatado": {
+        "pt": "0,372 no índice de 0 a 1",
+        "en": "0.372 on the 0–1 index",
+        "es": "0,372 en el índice de 0 a 1"
+      },
+      "piso": 0.8,
+      "teto": 0.296452,
+      "formula": {
+        "pt": "(0,372 − 0,800) ÷ (0,296 − 0,800) × 10 = 8,50",
+        "en": "(0.372 − 0.800) ÷ (0.296 − 0.800) × 10 = 8.50",
+        "es": "(0,372 − 0,800) ÷ (0,296 − 0,800) × 10 = 8,50"
+      }
+    },
+    {
+      "id": "conquista.incidentes",
+      "cavaleiro": "conquista",
+      "subindice": null,
+      "nome": {
+        "pt": "Incidentes com IA",
+        "en": "AI incidents",
+        "es": "Incidentes con IA"
+      },
+      "fonte": "AI Incident Database, via AI Index (Stanford HAI) e Our World in Data",
+      "nota": 8.0,
+      "peso": 0.5,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.6,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": true,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "A licença da fonte não permite publicar o valor; publicamos só a nota.",
+          "en": "The source's license does not allow publishing the value; we publish only the score.",
+          "es": "La licencia de la fuente no permite publicar el valor; publicamos solo la nota."
+        },
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
+        {
+          "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
+          "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
+          "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
+        }
+      ]
+    },
+    {
+      "id": "conquista.kev",
+      "cavaleiro": "conquista",
+      "subindice": null,
+      "nome": {
+        "pt": "Falhas de software exploradas em ataques reais",
+        "en": "Software flaws exploited in real attacks",
+        "es": "Fallas de software explotadas en ataques reales"
+      },
+      "fonte": "CISA Known Exploited Vulnerabilities",
+      "nota": 3.68,
+      "peso": 0.0,
+      "peso_no_cavaleiro": 0.0,
+      "contribuicao": 0.0,
+      "informativo": true,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "soma dos meses do ano (o ano em curso é projetado)",
+        "en": "sum of the year's months (the current year is projected)",
+        "es": "suma de los meses del año (el año en curso se proyecta)"
+      },
+      "ultimo_dado_texto": {
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
+      },
+      "avisos": [
+        {
+          "pt": "Informativo: tem nota, mas não entra na conta.",
+          "en": "Informational: it has a score but does not enter the calculation.",
+          "es": "Informativo: tiene nota, pero no entra en la cuenta."
+        }
+      ],
+      "valor": 355.636364,
+      "valor_formatado": {
+        "pt": "356 falhas exploradas no ano",
+        "en": "356 exploited flaws in the year",
+        "es": "356 fallas explotadas en el año"
+      },
+      "piso": 186.0,
+      "teto": 647.2,
+      "formula": {
+        "pt": "(355,6 − 186,0) ÷ (647,2 − 186,0) × 10 = 3,68",
+        "en": "(355.6 − 186.0) ÷ (647.2 − 186.0) × 10 = 3.68",
+        "es": "(355,6 − 186,0) ÷ (647,2 − 186,0) × 10 = 3,68"
+      }
+    },
+    {
+      "id": "guerra.conflitos",
+      "cavaleiro": "guerra",
+      "subindice": null,
+      "nome": {
+        "pt": "Conflitos armados ativos",
+        "en": "Active armed conflicts",
+        "es": "Conflictos armados activos"
+      },
+      "fonte": "UCDP/PRIO (via Our World in Data)",
+      "nota": 8.84,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.769,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 65.0,
+      "valor_formatado": {
+        "pt": "65 conflitos",
+        "en": "65 conflicts",
+        "es": "65 conflictos"
+      },
+      "piso": 0.0,
+      "teto": 73.5,
+      "formula": {
+        "pt": "(65,00 − 0,000) ÷ (73,50 − 0,000) × 10 = 8,84",
+        "en": "(65.00 − 0.000) ÷ (73.50 − 0.000) × 10 = 8.84",
+        "es": "(65,00 − 0,000) ÷ (73,50 − 0,000) × 10 = 8,84"
+      }
+    },
+    {
+      "id": "guerra.deslocados",
+      "cavaleiro": "guerra",
+      "subindice": null,
+      "nome": {
+        "pt": "Pessoas deslocadas à força",
+        "en": "Forcibly displaced people",
+        "es": "Personas desplazadas por la fuerza"
+      },
+      "fonte": "ACNUR Refugee Data Finder (com UNRWA e IDMC)",
+      "nota": 8.07,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.613,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2026",
+        "en": "2026",
+        "es": "2026"
+      },
+      "avisos": [],
+      "valor": 118900779.0,
+      "valor_formatado": {
+        "pt": "119 milhões de pessoas",
+        "en": "119 million people",
+        "es": "119 millones de personas"
+      },
+      "piso": 0.0,
+      "teto": 147400000.0,
+      "formula": {
+        "pt": "(1,2 × 10⁸ − 0,000) ÷ (1,5 × 10⁸ − 0,000) × 10 = 8,07",
+        "en": "(1.2 × 10⁸ − 0.000) ÷ (1.5 × 10⁸ − 0.000) × 10 = 8.07",
+        "es": "(1,2 × 10⁸ − 0,000) ÷ (1,5 × 10⁸ − 0,000) × 10 = 8,07"
+      }
+    },
+    {
+      "id": "guerra.gasto_militar",
+      "cavaleiro": "guerra",
+      "subindice": null,
+      "nome": {
+        "pt": "Gasto militar mundial (% do PIB)",
+        "en": "Global military spending (% of GDP)",
+        "es": "Gasto militar mundial (% del PIB)"
+      },
+      "fonte": "SIPRI (via Banco Mundial, WDI)",
+      "nota": 2.46,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 0.492,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 2.47893,
+      "valor_formatado": {
+        "pt": "2,48% do PIB",
+        "en": "2.48% of GDP",
+        "es": "2,48% del PIB"
+      },
+      "piso": 2.105425,
+      "teto": 3.62461,
+      "formula": {
+        "pt": "(2,48 − 2,11) ÷ (3,62 − 2,11) × 10 = 2,46",
+        "en": "(2.48 − 2.11) ÷ (3.62 − 2.11) × 10 = 2.46",
+        "es": "(2,48 − 2,11) ÷ (3,62 − 2,11) × 10 = 2,46"
+      }
+    },
+    {
+      "id": "guerra.mortes_conflito",
+      "cavaleiro": "guerra",
+      "subindice": null,
+      "nome": {
+        "pt": "Mortes em conflitos armados",
+        "en": "Deaths in armed conflicts",
+        "es": "Muertes en conflictos armados"
+      },
+      "fonte": "UCDP (via Our World in Data); ACLED para o ano corrente",
+      "nota": 5.71,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 1.143,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": true,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
+        {
+          "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
+          "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
+          "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
+        }
+      ],
+      "valor": 2.979519,
+      "valor_formatado": {
+        "pt": "2,98 mortes por 100 mil habitantes",
+        "en": "2.98 deaths per 100,000 people",
+        "es": "2,98 muertes por 100 mil habitantes"
+      },
+      "piso": 0.1,
+      "teto": 38.050526,
+      "formula": {
+        "pt": "(0,47 − -1,00) ÷ (1,58 − -1,00) × 10 = 5,71",
+        "en": "(0.47 − -1.00) ÷ (1.58 − -1.00) × 10 = 5.71",
+        "es": "(0,47 − -1,00) ÷ (1,58 − -1,00) × 10 = 5,71"
+      }
+    },
+    {
+      "id": "guerra.ogivas",
+      "cavaleiro": "guerra",
+      "subindice": null,
+      "nome": {
+        "pt": "Ogivas nucleares",
+        "en": "Nuclear warheads",
+        "es": "Ojivas nucleares"
+      },
+      "fonte": "Federation of American Scientists (via Our World in Data)",
+      "nota": 1.66,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.2,
+      "contribuicao": 0.332,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2026",
+        "en": "2026",
+        "es": "2026"
+      },
+      "avisos": [],
+      "valor": 12187.0,
+      "valor_formatado": {
+        "pt": "12.187 ogivas",
+        "en": "12,187 warheads",
+        "es": "12.187 ojivas"
+      },
+      "piso": 0.0,
+      "teto": 73506.0,
+      "formula": {
+        "pt": "(12.187 − 0,000) ÷ (73.506 − 0,000) × 10 = 1,66",
+        "en": "(12,187 − 0.000) ÷ (73,506 − 0.000) × 10 = 1.66",
+        "es": "(12.187 − 0,000) ÷ (73.506 − 0,000) × 10 = 1,66"
+      }
+    },
+    {
+      "id": "fome.fpi",
+      "cavaleiro": "fome",
+      "subindice": null,
+      "nome": {
+        "pt": "Preço real dos alimentos",
+        "en": "Real food prices",
+        "es": "Precio real de los alimentos"
+      },
+      "fonte": "FAO",
+      "nota": 6.47,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.3333,
+      "contribuicao": 2.158,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos meses do ano",
+        "en": "average of the year's months",
+        "es": "promedio de los meses del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "outubro de 2026",
+        "en": "October 2026",
+        "es": "octubre de 2026"
+      },
+      "avisos": [
+        {
+          "pt": "A licença da fonte não permite publicar o valor; publicamos só a nota.",
+          "en": "The source's license does not allow publishing the value; we publish only the score.",
+          "es": "La licencia de la fuente no permite publicar el valor; publicamos solo la nota."
+        }
+      ]
+    },
+    {
+      "id": "fome.pobreza",
+      "cavaleiro": "fome",
+      "subindice": null,
+      "nome": {
+        "pt": "Pobreza extrema",
+        "en": "Extreme poverty",
+        "es": "Pobreza extrema"
+      },
+      "fonte": "Banco Mundial PIP (via WDI)",
+      "nota": 1.46,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.3333,
+      "contribuicao": 0.486,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2024",
+        "en": "2024",
+        "es": "2024"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 10.1,
+      "valor_formatado": {
+        "pt": "10,1% da população",
+        "en": "10.1% of population",
+        "es": "10,1% de la población"
+      },
+      "piso": 3.0,
+      "teto": 51.725,
+      "formula": {
+        "pt": "(10,10 − 3,00) ÷ (51,73 − 3,00) × 10 = 1,46",
+        "en": "(10.10 − 3.00) ÷ (51.73 − 3.00) × 10 = 1.46",
+        "es": "(10,10 − 3,00) ÷ (51,73 − 3,00) × 10 = 1,46"
+      }
+    },
+    {
+      "id": "fome.subnutricao",
+      "cavaleiro": "fome",
+      "subindice": null,
+      "nome": {
+        "pt": "Subnutrição",
+        "en": "Undernourishment",
+        "es": "Subalimentación"
+      },
+      "fonte": "FAO SOFI (via Our World in Data)",
+      "nota": 4.43,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.3333,
+      "contribuicao": 1.475,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 7.8,
+      "valor_formatado": {
+        "pt": "7,8% da população",
+        "en": "7.8% of population",
+        "es": "7,8% de la población"
+      },
+      "piso": 2.5,
+      "teto": 14.475,
+      "formula": {
+        "pt": "(7,80 − 2,50) ÷ (14,47 − 2,50) × 10 = 4,43",
+        "en": "(7.80 − 2.50) ÷ (14.47 − 2.50) × 10 = 4.43",
+        "es": "(7,80 − 2,50) ÷ (14,47 − 2,50) × 10 = 4,43"
+      }
+    },
+    {
+      "id": "morte.ambiente.biodiversidade",
+      "cavaleiro": "morte",
+      "subindice": "ambiente",
+      "nome": {
+        "pt": "Espécies ameaçadas (Red List Index)",
+        "en": "Threatened species (Red List Index)",
+        "es": "Especies amenazadas (Red List Index)"
+      },
+      "fonte": "IUCN (via Our World in Data / ODS 15.5.1)",
+      "nota": 9.37,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.1667,
+      "contribuicao": 1.562,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": -1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 0.74,
+      "valor_formatado": {
+        "pt": "0,740 no Red List Index",
+        "en": "0.740 on the Red List Index",
+        "es": "0,740 en el Red List Index"
+      },
+      "piso": 1.0,
+      "teto": 0.7225,
+      "formula": {
+        "pt": "(0,740 − 1,00) ÷ (0,723 − 1,00) × 10 = 9,37",
+        "en": "(0.740 − 1.00) ÷ (0.723 − 1.00) × 10 = 9.37",
+        "es": "(0,740 − 1,00) ÷ (0,723 − 1,00) × 10 = 9,37"
+      }
+    },
+    {
+      "id": "morte.ambiente.co2",
+      "cavaleiro": "morte",
+      "subindice": "ambiente",
+      "nome": {
+        "pt": "CO₂ na atmosfera",
+        "en": "CO₂ in the atmosphere",
+        "es": "CO₂ en la atmósfera"
+      },
+      "fonte": "NOAA Global Monitoring Laboratory e Scripps",
+      "nota": 8.76,
+      "peso": 0.5,
+      "peso_no_cavaleiro": 0.0833,
+      "contribuicao": 0.73,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos meses do ano",
+        "en": "average of the year's months",
+        "es": "promedio de los meses del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "outubro de 2026",
+        "en": "October 2026",
+        "es": "octubre de 2026"
+      },
+      "avisos": [],
+      "valor": 428.974,
+      "valor_formatado": {
+        "pt": "429,0 ppm de CO₂",
+        "en": "429.0 ppm of CO₂",
+        "es": "429,0 ppm de CO₂"
+      },
+      "piso": 280.0,
+      "teto": 450.0,
+      "formula": {
+        "pt": "(429,0 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,76",
+        "en": "(429.0 − 280.0) ÷ (450.0 − 280.0) × 10 = 8.76",
+        "es": "(429,0 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,76"
+      }
+    },
+    {
+      "id": "morte.ambiente.desastres",
+      "cavaleiro": "morte",
+      "subindice": "ambiente",
+      "nome": {
+        "pt": "Pessoas afetadas por desastres",
+        "en": "People affected by disasters",
+        "es": "Personas afectadas por desastres"
+      },
+      "fonte": "EM-DAT (CRED/UCLouvain), via Our World in Data",
+      "nota": 1.59,
+      "peso": 0.0,
+      "peso_no_cavaleiro": 0.0,
+      "contribuicao": 0.0,
+      "informativo": true,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos últimos 5 anos",
+        "en": "average of the last 5 years",
+        "es": "promedio de los últimos 5 años"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "A licença da fonte não permite publicar o valor; publicamos só a nota.",
+          "en": "The source's license does not allow publishing the value; we publish only the score.",
+          "es": "La licencia de la fuente no permite publicar el valor; publicamos solo la nota."
+        },
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
+        {
+          "pt": "Informativo: tem nota, mas não entra na conta.",
+          "en": "Informational: it has a score but does not enter the calculation.",
+          "es": "Informativo: tiene nota, pero no entra en la cuenta."
+        }
+      ]
+    },
+    {
+      "id": "morte.ambiente.mar",
+      "cavaleiro": "morte",
+      "subindice": "ambiente",
+      "nome": {
+        "pt": "Nível médio do mar",
+        "en": "Global mean sea level",
+        "es": "Nivel medio del mar"
+      },
+      "fonte": "NASA-SSH (PO.DAAC); reserva NOAA Laboratory for Satellite Altimetry",
+      "nota": 7.12,
+      "peso": 0.5,
+      "peso_no_cavaleiro": 0.0833,
+      "contribuicao": 0.593,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos meses do ano",
+        "en": "average of the year's months",
+        "es": "promedio de los meses del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
+      },
+      "avisos": [],
+      "valor": 84.691417,
+      "valor_formatado": {
+        "pt": "85 mm acima da média 1993–2008",
+        "en": "85 mm above the 1993–2008 average",
+        "es": "85 mm sobre el promedio 1993–2008"
+      },
+      "piso": -200.0,
+      "teto": 200.0,
+      "formula": {
+        "pt": "(84,69 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12",
+        "en": "(84.69 − -200.0) ÷ (200.0 − -200.0) × 10 = 7.12",
+        "es": "(84,69 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12"
+      }
+    },
+    {
+      "id": "morte.ambiente.temperatura",
+      "cavaleiro": "morte",
+      "subindice": "ambiente",
+      "nome": {
+        "pt": "Aquecimento global",
+        "en": "Global warming",
+        "es": "Calentamiento global"
+      },
+      "fonte": "NASA GISTEMP v4",
+      "nota": 7.84,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.1667,
+      "contribuicao": 1.307,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos meses do ano",
+        "en": "average of the year's months",
+        "es": "promedio de los meses del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "outubro de 2026",
+        "en": "October 2026",
+        "es": "octubre de 2026"
+      },
+      "avisos": [],
+      "valor": 1.268,
+      "valor_formatado": {
+        "pt": "1,27 °C",
+        "en": "1.27 °C",
+        "es": "1,27 °C"
+      },
+      "piso": -0.3,
+      "teto": 1.7,
+      "formula": {
+        "pt": "(1,27 − -0,300) ÷ (1,70 − -0,300) × 10 = 7,84",
+        "en": "(1.27 − -0.300) ÷ (1.70 − -0.300) × 10 = 7.84",
+        "es": "(1,27 − -0,300) ÷ (1,70 − -0,300) × 10 = 7,84"
+      }
+    },
+    {
+      "id": "morte.peste.emergencias",
+      "cavaleiro": "morte",
+      "subindice": "peste",
+      "nome": {
+        "pt": "Emergências de saúde pública internacionais",
+        "en": "International public health emergencies",
+        "es": "Emergencias de salud pública internacionales"
+      },
+      "fonte": "OMS (cronologia curada em app/data/pheic.yaml)",
+      "nota": 5.21,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.1667,
+      "contribuicao": 0.868,
+      "informativo": false,
+      "estimado": false,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "média dos meses do ano",
+        "en": "average of the year's months",
+        "es": "promedio de los meses del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
+      },
+      "avisos": [],
+      "valor": 1.589443,
+      "valor_formatado": {
+        "pt": "1,59 emergências ativas por dia",
+        "en": "1.59 active emergencies per day",
+        "es": "1,59 emergencias activas por día"
+      },
+      "piso": 0.0,
+      "teto": 3.051075,
+      "formula": {
+        "pt": "(1,59 − 0,000) ÷ (3,05 − 0,000) × 10 = 5,21",
+        "en": "(1.59 − 0.000) ÷ (3.05 − 0.000) × 10 = 5.21",
+        "es": "(1,59 − 0,000) ÷ (3,05 − 0,000) × 10 = 5,21"
+      }
+    },
+    {
+      "id": "morte.peste.mortes_infecciosas",
+      "cavaleiro": "morte",
+      "subindice": "peste",
+      "nome": {
+        "pt": "Mortes por doenças transmissíveis",
+        "en": "Deaths from communicable diseases",
+        "es": "Muertes por enfermedades transmisibles"
+      },
+      "fonte": "OMS Global Health Estimates (via Banco Mundial, WDI)",
+      "nota": 5.13,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.1667,
+      "contribuicao": 0.856,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": 1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2021",
+        "en": "2021",
+        "es": "2021"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 27.366087,
+      "valor_formatado": {
+        "pt": "27,4% das mortes",
+        "en": "27.4% of deaths",
+        "es": "27,4% de las muertes"
+      },
+      "piso": 18.29083,
+      "teto": 35.970171,
+      "formula": {
+        "pt": "(27,37 − 18,29) ÷ (35,97 − 18,29) × 10 = 5,13",
+        "en": "(27.37 − 18.29) ÷ (35.97 − 18.29) × 10 = 5.13",
+        "es": "(27,37 − 18,29) ÷ (35,97 − 18,29) × 10 = 5,13"
+      }
+    },
+    {
+      "id": "morte.peste.vacinacao",
+      "cavaleiro": "morte",
+      "subindice": "peste",
+      "nome": {
+        "pt": "Cobertura vacinal infantil",
+        "en": "Childhood vaccination coverage",
+        "es": "Cobertura de vacunación infantil"
+      },
+      "fonte": "WHO/UNICEF WUENIC (via Our World in Data)",
+      "nota": 4.0,
+      "peso": 1.0,
+      "peso_no_cavaleiro": 0.1667,
+      "contribuicao": 0.667,
+      "informativo": false,
+      "estimado": true,
+      "escala_log": false,
+      "direcao": -1,
+      "valor_do_ano": {
+        "pt": "valor do ano",
+        "en": "value for the year",
+        "es": "valor del año"
+      },
+      "ultimo_dado_texto": {
+        "pt": "2025",
+        "en": "2025",
+        "es": "2025"
+      },
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
+      "valor": 85.0,
+      "valor_formatado": {
+        "pt": "85% de cobertura",
+        "en": "85% coverage",
+        "es": "85% de cobertura"
+      },
+      "piso": 95.0,
+      "teto": 70.0,
+      "formula": {
+        "pt": "(85,00 − 95,00) ÷ (70,00 − 95,00) × 10 = 4,00",
+        "en": "(85.00 − 95.00) ÷ (70.00 − 95.00) × 10 = 4.00",
+        "es": "(85,00 − 95,00) ÷ (70,00 − 95,00) × 10 = 4,00"
+      }
+    }
+  ],
+  "cavaleiros": [
+    {
+      "id": "conquista",
+      "nome": {
+        "pt": "Conquista",
+        "en": "Conquest",
+        "es": "Conquista"
+      },
+      "nota": 8.63,
+      "formula": {
+        "pt": "(8,36 × 0,5 + 9,78 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,5 = 8,63",
+        "en": "(8.36 × 0.5 + 9.78 × 0.5 + 8.50 × 1.0 + 8.00 × 0.5) ÷ 2.5 = 8.63",
+        "es": "(8,36 × 0,5 + 9,78 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,5 = 8,63"
+      }
+    },
+    {
+      "id": "guerra",
+      "nome": {
+        "pt": "Guerra",
+        "en": "War",
+        "es": "Guerra"
+      },
+      "nota": 5.35,
+      "formula": {
+        "pt": "(8,84 × 1,0 + 8,07 × 1,0 + 2,46 × 1,0 + 5,71 × 1,0 + 1,66 × 1,0) ÷ 5,0 = 5,35",
+        "en": "(8.84 × 1.0 + 8.07 × 1.0 + 2.46 × 1.0 + 5.71 × 1.0 + 1.66 × 1.0) ÷ 5.0 = 5.35",
+        "es": "(8,84 × 1,0 + 8,07 × 1,0 + 2,46 × 1,0 + 5,71 × 1,0 + 1,66 × 1,0) ÷ 5,0 = 5,35"
+      }
+    },
+    {
+      "id": "fome",
+      "nome": {
+        "pt": "Fome",
+        "en": "Famine",
+        "es": "Hambre"
+      },
+      "nota": 4.12,
+      "formula": {
+        "pt": "(6,47 × 1,0 + 1,46 × 1,0 + 4,43 × 1,0) ÷ 3,0 = 4,12",
+        "en": "(6.47 × 1.0 + 1.46 × 1.0 + 4.43 × 1.0) ÷ 3.0 = 4.12",
+        "es": "(6,47 × 1,0 + 1,46 × 1,0 + 4,43 × 1,0) ÷ 3,0 = 4,12"
+      }
+    },
+    {
+      "id": "morte",
+      "nome": {
+        "pt": "Morte",
+        "en": "Death",
+        "es": "Muerte"
+      },
+      "nota": 6.58,
+      "subindices": [
+        {
+          "id": "ambiente",
+          "nome": {
+            "pt": "Ambiente",
+            "en": "Environment",
+            "es": "Ambiente"
+          },
+          "nota": 8.38,
+          "peso": 0.5,
+          "formula": {
+            "pt": "(9,37 × 1,0 + 8,76 × 0,5 + 7,12 × 0,5 + 7,84 × 1,0) ÷ 3,0 = 8,38",
+            "en": "(9.37 × 1.0 + 8.76 × 0.5 + 7.12 × 0.5 + 7.84 × 1.0) ÷ 3.0 = 8.38",
+            "es": "(9,37 × 1,0 + 8,76 × 0,5 + 7,12 × 0,5 + 7,84 × 1,0) ÷ 3,0 = 8,38"
+          }
+        },
+        {
+          "id": "peste",
+          "nome": {
+            "pt": "Peste",
+            "en": "Plague",
+            "es": "Peste"
+          },
+          "nota": 4.78,
+          "peso": 0.5,
+          "formula": {
+            "pt": "(5,21 × 1,0 + 5,13 × 1,0 + 4,00 × 1,0) ÷ 3,0 = 4,78",
+            "en": "(5.21 × 1.0 + 5.13 × 1.0 + 4.00 × 1.0) ÷ 3.0 = 4.78",
+            "es": "(5,21 × 1,0 + 5,13 × 1,0 + 4,00 × 1,0) ÷ 3,0 = 4,78"
+          }
+        }
+      ],
+      "formula": {
+        "pt": "8,38 × 0,50 + 4,78 × 0,50 = 6,58",
+        "en": "8.38 × 0.50 + 4.78 × 0.50 = 6.58",
+        "es": "8,38 × 0,50 + 4,78 × 0,50 = 6,58"
+      }
+    }
+  ],
+  "total": {
+    "base": 6.1698,
+    "interacao": 0.7254,
+    "fator": 1.2,
+    "total": 5.7459,
+    "interacoes": [
+      {
+        "a": "guerra",
+        "b": "fome",
+        "coeficiente": 0.05,
+        "termo": 0.1101,
+        "formula": {
+          "pt": "0,05 × 5,35 × 4,12 ÷ 10 = 0,110",
+          "en": "0.05 × 5.35 × 4.12 ÷ 10 = 0.110",
+          "es": "0,05 × 5,35 × 4,12 ÷ 10 = 0,110"
+        }
+      },
+      {
+        "a": "guerra",
+        "b": "conquista",
+        "coeficiente": 0.05,
+        "termo": 0.2308,
+        "formula": {
+          "pt": "0,05 × 5,35 × 8,63 ÷ 10 = 0,231",
+          "en": "0.05 × 5.35 × 8.63 ÷ 10 = 0.231",
+          "es": "0,05 × 5,35 × 8,63 ÷ 10 = 0,231"
+        }
+      },
+      {
+        "a": "fome",
+        "b": "morte",
+        "coeficiente": 0.04,
+        "termo": 0.1085,
+        "formula": {
+          "pt": "0,04 × 4,12 × 6,58 ÷ 10 = 0,108",
+          "en": "0.04 × 4.12 × 6.58 ÷ 10 = 0.108",
+          "es": "0,04 × 4,12 × 6,58 ÷ 10 = 0,108"
+        }
+      },
+      {
+        "a": "guerra",
+        "b": "morte",
+        "coeficiente": 0.03,
+        "termo": 0.1056,
+        "formula": {
+          "pt": "0,03 × 5,35 × 6,58 ÷ 10 = 0,106",
+          "en": "0.03 × 5.35 × 6.58 ÷ 10 = 0.106",
+          "es": "0,03 × 5,35 × 6,58 ÷ 10 = 0,106"
+        }
+      },
+      {
+        "a": "conquista",
+        "b": "morte",
+        "coeficiente": 0.03,
+        "termo": 0.1704,
+        "formula": {
+          "pt": "0,03 × 8,63 × 6,58 ÷ 10 = 0,170",
+          "en": "0.03 × 8.63 × 6.58 ÷ 10 = 0.170",
+          "es": "0,03 × 8,63 × 6,58 ÷ 10 = 0,170"
+        }
+      }
+    ],
+    "formula_base": {
+      "pt": "8,63 × 0,25 + 5,35 × 0,25 + 4,12 × 0,25 + 6,58 × 0,25 = 6,17",
+      "en": "8.63 × 0.25 + 5.35 × 0.25 + 4.12 × 0.25 + 6.58 × 0.25 = 6.17",
+      "es": "8,63 × 0,25 + 5,35 × 0,25 + 4,12 × 0,25 + 6,58 × 0,25 = 6,17"
+    },
+    "formula": {
+      "pt": "(6,17 + 0,725) ÷ 1,20 = 5,75",
+      "en": "(6.17 + 0.725) ÷ 1.20 = 5.75",
+      "es": "(6,17 + 0,725) ÷ 1,20 = 5,75"
+    }
+  },
+  "selos": {
+    "selos": 4.02,
+    "formula": {
+      "pt": "5,75 × 7 ÷ 10 = 4,02",
+      "en": "5.75 × 7 ÷ 10 = 4.02",
+      "es": "5,75 × 7 ÷ 10 = 4,02"
+    }
+  },
+  "projecao": {
+    "tendencia": 0.1219,
+    "serie": [
+      {
+        "ano": 2022,
+        "total": 5.345
+      },
+      {
+        "ano": 2023,
+        "total": 5.301
+      },
+      {
+        "ano": 2024,
+        "total": 5.399
+      },
+      {
+        "ano": 2025,
+        "total": 5.602
+      },
+      {
+        "ano": 2026,
+        "total": 5.746
+      }
+    ],
+    "situacao": "piora",
+    "ano_setimo_selo": 2061,
+    "formula": {
+      "pt": "(10 − 5,75) ÷ 0,122 = 34,9 → 2061",
+      "en": "(10 − 5.75) ÷ 0.122 = 34.9 → 2061",
+      "es": "(10 − 5,75) ÷ 0,122 = 34,9 → 2061"
+    }
+  }
+}

@@ -13,6 +13,7 @@ nos dados ou no cálculo, o que mantém o histórico público e auditável.
 | [`latest.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/latest.json) | Índice atual: selos, total, tendência, projeção, cavaleiros e indicadores |
 | [`historico.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/historico.json) | Série anual desde 1990 |
 | [`indicadores.csv`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/indicadores.csv) | Valor e nota de cada indicador, ano a ano |
+| [`calculo.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/calculo.json) | A conta do dia passo a passo: régua e nota de cada indicador, cavaleiros, interações, total, selos e projeção |
 | [`mapa.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/mapa.json) | Dados por país de 9 indicadores (último ano, nota pela régua do índice ou escala fixa), atualizado toda segunda |
 | [`mudancas.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/mudancas.json) | Últimas mudanças: dados novos e quanto moveram os selos |
 | [`eventos.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/eventos.json) | Acontecimentos que ajudam a ler os gráficos (não entram no cálculo) |

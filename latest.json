@@ -1,15 +1,15 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.2.0",
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-01",
   "ano": 2026,
   "selos": 4.02,
   "selo_atual": 5,
   "fracao_selo_atual": 0.02,
-  "total": 5.74,
-  "tendencia_pontos_ano": 0.117,
+  "total": 5.75,
+  "tendencia_pontos_ano": 0.122,
   "situacao": "piora",
-  "ano_setimo_selo": 2063,
+  "ano_setimo_selo": 2061,
   "momento_historico": {
     "tipo": "desde_inicio",
     "ano": 1990
@@ -40,9 +40,9 @@
     "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy está en el peor nivel de la serie. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
   },
   "ritmo": {
-    "tendencia_pontos_ano": 0.117,
-    "anos_por_selo": 12.2,
-    "comparacao_desde": 2025,
+    "tendencia_pontos_ano": 0.122,
+    "anos_por_selo": 11.7,
+    "comparacao_desde": 2024,
     "frase": {
       "pt": "No ritmo atual, um novo selo se rompe a cada 12 anos.",
       "en": "At the current pace, a new seal breaks every 12 years.",
@@ -54,9 +54,9 @@
       "id": "atual",
       "de": 2022,
       "ate": 2026,
-      "tendencia_pontos_ano": 0.117,
+      "tendencia_pontos_ano": 0.122,
       "situacao": "piora",
-      "ano_setimo_selo": 2063,
+      "ano_setimo_selo": 2061,
       "ritmo": {
         "pt": "um novo selo se rompe a cada 12 anos",
         "en": "a new seal breaks every 12 years",
@@ -122,7 +122,7 @@
   ],
   "cavaleiros": {
     "conquista": {
-      "nota": 8.6,
+      "nota": 8.63,
       "cobertura": 0.5,
       "nome": {
         "pt": "Conquista",
@@ -312,24 +312,24 @@
       "licenca": "Domínio público (governo dos EUA)",
       "peso": 0.5,
       "informativo": false,
-      "nota": 9.62,
+      "nota": 9.78,
       "estimado": false,
-      "ultimo_dado": "2026-10-01",
+      "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
-        "pt": "outubro de 2026",
-        "en": "October 2026",
-        "es": "octubre de 2026"
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
       },
-      "valor": 107809.2,
+      "valor": 116800.363636,
       "valor_formatado": {
-        "pt": "107.809 CVEs no ano",
-        "en": "107,809 CVEs in the year",
-        "es": "107.809 CVE en el año"
+        "pt": "116.800 CVEs no ano",
+        "en": "116,800 CVEs in the year",
+        "es": "116.800 CVE en el año"
       },
       "valor_parcial": {
-        "pt": "projeção para o ano inteiro, com dados de jan a out",
-        "en": "full-year projection, with data from Jan to Oct",
-        "es": "proyección para el año completo, con datos de ene a oct"
+        "pt": "projeção para o ano inteiro, com dados de jan a nov",
+        "en": "full-year projection, with data from Jan to Nov",
+        "es": "proyección para el año completo, con datos de ene a nov"
       },
       "etiquetas": [
         "meio_peso",
@@ -477,24 +477,24 @@
       "licenca": "CC0 1.0",
       "peso": 0.0,
       "informativo": true,
-      "nota": 3.3,
+      "nota": 3.68,
       "estimado": false,
-      "ultimo_dado": "2026-10-01",
+      "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
-        "pt": "outubro de 2026",
-        "en": "October 2026",
-        "es": "octubre de 2026"
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
       },
-      "valor": 338.4,
+      "valor": 355.636364,
       "valor_formatado": {
-        "pt": "338 falhas exploradas no ano",
-        "en": "338 exploited flaws in the year",
-        "es": "338 fallas explotadas en el año"
+        "pt": "356 falhas exploradas no ano",
+        "en": "356 exploited flaws in the year",
+        "es": "356 fallas explotadas en el año"
       },
       "valor_parcial": {
-        "pt": "projeção para o ano inteiro, com dados de jan a out",
-        "en": "full-year projection, with data from Jan to Oct",
-        "es": "proyección para el año completo, con datos de ene a oct"
+        "pt": "projeção para o ano inteiro, com dados de jan a nov",
+        "en": "full-year projection, with data from Jan to Nov",
+        "es": "proyección para el año completo, con datos de ene a nov"
       },
       "etiquetas": [
         "informativo",
@@ -1130,7 +1130,7 @@
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "valor": 84.701332,
+      "valor": 84.691417,
       "valor_formatado": {
         "pt": "85 mm acima da média 1993–2008",
         "en": "85 mm above the 1993–2008 average",

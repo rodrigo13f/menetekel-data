@@ -756,10 +756,10 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2025,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,1
 2025,morte.peste.vacinacao,morte,85.0,4.0000,0
 2026,conquista.compute,conquista,940000000000.0,8.3622,0
-2026,conquista.cves,conquista,107809.20000000001,9.6175,0
+2026,conquista.cves,conquista,116800.36363636363,9.7783,0
 2026,conquista.democracia,conquista,0.3717542,8.5046,1
 2026,conquista.incidentes,conquista,,8.0000,1
-2026,conquista.kev,conquista,338.4,3.3044,0
+2026,conquista.kev,conquista,355.6363636363636,3.6782,0
 2026,fome.fpi,fome,,6.4745,0
 2026,fome.pobreza,fome,10.1,1.4572,1
 2026,fome.subnutricao,fome,7.8,4.4259,1
@@ -771,7 +771,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2026,morte.ambiente.biodiversidade,morte,0.74,9.3694,1
 2026,morte.ambiente.co2,morte,428.974,8.7632,0
 2026,morte.ambiente.desastres,morte,,1.5929,1
-2026,morte.ambiente.mar,morte,84.70133203274938,7.1175,0
+2026,morte.ambiente.mar,morte,84.69141688123422,7.1173,0
 2026,morte.ambiente.temperatura,morte,1.268,7.8400,0
 2026,morte.peste.emergencias,morte,1.5894428181818183,5.2095,0
 2026,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,1

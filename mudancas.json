@@ -1,6 +1,40 @@
 {
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-01",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2026-12-01",
+      "selos_antes": 4.02,
+      "selos_depois": 4.02,
+      "ano_setimo_selo_antes": 2063,
+      "ano_setimo_selo_depois": 2061,
+      "tendencia_antes": 0.117,
+      "tendencia_depois": 0.122,
+      "itens": [
+        {
+          "indicador": "conquista.cves",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-11-01",
+          "correcoes": 0,
+          "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "conquista.kev",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-11-01",
+          "correcoes": 0,
+          "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "morte.ambiente.mar",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 2,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": 0.0
+    },
     {
       "tipo": "dados",
       "data": "2026-11-30",

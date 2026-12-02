@@ -1,13 +1,13 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-02",
   "ano": 2026,
   "selos": 4.11,
   "selo_atual": 5,
   "fracao_selo_atual": 0.11,
   "total": 5.87,
-  "tendencia_pontos_ano": 0.149,
+  "tendencia_pontos_ano": 0.152,
   "situacao": "piora",
   "ano_setimo_selo": 2054,
   "momento_historico": {
@@ -25,14 +25,14 @@
     "es": "En el libro del Apocalipsis, un rollo está cerrado con siete sellos. Al abrir los cuatro primeros, salen cuatro jinetes: Conquista, Guerra, Hambre y Muerte (Ap 6). Aquí esa imagen es una metáfora: los sellos miden, con datos oficiales, cuánto se acerca el mundo al colapso. No es una profecía."
   },
   "em_poucas_palavras": {
-    "pt": "O Mene Tekel reúne 22 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 10 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel brings together 22 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 10 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel reúne 22 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 10 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel reúne 22 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 9 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel brings together 22 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 9 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel reúne 22 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 9 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "em_poucas_palavras_curto": {
-    "pt": "O Mene Tekel mede o risco global com 22 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 10 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel measures global risk with 22 official indicators. At the current pace, a new seal breaks every 10 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel mide el riesgo global con 22 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 10 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel mede o risco global com 22 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 9 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel measures global risk with 22 official indicators. At the current pace, a new seal breaks every 9 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel mide el riesgo global con 22 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 9 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "resumo": {
     "pt": "O mundo melhorou de 1990 a 2013 e piora desde então: hoje está no pior nível da série. Quem mais pesa é a Conquista: inteligência artificial, cibersegurança e o recuo da democracia. Mas não está escrito: se o mundo voltasse ao ritmo de 1990–1999, os selos começariam a se fechar.",
@@ -40,13 +40,13 @@
     "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy está en el peor nivel de la serie. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
   },
   "ritmo": {
-    "tendencia_pontos_ano": 0.149,
-    "anos_por_selo": 9.6,
+    "tendencia_pontos_ano": 0.152,
+    "anos_por_selo": 9.4,
     "comparacao_desde": 2024,
     "frase": {
-      "pt": "No ritmo atual, um novo selo se rompe a cada 10 anos.",
-      "en": "At the current pace, a new seal breaks every 10 years.",
-      "es": "Al ritmo actual, un nuevo sello se rompe cada 10 años."
+      "pt": "No ritmo atual, um novo selo se rompe a cada 9 anos.",
+      "en": "At the current pace, a new seal breaks every 9 years.",
+      "es": "Al ritmo actual, un nuevo sello se rompe cada 9 años."
     }
   },
   "cenarios": [
@@ -54,13 +54,13 @@
       "id": "atual",
       "de": 2022,
       "ate": 2026,
-      "tendencia_pontos_ano": 0.149,
+      "tendencia_pontos_ano": 0.152,
       "situacao": "piora",
       "ano_setimo_selo": 2054,
       "ritmo": {
-        "pt": "um novo selo se rompe a cada 10 anos",
-        "en": "a new seal breaks every 10 years",
-        "es": "un nuevo sello se rompe cada 10 años"
+        "pt": "um novo selo se rompe a cada 9 anos",
+        "en": "a new seal breaks every 9 years",
+        "es": "un nuevo sello se rompe cada 9 años"
       },
       "titulo": {
         "pt": "Ritmo atual (2022–2026)",
@@ -211,7 +211,7 @@
       ]
     },
     "morte": {
-      "nota": 6.33,
+      "nota": 6.35,
       "cobertura": 0.57,
       "nome": {
         "pt": "Morte",
@@ -321,11 +321,11 @@
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "valor": 116800.363636,
+      "valor": 116798.181818,
       "valor_formatado": {
-        "pt": "116.800 CVEs no ano",
-        "en": "116,800 CVEs in the year",
-        "es": "116.800 CVE en el año"
+        "pt": "116.798 CVEs no ano",
+        "en": "116,798 CVEs in the year",
+        "es": "116.798 CVE en el año"
       },
       "valor_parcial": {
         "pt": "projeção para o ano inteiro, com dados de jan a nov",
@@ -1276,24 +1276,19 @@
       "licenca": "Fato público",
       "peso": 1.0,
       "informativo": false,
-      "nota": 5.21,
+      "nota": 5.32,
       "estimado": false,
-      "ultimo_dado": "2026-11-01",
+      "ultimo_dado": "2026-12-01",
       "ultimo_dado_texto": {
-        "pt": "novembro de 2026",
-        "en": "November 2026",
-        "es": "noviembre de 2026"
+        "pt": "dezembro de 2026",
+        "en": "December 2026",
+        "es": "diciembre de 2026"
       },
-      "valor": 1.589443,
+      "valor": 1.623656,
       "valor_formatado": {
-        "pt": "1,59 emergências ativas por dia",
-        "en": "1.59 active emergencies per day",
-        "es": "1,59 emergencias activas por día"
-      },
-      "valor_parcial": {
-        "pt": "média de jan a nov",
-        "en": "average from Jan to Nov",
-        "es": "promedio de ene a nov"
+        "pt": "1,62 emergências ativas por dia",
+        "en": "1.62 active emergencies per day",
+        "es": "1,62 emergencias activas por día"
       },
       "etiquetas": [
         "meta"

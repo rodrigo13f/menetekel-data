@@ -88,6 +88,233 @@
       }
     }
   },
+  "regras": [
+    {
+      "id": "fontes",
+      "titulo": {
+        "pt": "Fontes",
+        "en": "Sources",
+        "es": "Fuentes"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Usamos só dados oficiais e abertos: Our World in Data, Banco Mundial, FAO, OMS, ACNUR, NASA, NOAA, NIST/NVD, CISA e o Relatório Global sobre Crises Alimentares, entre outras.",
+            "en": "We use only official, open data: Our World in Data, World Bank, FAO, WHO, UNHCR, NASA, NOAA, NIST/NVD, CISA and the Global Report on Food Crises, among others.",
+            "es": "Usamos solo datos oficiales y abiertos: Our World in Data, Banco Mundial, FAO, OMS, ACNUR, NASA, NOAA, NIST/NVD, CISA y el Informe Mundial sobre las Crisis Alimentarias, entre otras."
+          }
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Cada indicador traz sua origem e sua licença. Nenhum valor é inventado.",
+            "en": "Every indicator shows its source and licence. No value is made up.",
+            "es": "Cada indicador muestra su origen y su licencia. Ningún valor es inventado."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nota",
+      "titulo": {
+        "pt": "De dado a nota",
+        "en": "From data to score",
+        "es": "Del dato a la nota"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Cada indicador vira uma nota de 0 a 10, entre duas âncoras fixas.",
+            "en": "Each indicator becomes a score from 0 to 10, between two fixed anchors.",
+            "es": "Cada indicador se convierte en una nota de 0 a 10, entre dos anclas fijas."
+          }
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "O 0 é o mundo sem o problema sempre que isso existe: fome e pobreza extrema erradicadas, nenhuma ogiva nuclear, nenhum conflito, ninguém forçado a fugir, a meta global de vacinação cumprida. Onde não existe um zero com sentido (gasto militar, preço dos alimentos, vulnerabilidades de software), usamos a faixa histórica. O 10 é um pouco além do pior nível registrado desde 1990.",
+            "en": "0 is the world without the problem whenever that exists: hunger and extreme poverty eradicated, no nuclear warheads, no conflicts, no one forced to flee, the global vaccination target met. Where there is no meaningful zero (military spending, food prices, software vulnerabilities), we use the historical range. 10 is a little beyond the worst level recorded since 1990.",
+            "es": "El 0 es el mundo sin el problema siempre que eso existe: hambre y pobreza extrema erradicadas, ninguna ojiva nuclear, ningún conflicto, nadie obligado a huir, la meta mundial de vacunación cumplida. Donde no existe un cero con sentido (gasto militar, precio de los alimentos, vulnerabilidades de software), usamos el rango histórico. El 10 es un poco más allá del peor nivel registrado desde 1990."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cavaleiros",
+      "titulo": {
+        "pt": "Cavaleiros",
+        "en": "Horsemen",
+        "es": "Jinetes"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Cada cavaleiro é a média ponderada dos seus indicadores. A maioria pesa 1; alguns pesam metade, quando o número também cresce porque se registra mais ou quando anda junto com outro. Na Conquista, metade é democracia e metade é risco digital. Em Morte, Peste e Ambiente pesam igual.",
+            "en": "Each horseman is the weighted average of its indicators. Most weigh 1; some weigh half, when the number also grows because more gets reported or when it moves together with another. In Conquest, half is democracy and half is digital risk. In Death, Pestilence and Environment weigh the same.",
+            "es": "Cada jinete es el promedio ponderado de sus indicadores. La mayoría pesa 1; algunos pesan la mitad, cuando el número también crece porque se registra más o cuando va junto con otro. En Conquista, la mitad es democracia y la mitad es riesgo digital. En Muerte, Peste y Ambiente pesan igual."
+          }
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Os indicadores informativos têm nota e aparecem no site, mas não entram na conta.",
+            "en": "Informational indicators have a score and appear on the site, but do not enter the calculation.",
+            "es": "Los indicadores informativos tienen nota y aparecen en el sitio, pero no entran en el cálculo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "total",
+      "titulo": {
+        "pt": "Índice total",
+        "en": "Total index",
+        "es": "Índice total"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Os quatro cavaleiros pesam igual. Há também interações entre pares: guerra × fome, guerra × conquista, fome × morte, guerra × morte e conquista × morte. Os riscos se reforçam: quando dois sobem juntos, o risco cresce mais que a soma.",
+            "en": "The four horsemen weigh the same. There are also interactions between pairs: war × famine, war × conquest, famine × death, war × death and conquest × death. Risks reinforce each other: when two rise together, the risk grows more than the sum.",
+            "es": "Los cuatro jinetes pesan igual. También hay interacciones entre pares: guerra × hambre, guerra × conquista, hambre × muerte, guerra × muerte y conquista × muerte. Los riesgos se refuerzan: cuando dos suben juntos, el riesgo crece más que la suma."
+          }
+        }
+      ]
+    },
+    {
+      "id": "selos",
+      "titulo": {
+        "pt": "Selos",
+        "en": "Seals",
+        "es": "Sellos"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "O total, de 0 a 10, vira selos: total × 0,7. O sétimo selo só se rompe com todos os indicadores no limite.",
+            "en": "The total, from 0 to 10, becomes seals: total × 0.7. The seventh seal only breaks with every indicator at its limit.",
+            "es": "El total, de 0 a 10, se convierte en sellos: total × 0,7. El séptimo sello solo se rompe con todos los indicadores en el límite."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tendencia",
+      "titulo": {
+        "pt": "Tendência e data",
+        "en": "Trend and date",
+        "es": "Tendencia y fecha"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "A tendência usa os últimos 5 anos, por um método robusto a anos atípicos. A data é sempre condicional: \"no ritmo atual\". Nunca é uma previsão.",
+            "en": "The trend uses the last 5 years, with a method that resists unusual years. The date is always conditional: \"at the current pace\". It is never a forecast.",
+            "es": "La tendencia usa los últimos 5 años, con un método resistente a años atípicos. La fecha es siempre condicional: \"al ritmo actual\". Nunca es una previsión."
+          }
+        }
+      ]
+    },
+    {
+      "id": "estimados",
+      "titulo": {
+        "pt": "Anos estimados",
+        "en": "Estimated years",
+        "es": "Años estimados"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Quando uma fonte ainda não publicou o dado de um ano, repetimos o último valor oficial ou interpolamos entre dois valores oficiais, e marcamos esse ano como \"estimado\".",
+            "en": "When a source has not yet published a year's figure, we repeat the latest official value or interpolate between two official values, and mark that year as \"estimated\".",
+            "es": "Cuando una fuente aún no publicó el dato de un año, repetimos el último valor oficial o interpolamos entre dos valores oficiales, y marcamos ese año como \"estimado\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "limitacoes",
+      "titulo": {
+        "pt": "Limitações conhecidas",
+        "en": "Known limitations",
+        "es": "Limitaciones conocidas"
+      },
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "pt": "**Vulnerabilidades de software e incidentes com IA** têm viés de reporte: o número cresce também porque mais gente reporta. Por isso pesam metade.",
+              "en": "**Software vulnerabilities and AI incidents** have a reporting bias: the number also grows because more people report. That is why they weigh half.",
+              "es": "**Las vulnerabilidades de software y los incidentes con IA** tienen sesgo de reporte: el número crece también porque más gente reporta. Por eso pesan la mitad."
+            },
+            {
+              "pt": "**A fronteira da IA** (computação de treino) é só informativa: mede capacidade, não dano, e cresce num ritmo quase garantido. A IA entra na conta pelos incidentes.",
+              "en": "**The AI frontier** (training compute) is informational only: it measures capability, not harm, and grows at an almost guaranteed pace. AI enters the calculation through incidents.",
+              "es": "**La frontera de la IA** (cómputo de entrenamiento) es solo informativa: mide capacidad, no daño, y crece a un ritmo casi garantizado. La IA entra en el cálculo por los incidentes."
+            },
+            {
+              "pt": "**A crise alimentar aguda** pesa metade: a série começa em 2016 e os países analisados mudam a cada ano.",
+              "en": "**Acute food crisis** weighs half: the series starts in 2016 and the countries analysed change every year.",
+              "es": "**La crisis alimentaria aguda** pesa la mitad: la serie empieza en 2016 y los países analizados cambian cada año."
+            },
+            {
+              "pt": "**Pessoas afetadas por desastres** aparecem só como informação: o número cai com alertas e defesa civil, mesmo com o clima piorando. Os alertas de surto da OMS foram descartados por inconsistência nas datas.",
+              "en": "**People affected by disasters** are shown for information only: the number falls with warnings and civil defence, even as the climate worsens. WHO outbreak alerts were dropped because of inconsistent dates.",
+              "es": "**Las personas afectadas por desastres** aparecen solo como información: el número cae con alertas y defensa civil, incluso con el clima empeorando. Las alertas de brotes de la OMS se descartaron por inconsistencias en las fechas."
+            },
+            {
+              "pt": "**A contagem de ogivas** caiu desde a Guerra Fria, enquanto o risco militar mudou de forma: drones, mísseis e ataques cibernéticos ainda não entram na conta.",
+              "en": "**The warhead count** has fallen since the Cold War, while military risk changed shape: drones, missiles and cyberattacks are not counted yet.",
+              "es": "**El recuento de ojivas** cayó desde la Guerra Fría, mientras el riesgo militar cambió de forma: drones, misiles y ciberataques aún no entran en el cálculo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "versoes",
+      "titulo": {
+        "pt": "Versões",
+        "en": "Versions",
+        "es": "Versiones"
+      },
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "pt": "**1.3.0** (01/12/2026): vacinação com 0 = meta global de 90%; computação de IA passa a ser informativa; entra a crise alimentar aguda. O índice de 2026 foi de 4,02 para 4,11 selos, e a data do sétimo selo de 2061 para 2054.",
+              "en": "**1.3.0** (01/12/2026): vaccination with 0 = the 90% global target; AI compute becomes informational; acute food crisis enters. The 2026 index went from 4.02 to 4.11 seals, and the seventh-seal date from 2061 to 2054.",
+              "es": "**1.3.0** (01/12/2026): vacunación con 0 = meta mundial del 90%; el cómputo de IA pasa a ser informativo; entra la crisis alimentaria aguda. El índice de 2026 pasó de 4,02 a 4,11 sellos, y la fecha del séptimo sello de 2061 a 2054."
+            },
+            {
+              "pt": "**1.2.0** (26/11/2026): entram pessoas forçadas a fugir, CO₂ na atmosfera, nível do mar e falhas de software exploradas (informativo). O índice de 2026 foi de 3,90 para 4,01 selos.",
+              "en": "**1.2.0** (26/11/2026): people forced to flee, atmospheric CO₂, sea level and exploited software flaws (informational) enter. The 2026 index went from 3.90 to 4.01 seals.",
+              "es": "**1.2.0** (26/11/2026): entran personas obligadas a huir, CO₂ en la atmósfera, nivel del mar y fallas de software explotadas (informativo). El índice de 2026 pasó de 3,90 a 4,01 sellos."
+            },
+            {
+              "pt": "**1.1.0** (24/11/2026): o 0 passou a ser o mundo sem o problema, e não o melhor nível já registrado. O índice de 2026 foi de 3,0 para 3,9 selos: a régua ficou mais exigente, o mundo não piorou de um dia para o outro. A série inteira desde 1990 foi recalculada.",
+              "en": "**1.1.0** (24/11/2026): 0 became the world without the problem, not the best level on record. The 2026 index went from 3.0 to 3.9 seals: the scale became stricter, the world did not get worse overnight. The whole series since 1990 was recalculated.",
+              "es": "**1.1.0** (24/11/2026): el 0 pasó a ser el mundo sin el problema, y no el mejor nivel registrado. El índice de 2026 pasó de 3,0 a 3,9 sellos: la escala se volvió más exigente, el mundo no empeoró de un día para otro. Toda la serie desde 1990 fue recalculada."
+            },
+            {
+              "pt": "**1.0.0** (04/11/2026): primeira versão.",
+              "en": "**1.0.0** (04/11/2026): first version.",
+              "es": "**1.0.0** (04/11/2026): primera versión."
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "indicadores": [
     {
       "id": "conquista.compute",

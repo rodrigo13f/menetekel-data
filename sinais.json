@@ -1,0 +1,45 @@
+{
+ "atualizado_em": "2026-12-03T22:32:14+00:00",
+ "sinais": [
+  {
+   "id": 1,
+   "data": "2026-09-10",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.temperatura",
+   "titulo": {
+    "en": "August ties as the hottest month ever measured",
+    "es": "Agosto empata como el mes más caluroso jamás medido",
+    "pt": "Agosto empata como o mês mais quente já medido"
+   },
+   "resumo": {
+    "en": "Earth was 1.65 °C above pre-industrial levels, beyond the 1.5 °C limit again for the first time since November 2025. The record is shared with July 2023.",
+    "es": "La Tierra estuvo 1,65 °C por encima del nivel preindustrial, de nuevo más allá del límite de 1,5 °C, algo que no ocurría desde noviembre de 2025. El récord se comparte con julio de 2023.",
+    "pt": "A Terra ficou 1,65 °C acima do nível pré-industrial, de novo além do limite de 1,5 °C, o que não acontecia desde novembro de 2025. O recorde é dividido com julho de 2023."
+   },
+   "fonte": {
+    "nome": "Copernicus (UE)",
+    "link": "https://climate.copernicus.eu/copernicus-august-was-worlds-joint-hottest-month-record-pushing-global-temperatures-back-above"
+   }
+  },
+  {
+   "id": 2,
+   "data": "2026-06-22",
+   "cavaleiro": "conquista",
+   "indicador": null,
+   "titulo": {
+    "en": "US speeds up the switch to cryptography built for the quantum era",
+    "es": "EE. UU. adelanta el cambio a una criptografía para la era cuántica",
+    "pt": "EUA antecipam a troca da criptografia para a era dos computadores quânticos"
+   },
+   "resumo": {
+    "en": "An executive order requires the US government to adopt post-quantum cryptography by 2030 and 2031, before quantum computers can break today's protection. The previous deadline was 2035.",
+    "es": "Una orden ejecutiva obliga al gobierno de EE. UU. a adoptar criptografía poscuántica para 2030 y 2031, antes de que las computadoras cuánticas puedan romper la protección actual. El plazo anterior era 2035.",
+    "pt": "Uma ordem executiva manda o governo americano adotar criptografia pós-quântica até 2030 e 2031, antes que computadores quânticos consigam quebrar a proteção usada hoje. O prazo anterior era 2035."
+   },
+   "fonte": {
+    "nome": "Casa Branca (EUA)",
+    "link": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+   }
+  }
+ ]
+}

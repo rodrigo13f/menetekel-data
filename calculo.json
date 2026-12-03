@@ -1,6 +1,11 @@
 {
   "ano": 2026,
   "versao_metodologia": "1.3.0",
+  "passos_intro": {
+    "pt": "O mapa acima mostra as ligações. Abaixo, cada uma delas com os números de hoje.",
+    "en": "The map above shows the connections. Below, each of them with today's numbers.",
+    "es": "El mapa de arriba muestra las conexiones. Abajo, cada una con los números de hoy."
+  },
   "passos": {
     "indicador": {
       "titulo": {
@@ -1543,6 +1548,30 @@
       "pt": "(10 − 5,87) ÷ 0,152 = 27,2 → 2054",
       "en": "(10 − 5.87) ÷ 0.152 = 27.2 → 2054",
       "es": "(10 − 5,87) ÷ 0,152 = 27,2 → 2054"
+    },
+    "faixa": {
+      "de": 2053,
+      "ate": 2075,
+      "curta": {
+        "pt": "2053–2075",
+        "en": "2053–2075",
+        "es": "2053–2075"
+      },
+      "entre": {
+        "pt": "entre 2053 e 2075",
+        "en": "between 2053 and 2075",
+        "es": "entre 2053 y 2075"
+      },
+      "frase": {
+        "pt": "No ritmo atual, o sétimo selo se rompe entre 2053 e 2075.",
+        "en": "At the current pace, the seventh seal breaks between 2053 and 2075.",
+        "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2075."
+      },
+      "explicacao": {
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,157 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.157 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,157 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
+      }
     }
   }
 }

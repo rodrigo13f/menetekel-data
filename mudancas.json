@@ -44,11 +44,11 @@
       "tendencia_depois": 0.122,
       "itens": [
         {
-          "indicador": "conquista.cves",
-          "novos_periodos": 1,
-          "ultimo_periodo": "2026-11-01",
-          "correcoes": 0,
-          "cavaleiro": "conquista"
+          "indicador": "morte.ambiente.mar",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 2,
+          "cavaleiro": "morte"
         },
         {
           "indicador": "conquista.kev",
@@ -58,11 +58,11 @@
           "cavaleiro": "conquista"
         },
         {
-          "indicador": "morte.ambiente.mar",
-          "novos_periodos": 0,
-          "ultimo_periodo": null,
-          "correcoes": 2,
-          "cavaleiro": "morte"
+          "indicador": "conquista.cves",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-11-01",
+          "correcoes": 0,
+          "cavaleiro": "conquista"
         }
       ],
       "delta_selos": 0.0

@@ -87,6 +87,59 @@
       ]
     },
     {
+      "id": "como_funciona",
+      "titulo": {
+        "pt": "Como funciona por dentro",
+        "en": "How it works inside",
+        "es": "Cómo funciona por dentro"
+      },
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "Para quem gosta de tecnologia, um resumo do caminho que os dados fazem:",
+            "en": "For those who like technology, a summary of the path the data take:",
+            "es": "Para quien le gusta la tecnología, un resumen del camino que hacen los datos:"
+          }
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "pt": "**Coleta:** um motor escrito em Python busca, todo dia de madrugada, os dados nas fontes oficiais (APIs e arquivos públicos) e confere cada valor antes de guardar. Valor estranho fica separado e não entra no índice.",
+              "en": "**Collection:** an engine written in Python fetches the data from official sources (APIs and public files) every day before dawn and checks each value before storing it. Odd values are set aside and do not enter the index.",
+              "es": "**Recolección:** un motor escrito en Python busca cada madrugada los datos en las fuentes oficiales (APIs y archivos públicos) y verifica cada valor antes de guardarlo. Un valor extraño queda aparte y no entra en el índice."
+            },
+            {
+              "pt": "**Histórico:** tudo fica num banco de dados PostgreSQL. Nada é apagado: quando uma fonte corrige um número, a correção vira um registro novo.",
+              "en": "**History:** everything is kept in a PostgreSQL database. Nothing is deleted: when a source corrects a number, the correction becomes a new record.",
+              "es": "**Historial:** todo queda en una base de datos PostgreSQL. Nada se borra: cuando una fuente corrige un número, la corrección se vuelve un registro nuevo."
+            },
+            {
+              "pt": "**Conta:** o mesmo motor calcula notas, cavaleiros, selos e tendência seguindo a metodologia publicada, e escreve os textos com os números do dia.",
+              "en": "**Calculation:** the same engine computes scores, horsemen, seals and trend following the published methodology, and writes the texts with the day's numbers.",
+              "es": "**Cálculo:** el mismo motor calcula notas, jinetes, sellos y tendencia según la metodología publicada, y escribe los textos con los números del día."
+            },
+            {
+              "pt": "**Publicação:** o resultado vai em arquivos abertos (JSON e CSV) para um [repositório público no GitHub](https://github.com/rodrigo13f/menetekel-data). O site só lê esses arquivos: o que você vê aqui é o que qualquer pessoa pode baixar.",
+              "en": "**Publication:** the result goes out as open files (JSON and CSV) to a [public GitHub repository](https://github.com/rodrigo13f/menetekel-data). The site only reads those files: what you see here is what anyone can download.",
+              "es": "**Publicación:** el resultado sale en archivos abiertos (JSON y CSV) a un [repositorio público en GitHub](https://github.com/rodrigo13f/menetekel-data). El sitio solo lee esos archivos: lo que ves aquí es lo que cualquiera puede descargar."
+            },
+            {
+              "pt": "**Automação:** um fluxo no n8n dispara a rotina diária e avisa a equipe quando uma fonte falha ou o índice muda de forma relevante. O motor roda em contêineres Docker, num servidor da EForce.",
+              "en": "**Automation:** an n8n workflow triggers the daily routine and alerts the team when a source fails or the index changes significantly. The engine runs in Docker containers on an EForce server.",
+              "es": "**Automatización:** un flujo en n8n dispara la rutina diaria y avisa al equipo cuando una fuente falla o el índice cambia de forma relevante. El motor corre en contenedores Docker, en un servidor de EForce."
+            },
+            {
+              "pt": "**Site:** feito em React, lendo só os arquivos publicados. Tudo em três idiomas.",
+              "en": "**Site:** built in React, reading only the published files. Everything in three languages.",
+              "es": "**Sitio:** hecho en React, leyendo solo los archivos publicados. Todo en tres idiomas."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "creditos",
       "titulo": {
         "pt": "Créditos",

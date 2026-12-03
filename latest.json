@@ -10,6 +10,40 @@
   "tendencia_pontos_ano": 0.152,
   "situacao": "piora",
   "ano_setimo_selo": 2054,
+  "data_exibir": "fixa",
+  "faixa_setimo_selo": {
+    "de": 2053,
+    "ate": 2075,
+    "curta": {
+      "pt": "2053–2075",
+      "en": "2053–2075",
+      "es": "2053–2075"
+    },
+    "entre": {
+      "pt": "entre 2053 e 2075",
+      "en": "between 2053 and 2075",
+      "es": "entre 2053 y 2075"
+    },
+    "frase": {
+      "pt": "No ritmo atual, o sétimo selo se rompe entre 2053 e 2075.",
+      "en": "At the current pace, the seventh seal breaks between 2053 and 2075.",
+      "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2075."
+    },
+    "explicacao": {
+      "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,157 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
+      "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.157 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
+      "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,157 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
+    }
+  },
+  "marco_quatro_cavaleiros": {
+    "ano": 2025,
+    "aberto_hoje": true,
+    "texto": {
+      "pt": "**Os quatro cavaleiros já saíram.** Em 2025, o índice passou de 4 selos pela primeira vez desde 1990. No Apocalipse, a abertura dos quatro primeiros selos solta os quatro cavaleiros; aqui, quer dizer que guerra, fome, doença e o poder fora de controle já pesam juntos no mundo. Não é o fim: ainda faltam três selos, e cada selo rompido pode voltar a se fechar.",
+      "en": "**The four horsemen are already out.** In 2025, the index passed 4 seals for the first time since 1990. In Revelation, opening the first four seals releases the four horsemen; here, it means that war, hunger, disease and power out of control already weigh together on the world. It is not the end: three seals remain, and every broken seal can close again.",
+      "es": "**Los cuatro jinetes ya salieron.** En 2025, el índice pasó de 4 sellos por primera vez desde 1990. En el Apocalipsis, la apertura de los cuatro primeros sellos suelta a los cuatro jinetes; aquí, quiere decir que la guerra, el hambre, la enfermedad y el poder fuera de control ya pesan juntos en el mundo. No es el fin: aún faltan tres sellos, y cada sello roto puede volver a cerrarse."
+    }
+  },
   "momento_historico": {
     "tipo": "desde_inicio",
     "ano": 1990

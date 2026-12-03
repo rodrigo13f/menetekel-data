@@ -405,11 +405,11 @@
           "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
         }
       ],
-      "valor": 116798.181818,
+      "valor": 116797.090909,
       "valor_formatado": {
-        "pt": "116.798 CVEs no ano",
-        "en": "116,798 CVEs in the year",
-        "es": "116.798 CVE en el año"
+        "pt": "116.797 CVEs no ano",
+        "en": "116,797 CVEs in the year",
+        "es": "116.797 CVE en el año"
       },
       "piso": 894.0,
       "teto": 130443.4447,
@@ -1453,7 +1453,7 @@
         "a": "guerra",
         "b": "conquista",
         "coeficiente": 0.05,
-        "termo": 0.2326,
+        "termo": 0.2325,
         "formula": {
           "pt": "0,05 × 5,35 × 8,70 ÷ 10 = 0,233",
           "en": "0.05 × 5.35 × 8.70 ÷ 10 = 0.233",

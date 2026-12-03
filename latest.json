@@ -39,9 +39,9 @@
     "ano": 2025,
     "aberto_hoje": true,
     "texto": {
-      "pt": "**Os quatro cavaleiros já saíram.** Em 2025, o índice passou de 4 selos pela primeira vez desde 1990. No Apocalipse, a abertura dos quatro primeiros selos solta os quatro cavaleiros; aqui, quer dizer que guerra, fome, doença e o poder fora de controle já pesam juntos no mundo. Não é o fim: ainda faltam três selos, e cada selo rompido pode voltar a se fechar.",
-      "en": "**The four horsemen are already out.** In 2025, the index passed 4 seals for the first time since 1990. In Revelation, opening the first four seals releases the four horsemen; here, it means that war, hunger, disease and power out of control already weigh together on the world. It is not the end: three seals remain, and every broken seal can close again.",
-      "es": "**Los cuatro jinetes ya salieron.** En 2025, el índice pasó de 4 sellos por primera vez desde 1990. En el Apocalipsis, la apertura de los cuatro primeros sellos suelta a los cuatro jinetes; aquí, quiere decir que la guerra, el hambre, la enfermedad y el poder fuera de control ya pesan juntos en el mundo. No es el fin: aún faltan tres sellos, y cada sello roto puede volver a cerrarse."
+      "pt": "**Na imagem do Apocalipse, os quatro cavaleiros já saíram.** Em 2025, o índice passou de 4 selos pela primeira vez desde 1990. No Apocalipse, a abertura dos quatro primeiros selos solta os quatro cavaleiros; aqui, quer dizer que guerra, fome, doença e o poder fora de controle já pesam juntos no mundo. Não é o fim: ainda faltam três selos, e cada selo rompido pode voltar a se fechar.",
+      "en": "**In the imagery of Revelation, the four horsemen are already out.** In 2025, the index passed 4 seals for the first time since 1990. In Revelation, opening the first four seals releases the four horsemen; here, it means that war, hunger, disease and power out of control already weigh together on the world. It is not the end: three seals remain, and every broken seal can close again.",
+      "es": "**En la imagen del Apocalipsis, los cuatro jinetes ya salieron.** En 2025, el índice pasó de 4 sellos por primera vez desde 1990. En el Apocalipsis, la apertura de los cuatro primeros sellos suelta a los cuatro jinetes; aquí, quiere decir que la guerra, el hambre, la enfermedad y el poder fuera de control ya pesan juntos en el mundo. No es el fin: aún faltan tres sellos, y cada sello roto puede volver a cerrarse."
     }
   },
   "momento_historico": {
@@ -928,7 +928,7 @@
       "cavaleiro": "guerra",
       "subindice": null,
       "nome": "Mortes em conflitos armados por 100 mil habitantes",
-      "fonte": "UCDP (via Our World in Data); ACLED para o ano corrente",
+      "fonte": "UCDP (via Our World in Data)",
       "fonte_url": "https://ucdp.uu.se",
       "nome_curto": {
         "pt": "Mortes em conflitos armados",

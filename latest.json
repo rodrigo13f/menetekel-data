@@ -1,7 +1,7 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-04",
   "ano": 2026,
   "selos": 4.11,
   "selo_atual": 5,
@@ -355,11 +355,11 @@
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "valor": 116797.090909,
+      "valor": 116796.0,
       "valor_formatado": {
-        "pt": "116.797 CVEs no ano",
-        "en": "116,797 CVEs in the year",
-        "es": "116.797 CVE en el año"
+        "pt": "116.796 CVEs no ano",
+        "en": "116,796 CVEs in the year",
+        "es": "116.796 CVE en el año"
       },
       "valor_parcial": {
         "pt": "projeção para o ano inteiro, com dados de jan a nov",

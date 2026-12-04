@@ -372,5 +372,124 @@
       "morte": 6.35,
       "estimado": false
     }
-  ]
+  ],
+  "comentarios": {
+    "cavaleiros": {
+      "pt": "Desde 1990, subiram Conquista (de 4,91 para 8,70) e Morte (de 4,99 para 6,35); caíram Fome (de 5,83 para 4,80) e Guerra (de 6,13 para 5,35). O conjunto teve seu ponto mais baixo em 2013; desde então, os quatro subiram. Hoje, o mais alto é Conquista (8,70) e o mais baixo, Fome (4,80).",
+      "en": "Since 1990, Conquest (from 4.91 to 8.70) and Death (from 4.99 to 6.35) rose; Famine (from 5.83 to 4.80) and War (from 6.13 to 5.35) fell. Together they hit their lowest point in 2013; since then, all four have risen. Today the highest is Conquest (8.70) and the lowest, Famine (4.80).",
+      "es": "Desde 1990, subieron Conquista (de 4,91 a 8,70) y Muerte (de 4,99 a 6,35); bajaron Hambre (de 5,83 a 4,80) y Guerra (de 6,13 a 5,35). El conjunto tuvo su punto más bajo en 2013; desde entonces, los cuatro subieron. Hoy, el más alto es Conquista (8,70) y el más bajo, Hambre (4,80)."
+    },
+    "indicadores": {
+      "conquista.compute": {
+        "pt": "A série começa em 1990, com 0 petaFLOP; o dado oficial mais recente, de 2026, é 940 bilhões de petaFLOP. O pior ano foi 2026 (nota 8,36) e o melhor, 2012 (0,00). Desde 2021, piorou: a nota subiu de 5,84 para 8,36. Este indicador é só informativo: aparece no site, mas não entra na conta.",
+        "en": "The series starts in 1990, at 0 petaFLOP; the latest official figure, for 2026, is 940 billion petaFLOP. The worst year was 2026 (score 8.36) and the best, 2012 (0.00). Since 2021, it has worsened: the score rose from 5.84 to 8.36. This indicator is informational only: it appears on the site but does not enter the calculation.",
+        "es": "La serie empieza en 1990, con 0 petaFLOP; el dato oficial más reciente, de 2026, es 940 mil millones de petaFLOP. El peor año fue 2026 (nota 8,36) y el mejor, 2012 (0,00). Desde 2021, empeoró: la nota subió de 5,84 a 8,36. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo."
+      },
+      "conquista.cves": {
+        "pt": "A série começa em 1999, com 894 CVEs no ano; o dado oficial mais recente, de 2026, é 116.796 CVEs no ano. O pior ano foi 2026 (nota 9,78) e o melhor, 1999 (0,00). Desde 2021, piorou: a nota subiu de 6,25 para 9,78.",
+        "en": "The series starts in 1999, at 894 CVEs in the year; the latest official figure, for 2026, is 116,796 CVEs in the year. The worst year was 2026 (score 9.78) and the best, 1999 (0.00). Since 2021, it has worsened: the score rose from 6.25 to 9.78.",
+        "es": "La serie empieza en 1999, con 894 CVE en el año; el dato oficial más reciente, de 2026, es 116.796 CVE en el año. El peor año fue 2026 (nota 9,78) y el mejor, 1999 (0,00). Desde 2021, empeoró: la nota subió de 6,25 a 9,78."
+      },
+      "conquista.democracia": {
+        "pt": "A série começa em 1990, com 0,320 no índice de 0 a 1; o dado oficial mais recente, de 2025, é 0,372 no índice de 0 a 1. O pior ano foi 1990 (nota 9,54) e o melhor, 2012 (7,71). Desde 2021, piorou: a nota subiu de 8,17 para 8,50. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1990, at 0.320 on the 0–1 index; the latest official figure, for 2025, is 0.372 on the 0–1 index. The worst year was 1990 (score 9.54) and the best, 2012 (7.71). Since 2021, it has worsened: the score rose from 8.17 to 8.50. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1990, con 0,320 en el índice de 0 a 1; el dato oficial más reciente, de 2025, es 0,372 en el índice de 0 a 1. El peor año fue 1990 (nota 9,54) y el mejor, 2012 (7,71). Desde 2021, empeoró: la nota subió de 8,17 a 8,50. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "conquista.incidentes": {
+        "pt": "A série começa em 2012, com nota 0,56; em 2025, a nota é 8,00. O pior ano foi 2025 (nota 8,00) e o melhor, 2013 (0,00). Desde 2021, piorou: a nota subiu de 4,98 para 8,00. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano. A licença da fonte não permite republicar os valores; mostramos só a nota.",
+        "en": "The series starts in 2012, with a score of 0.56; in 2025, the score is 8.00. The worst year was 2025 (score 8.00) and the best, 2013 (0.00). Since 2021, it has worsened: the score rose from 4.98 to 8.00. The 2026 value is estimated: the source has not published the year's figure yet. The source's licence does not allow republishing the values; we show only the score.",
+        "es": "La serie empieza en 2012, con nota 0,56; en 2025, la nota es 8,00. El peor año fue 2025 (nota 8,00) y el mejor, 2013 (0,00). Desde 2021, empeoró: la nota subió de 4,98 a 8,00. El valor de 2026 es estimado: la fuente aún no publicó el dato del año. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
+      },
+      "conquista.kev": {
+        "pt": "A série começa em 2022, com 555 falhas exploradas no ano; o dado oficial mais recente, de 2026, é 356 falhas exploradas no ano. O pior ano foi 2022 (nota 8,00) e o melhor, 2024 (0,00). Desde 2022, melhorou: a nota caiu de 8,00 para 3,68. Este indicador é só informativo: aparece no site, mas não entra na conta.",
+        "en": "The series starts in 2022, at 555 exploited flaws in the year; the latest official figure, for 2026, is 356 exploited flaws in the year. The worst year was 2022 (score 8.00) and the best, 2024 (0.00). Since 2022, it has improved: the score fell from 8.00 to 3.68. This indicator is informational only: it appears on the site but does not enter the calculation.",
+        "es": "La serie empieza en 2022, con 555 fallas explotadas en el año; el dato oficial más reciente, de 2026, es 356 fallas explotadas en el año. El peor año fue 2022 (nota 8,00) y el mejor, 2024 (0,00). Desde 2022, mejoró: la nota bajó de 8,00 a 3,68. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo."
+      },
+      "fome.crise_aguda": {
+        "pt": "A série começa em 2016, com nota 4,38; em 2025, a nota é 8,88. O pior ano foi 2025 (nota 8,88) e o melhor, 2016 (4,38). Desde 2021, piorou: a nota subiu de 8,26 para 8,88. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano. A licença da fonte não permite republicar os valores; mostramos só a nota.",
+        "en": "The series starts in 2016, with a score of 4.38; in 2025, the score is 8.88. The worst year was 2025 (score 8.88) and the best, 2016 (4.38). Since 2021, it has worsened: the score rose from 8.26 to 8.88. The 2026 value is estimated: the source has not published the year's figure yet. The source's licence does not allow republishing the values; we show only the score.",
+        "es": "La serie empieza en 2016, con nota 4,38; en 2025, la nota es 8,88. El peor año fue 2025 (nota 8,88) y el mejor, 2016 (4,38). Desde 2021, empeoró: la nota subió de 8,26 a 8,88. El valor de 2026 es estimado: la fuente aún no publicó el dato del año. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
+      },
+      "fome.fpi": {
+        "pt": "A série começa em 1990, com nota 1,32; em 2026, a nota é 6,47. O pior ano foi 2022 (nota 8,00) e o melhor, 2000 (0,00). Desde 2021, melhorou: a nota caiu de 6,83 para 6,47. A licença da fonte não permite republicar os valores; mostramos só a nota.",
+        "en": "The series starts in 1990, with a score of 1.32; in 2026, the score is 6.47. The worst year was 2022 (score 8.00) and the best, 2000 (0.00). Since 2021, it has improved: the score fell from 6.83 to 6.47. The source's licence does not allow republishing the values; we show only the score.",
+        "es": "La serie empieza en 1990, con nota 1,32; en 2026, la nota es 6,47. El peor año fue 2022 (nota 8,00) y el mejor, 2000 (0,00). Desde 2021, mejoró: la nota bajó de 6,83 a 6,47. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
+      },
+      "fome.pobreza": {
+        "pt": "A série começa em 1990, com 43,4% da população; o dado oficial mais recente, de 2024, é 10,1% da população. O pior ano foi 1990 (nota 8,29) e o melhor, 2024 (1,46). Desde 2021, ficou praticamente estável. Os anos depois de 2024 são estimados: a fonte ainda não publicou o dado.",
+        "en": "The series starts in 1990, at 43.4% of population; the latest official figure, for 2024, is 10.1% of population. The worst year was 1990 (score 8.29) and the best, 2024 (1.46). Since 2021, it has been roughly stable. Years after 2024 are estimated: the source has not published the figure yet.",
+        "es": "La serie empieza en 1990, con 43,4% de la población; el dato oficial más reciente, de 2024, es 10,1% de la población. El peor año fue 1990 (nota 8,29) y el mejor, 2024 (1,46). Desde 2021, se mantuvo prácticamente estable. Los años posteriores a 2024 son estimados: la fuente aún no publicó el dato."
+      },
+      "fome.subnutricao": {
+        "pt": "A série começa em 2000, com 12,8% da população; o dado oficial mais recente, de 2025, é 7,8% da população. O pior ano foi 2002 (nota 8,94) e o melhor, 2017 (3,92). Desde 2021, melhorou: a nota caiu de 5,09 para 4,43. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 2000, at 12.8% of population; the latest official figure, for 2025, is 7.8% of population. The worst year was 2002 (score 8.94) and the best, 2017 (3.92). Since 2021, it has improved: the score fell from 5.09 to 4.43. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 2000, con 12,8% de la población; el dato oficial más reciente, de 2025, es 7,8% de la población. El peor año fue 2002 (nota 8,94) y el mejor, 2017 (3,92). Desde 2021, mejoró: la nota bajó de 5,09 a 4,43. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "guerra.conflitos": {
+        "pt": "A série começa em 1990, com 49 conflitos; o dado oficial mais recente, de 2025, é 65 conflitos. O pior ano foi 2025 (nota 8,84) e o melhor, 2010 (4,22). Desde 2021, piorou: a nota subiu de 7,35 para 8,84. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1990, at 49 conflicts; the latest official figure, for 2025, is 65 conflicts. The worst year was 2025 (score 8.84) and the best, 2010 (4.22). Since 2021, it has worsened: the score rose from 7.35 to 8.84. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1990, con 49 conflictos; el dato oficial más reciente, de 2025, es 65 conflictos. El peor año fue 2025 (nota 8,84) y el mejor, 2010 (4,22). Desde 2021, empeoró: la nota subió de 7,35 a 8,84. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "guerra.deslocados": {
+        "pt": "A série começa em 1990, com 41,2 milhões de pessoas; o dado oficial mais recente, de 2026, é 119 milhões de pessoas. O pior ano foi 2024 (nota 8,46) e o melhor, 1997 (2,30). Desde 2021, piorou: a nota subiu de 5,99 para 8,07.",
+        "en": "The series starts in 1990, at 41.2 million people; the latest official figure, for 2026, is 119 million people. The worst year was 2024 (score 8.46) and the best, 1997 (2.30). Since 2021, it has worsened: the score rose from 5.99 to 8.07.",
+        "es": "La serie empieza en 1990, con 41,2 millones de personas; el dato oficial más reciente, de 2026, es 119 millones de personas. El peor año fue 2024 (nota 8,46) y el mejor, 1997 (2,30). Desde 2021, empeoró: la nota subió de 5,99 a 8,07."
+      },
+      "guerra.gasto_militar": {
+        "pt": "A série começa em 1990, com 3,32% do PIB; o dado oficial mais recente, de 2025, é 2,48% do PIB. O pior ano foi 1990 (nota 8,00) e o melhor, 2018 (0,00). Desde 2021, piorou: a nota subiu de 0,24 para 2,46. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1990, at 3.32% of GDP; the latest official figure, for 2025, is 2.48% of GDP. The worst year was 1990 (score 8.00) and the best, 2018 (0.00). Since 2021, it has worsened: the score rose from 0.24 to 2.46. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1990, con 3,32% del PIB; el dato oficial más reciente, de 2025, es 2,48% del PIB. El peor año fue 1990 (nota 8,00) y el mejor, 2018 (0,00). Desde 2021, empeoró: la nota subió de 0,24 a 2,46. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "guerra.mortes_conflito": {
+        "pt": "A série começa em 1990, com 1,80 mortes por 100 mil habitantes; o dado oficial mais recente, de 2025, é 2,98 mortes por 100 mil habitantes. O pior ano foi 1994 (nota 8,38) e o melhor, 2005 (1,91). Desde 2021, ficou praticamente estável. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1990, at 1.80 deaths per 100,000 people; the latest official figure, for 2025, is 2.98 deaths per 100,000 people. The worst year was 1994 (score 8.38) and the best, 2005 (1.91). Since 2021, it has been roughly stable. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1990, con 1,80 muertes por 100 mil habitantes; el dato oficial más reciente, de 2025, es 2,98 muertes por 100 mil habitantes. El peor año fue 1994 (nota 8,38) y el mejor, 2005 (1,91). Desde 2021, se mantuvo prácticamente estable. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "guerra.ogivas": {
+        "pt": "A série começa em 1990, com 61.229 ogivas; o dado oficial mais recente, de 2026, é 12.187 ogivas. O pior ano foi 1990 (nota 8,33) e o melhor, 2024 (1,65). Desde 2021, ficou praticamente estável.",
+        "en": "The series starts in 1990, at 61,229 warheads; the latest official figure, for 2026, is 12,187 warheads. The worst year was 1990 (score 8.33) and the best, 2024 (1.65). Since 2021, it has been roughly stable.",
+        "es": "La serie empieza en 1990, con 61.229 ojivas; el dato oficial más reciente, de 2026, es 12.187 ojivas. El peor año fue 1990 (nota 8,33) y el mejor, 2024 (1,65). Desde 2021, se mantuvo prácticamente estable."
+      },
+      "morte.ambiente.biodiversidade": {
+        "pt": "A série começa em 1993, com 0,810 no Red List Index; o dado oficial mais recente, de 2025, é 0,740 no Red List Index. O pior ano foi 2025 (nota 9,37) e o melhor, 1994 (6,85). Desde 2021, piorou: a nota subiu de 9,01 para 9,37. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1993, at 0.810 on the Red List Index; the latest official figure, for 2025, is 0.740 on the Red List Index. The worst year was 2025 (score 9.37) and the best, 1994 (6.85). Since 2021, it has worsened: the score rose from 9.01 to 9.37. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1993, con 0,810 en el Red List Index; el dato oficial más reciente, de 2025, es 0,740 en el Red List Index. El peor año fue 2025 (nota 9,37) y el mejor, 1994 (6,85). Desde 2021, empeoró: la nota subió de 9,01 a 9,37. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      },
+      "morte.ambiente.co2": {
+        "pt": "A série começa em 1990, com 354,5 ppm de CO₂; o dado oficial mais recente, de 2026, é 429,0 ppm de CO₂. O pior ano foi 2026 (nota 8,76) e o melhor, 1990 (4,38). Desde 2021, piorou: a nota subiu de 8,02 para 8,76.",
+        "en": "The series starts in 1990, at 354.5 ppm of CO₂; the latest official figure, for 2026, is 429.0 ppm of CO₂. The worst year was 2026 (score 8.76) and the best, 1990 (4.38). Since 2021, it has worsened: the score rose from 8.02 to 8.76.",
+        "es": "La serie empieza en 1990, con 354,5 ppm de CO₂; el dato oficial más reciente, de 2026, es 429,0 ppm de CO₂. El peor año fue 2026 (nota 8,76) y el mejor, 1990 (4,38). Desde 2021, empeoró: la nota subió de 8,02 a 8,76."
+      },
+      "morte.ambiente.desastres": {
+        "pt": "A série começa em 1990, com nota 2,80; em 2025, a nota é 1,59. O pior ano foi 2002 (nota 8,00) e o melhor, 2021 (0,00). Desde 2021, piorou: a nota subiu de 0,00 para 1,59. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano. Este indicador é só informativo: aparece no site, mas não entra na conta. A licença da fonte não permite republicar os valores; mostramos só a nota.",
+        "en": "The series starts in 1990, with a score of 2.80; in 2025, the score is 1.59. The worst year was 2002 (score 8.00) and the best, 2021 (0.00). Since 2021, it has worsened: the score rose from 0.00 to 1.59. The 2026 value is estimated: the source has not published the year's figure yet. This indicator is informational only: it appears on the site but does not enter the calculation. The source's licence does not allow republishing the values; we show only the score.",
+        "es": "La serie empieza en 1990, con nota 2,80; en 2025, la nota es 1,59. El peor año fue 2002 (nota 8,00) y el mejor, 2021 (0,00). Desde 2021, empeoró: la nota subió de 0,00 a 1,59. El valor de 2026 es estimado: la fuente aún no publicó el dato del año. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
+      },
+      "morte.ambiente.mar": {
+        "pt": "A série começa em 1992, com -24 mm acima da média 1993–2008; o dado oficial mais recente, de 2026, é 85 mm acima da média 1993–2008. O pior ano foi 2026 (nota 7,12) e o melhor, 1992 (4,39). Desde 2021, piorou: a nota subiu de 6,70 para 7,12.",
+        "en": "The series starts in 1992, at -24 mm above the 1993–2008 average; the latest official figure, for 2026, is 85 mm above the 1993–2008 average. The worst year was 2026 (score 7.12) and the best, 1992 (4.39). Since 2021, it has worsened: the score rose from 6.70 to 7.12.",
+        "es": "La serie empieza en 1992, con -24 mm sobre el promedio 1993–2008; el dato oficial más reciente, de 2026, es 85 mm sobre el promedio 1993–2008. El peor año fue 2026 (nota 7,12) y el mejor, 1992 (4,39). Desde 2021, empeoró: la nota subió de 6,70 a 7,12."
+      },
+      "morte.ambiente.temperatura": {
+        "pt": "A série começa em 1990, com 0,45 °C; o dado oficial mais recente, de 2026, é 1,27 °C. O pior ano foi 2024 (nota 7,91) e o melhor, 1992 (2,61). Desde 2021, piorou: a nota subiu de 5,73 para 7,84.",
+        "en": "The series starts in 1990, at 0.45 °C; the latest official figure, for 2026, is 1.27 °C. The worst year was 2024 (score 7.91) and the best, 1992 (2.61). Since 2021, it has worsened: the score rose from 5.73 to 7.84.",
+        "es": "La serie empieza en 1990, con 0,45 °C; el dato oficial más reciente, de 2026, es 1,27 °C. El peor año fue 2024 (nota 7,91) y el mejor, 1992 (2,61). Desde 2021, empeoró: la nota subió de 5,73 a 7,84."
+      },
+      "morte.peste.emergencias": {
+        "pt": "A série começa em 2007, com 0,00 emergências ativas por dia; o dado oficial mais recente, de 2026, é 1,62 emergências ativas por dia. O pior ano foi 2022 (nota 8,00) e o melhor, 2013 (0,00). Desde 2021, melhorou: a nota caiu de 6,56 para 5,32.",
+        "en": "The series starts in 2007, at 0.00 active emergencies per day; the latest official figure, for 2026, is 1.62 active emergencies per day. The worst year was 2022 (score 8.00) and the best, 2013 (0.00). Since 2021, it has improved: the score fell from 6.56 to 5.32.",
+        "es": "La serie empieza en 2007, con 0,00 emergencias activas por día; el dato oficial más reciente, de 2026, es 1,62 emergencias activas por día. El peor año fue 2022 (nota 8,00) y el mejor, 2013 (0,00). Desde 2021, mejoró: la nota bajó de 6,56 a 5,32."
+      },
+      "morte.peste.mortes_infecciosas": {
+        "pt": "A série começa em 2000, com 32,4% das mortes; o dado oficial mais recente, de 2021, é 27,4% das mortes. O pior ano foi 2000 (nota 8,00) e o melhor, 2019 (0,00). Desde 2021, ficou praticamente estável. Os anos depois de 2021 são estimados: a fonte ainda não publicou o dado.",
+        "en": "The series starts in 2000, at 32.4% of deaths; the latest official figure, for 2021, is 27.4% of deaths. The worst year was 2000 (score 8.00) and the best, 2019 (0.00). Since 2021, it has been roughly stable. Years after 2021 are estimated: the source has not published the figure yet.",
+        "es": "La serie empieza en 2000, con 32,4% de las muertes; el dato oficial más reciente, de 2021, es 27,4% de las muertes. El peor año fue 2000 (nota 8,00) y el mejor, 2019 (0,00). Desde 2021, se mantuvo prácticamente estable. Los años posteriores a 2021 son estimados: la fuente aún no publicó el dato."
+      },
+      "morte.peste.vacinacao": {
+        "pt": "A série começa em 1990, com 76% de cobertura; o dado oficial mais recente, de 2025, é 85% de cobertura. O pior ano foi 1993 (nota 10,00) e o melhor, 2019 (2,00). Desde 2021, melhorou: a nota caiu de 4,50 para 2,50. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
+        "en": "The series starts in 1990, at 76% coverage; the latest official figure, for 2025, is 85% coverage. The worst year was 1993 (score 10.00) and the best, 2019 (2.00). Since 2021, it has improved: the score fell from 4.50 to 2.50. The 2026 value is estimated: the source has not published the year's figure yet.",
+        "es": "La serie empieza en 1990, con 76% de cobertura; el dato oficial más reciente, de 2025, es 85% de cobertura. El peor año fue 1993 (nota 10,00) y el mejor, 2019 (2,00). Desde 2021, mejoró: la nota bajó de 4,50 a 2,50. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
+      }
+    }
+  }
 }

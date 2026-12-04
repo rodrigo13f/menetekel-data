@@ -1,6 +1,26 @@
 {
- "atualizado_em": "2026-12-04T13:22:57+00:00",
+ "atualizado_em": "2026-12-04T14:43:23+00:00",
  "sinais": [
+  {
+   "id": 5,
+   "data": "2026-12-03",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "titulo": {
+    "en": "WHO reports expanding arboviral diseases across several regions",
+    "es": "La OMS informa de la expansión de enfermedades arbovirales en varias regiones",
+    "pt": "OMS alerta para expansão de doenças arbovirais em várias regiões"
+   },
+   "resumo": {
+    "en": "WHO reports recent increases in dengue, chikungunya and Zika transmission in several regions, including previously unaffected areas. The expanding distribution of Aedes mosquitoes favors further spread.",
+    "es": "La OMS informa de aumentos recientes en la transmisión del dengue, la chikungunya y el Zika en varias regiones, incluso en zonas antes no afectadas. La expansión de los mosquitos Aedes favorece una mayor propagación.",
+    "pt": "A OMS relata aumentos recentes na transmissão de dengue, chikungunya e Zika em várias regiões, inclusive em áreas antes não afetadas. A expansão de mosquitos Aedes favorece a disseminação."
+   },
+   "fonte": {
+    "nome": "OMS (Disease Outbreak News)",
+    "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+   }
+  },
   {
    "id": 1,
    "data": "2026-09-10",

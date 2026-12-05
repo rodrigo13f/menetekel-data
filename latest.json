@@ -1,12 +1,12 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-05",
   "ano": 2026,
   "selos": 4.11,
   "selo_atual": 5,
   "fracao_selo_atual": 0.11,
-  "total": 5.87,
+  "total": 5.88,
   "tendencia_pontos_ano": 0.152,
   "situacao": "piora",
   "ano_setimo_selo": 2054,
@@ -30,9 +30,9 @@
       "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2075."
     },
     "explicacao": {
-      "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,157 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
-      "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.157 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
-      "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,157 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
+      "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,158 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
+      "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.158 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
+      "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,158 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
     }
   },
   "marco_quatro_cavaleiros": {
@@ -111,13 +111,13 @@
       "id": "decada_2010",
       "de": 2010,
       "ate": 2019,
-      "tendencia_pontos_ano": 0.046,
+      "tendencia_pontos_ano": 0.048,
       "situacao": "piora",
-      "ano_setimo_selo": 2116,
+      "ano_setimo_selo": 2112,
       "ritmo": {
-        "pt": "um novo selo se rompe a cada 31 anos",
-        "en": "a new seal breaks every 31 years",
-        "es": "un nuevo sello se rompe cada 31 años"
+        "pt": "um novo selo se rompe a cada 29 anos",
+        "en": "a new seal breaks every 29 years",
+        "es": "un nuevo sello se rompe cada 29 años"
       },
       "titulo": {
         "pt": "Se voltarmos ao ritmo de 2010–2019",
@@ -235,7 +235,7 @@
       },
       "mais_pesa": {
         "indicador": "fome.fpi",
-        "nota": 6.47
+        "nota": 6.49
       },
       "indicadores": [
         "fome.crise_aguda",
@@ -617,18 +617,18 @@
       "licenca": "CC-BY-NC-SA 3.0 IGO",
       "peso": 1.0,
       "informativo": false,
-      "nota": 6.47,
+      "nota": 6.49,
       "estimado": false,
-      "ultimo_dado": "2026-10-01",
+      "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
-        "pt": "outubro de 2026",
-        "en": "October 2026",
-        "es": "octubre de 2026"
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
       },
       "valor_parcial": {
-        "pt": "média de jan a out",
-        "en": "average from Jan to Oct",
-        "es": "promedio de ene a oct"
+        "pt": "média de jan a nov",
+        "en": "average from Jan to Nov",
+        "es": "promedio de ene a nov"
       },
       "etiquetas": [
         "historica"
@@ -822,7 +822,7 @@
       "licenca": "CC-BY 4.0 (ACNUR)",
       "peso": 1.0,
       "informativo": false,
-      "nota": 8.07,
+      "nota": 8.08,
       "estimado": false,
       "ultimo_dado": "2026-01-01",
       "ultimo_dado_texto": {
@@ -830,7 +830,7 @@
         "en": "mid-2026",
         "es": "mediados de 2026"
       },
-      "valor": 118900779.0,
+      "valor": 119096154.0,
       "valor_formatado": {
         "pt": "119 milhões de pessoas",
         "en": "119 million people",

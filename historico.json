@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-05",
   "anos": [
     {
       "ano": 1990,
@@ -184,60 +184,60 @@
     },
     {
       "ano": 2008,
-      "selos": 2.86,
-      "total": 4.08,
+      "selos": 2.84,
+      "total": 4.06,
       "conquista": 4.98,
-      "guerra": 3.21,
+      "guerra": 3.12,
       "fome": 5.42,
       "morte": 4.48,
       "estimado": false
     },
     {
       "ano": 2009,
-      "selos": 2.8,
-      "total": 3.99,
+      "selos": 2.78,
+      "total": 3.98,
       "conquista": 4.97,
-      "guerra": 3.5,
+      "guerra": 3.43,
       "fome": 4.49,
       "morte": 4.73,
       "estimado": false
     },
     {
       "ano": 2010,
-      "selos": 2.73,
-      "total": 3.9,
+      "selos": 2.72,
+      "total": 3.88,
       "conquista": 4.85,
-      "guerra": 3.03,
+      "guerra": 2.96,
       "fome": 4.78,
       "morte": 4.68,
       "estimado": false
     },
     {
       "ano": 2011,
-      "selos": 2.67,
-      "total": 3.81,
+      "selos": 2.66,
+      "total": 3.8,
       "conquista": 4.78,
-      "guerra": 3.05,
+      "guerra": 3.02,
       "fome": 5.04,
       "morte": 4.11,
       "estimado": false
     },
     {
       "ano": 2012,
-      "selos": 2.65,
-      "total": 3.79,
+      "selos": 2.64,
+      "total": 3.78,
       "conquista": 4.89,
-      "guerra": 3.17,
+      "guerra": 3.12,
       "fome": 4.66,
       "morte": 4.16,
       "estimado": false
     },
     {
       "ano": 2013,
-      "selos": 2.62,
-      "total": 3.74,
+      "selos": 2.61,
+      "total": 3.73,
       "conquista": 4.79,
-      "guerra": 3.4,
+      "guerra": 3.34,
       "fome": 4.33,
       "morte": 4.14,
       "estimado": false
@@ -245,9 +245,9 @@
     {
       "ano": 2014,
       "selos": 2.82,
-      "total": 4.03,
+      "total": 4.02,
       "conquista": 5.37,
-      "guerra": 3.68,
+      "guerra": 3.65,
       "fome": 4.06,
       "morte": 4.72,
       "estimado": false
@@ -357,7 +357,7 @@
       "selos": 4.01,
       "total": 5.72,
       "conquista": 8.25,
-      "guerra": 5.35,
+      "guerra": 5.36,
       "fome": 4.68,
       "morte": 6.29,
       "estimado": false
@@ -365,7 +365,7 @@
     {
       "ano": 2026,
       "selos": 4.11,
-      "total": 5.87,
+      "total": 5.88,
       "conquista": 8.7,
       "guerra": 5.35,
       "fome": 4.8,
@@ -411,9 +411,9 @@
         "es": "La serie empieza en 2016, con nota 4,38; en 2025, la nota es 8,88. El peor año fue 2025 (nota 8,88) y el mejor, 2016 (4,38). Desde 2021, empeoró: la nota subió de 8,26 a 8,88. El valor de 2026 es estimado: la fuente aún no publicó el dato del año. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
       },
       "fome.fpi": {
-        "pt": "A série começa em 1990, com nota 1,32; em 2026, a nota é 6,47. O pior ano foi 2022 (nota 8,00) e o melhor, 2000 (0,00). Desde 2021, melhorou: a nota caiu de 6,83 para 6,47. A licença da fonte não permite republicar os valores; mostramos só a nota.",
-        "en": "The series starts in 1990, with a score of 1.32; in 2026, the score is 6.47. The worst year was 2022 (score 8.00) and the best, 2000 (0.00). Since 2021, it has improved: the score fell from 6.83 to 6.47. The source's licence does not allow republishing the values; we show only the score.",
-        "es": "La serie empieza en 1990, con nota 1,32; en 2026, la nota es 6,47. El peor año fue 2022 (nota 8,00) y el mejor, 2000 (0,00). Desde 2021, mejoró: la nota bajó de 6,83 a 6,47. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
+        "pt": "A série começa em 1990, com nota 1,32; em 2026, a nota é 6,49. O pior ano foi 2022 (nota 8,00) e o melhor, 2000 (0,00). Desde 2021, melhorou: a nota caiu de 6,83 para 6,49. A licença da fonte não permite republicar os valores; mostramos só a nota.",
+        "en": "The series starts in 1990, with a score of 1.32; in 2026, the score is 6.49. The worst year was 2022 (score 8.00) and the best, 2000 (0.00). Since 2021, it has improved: the score fell from 6.83 to 6.49. The source's licence does not allow republishing the values; we show only the score.",
+        "es": "La serie empieza en 1990, con nota 1,32; en 2026, la nota es 6,49. El peor año fue 2022 (nota 8,00) y el mejor, 2000 (0,00). Desde 2021, mejoró: la nota bajó de 6,83 a 6,49. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
       },
       "fome.pobreza": {
         "pt": "A série começa em 1990, com 43,4% da população; o dado oficial mais recente, de 2024, é 10,1% da população. O pior ano foi 1990 (nota 8,29) e o melhor, 2024 (1,46). Desde 2021, ficou praticamente estável. Os anos depois de 2024 são estimados: a fonte ainda não publicou o dado.",
@@ -431,9 +431,9 @@
         "es": "La serie empieza en 1990, con 49 conflictos; el dato oficial más reciente, de 2025, es 65 conflictos. El peor año fue 2025 (nota 8,84) y el mejor, 2010 (4,22). Desde 2021, empeoró: la nota subió de 7,35 a 8,84. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
       },
       "guerra.deslocados": {
-        "pt": "A série começa em 1990, com 41,2 milhões de pessoas; o dado oficial mais recente, de 2026, é 119 milhões de pessoas. O pior ano foi 2024 (nota 8,46) e o melhor, 1997 (2,30). Desde 2021, piorou: a nota subiu de 5,99 para 8,07.",
-        "en": "The series starts in 1990, at 41.2 million people; the latest official figure, for 2026, is 119 million people. The worst year was 2024 (score 8.46) and the best, 1997 (2.30). Since 2021, it has worsened: the score rose from 5.99 to 8.07.",
-        "es": "La serie empieza en 1990, con 41,2 millones de personas; el dato oficial más reciente, de 2026, es 119 millones de personas. El peor año fue 2024 (nota 8,46) y el mejor, 1997 (2,30). Desde 2021, empeoró: la nota subió de 5,99 a 8,07."
+        "pt": "A série começa em 1990, com 41,2 milhões de pessoas; o dado oficial mais recente, de 2026, é 119 milhões de pessoas. O pior ano foi 2024 (nota 8,46) e o melhor, 1997 (2,30). Desde 2021, piorou: a nota subiu de 5,99 para 8,08.",
+        "en": "The series starts in 1990, at 41.2 million people; the latest official figure, for 2026, is 119 million people. The worst year was 2024 (score 8.46) and the best, 1997 (2.30). Since 2021, it has worsened: the score rose from 5.99 to 8.08.",
+        "es": "La serie empieza en 1990, con 41,2 millones de personas; el dato oficial más reciente, de 2026, es 119 millones de personas. El peor año fue 2024 (nota 8,46) y el mejor, 1997 (2,30). Desde 2021, empeoró: la nota subió de 5,99 a 8,08."
       },
       "guerra.gasto_militar": {
         "pt": "A série começa em 1990, com 3,32% do PIB; o dado oficial mais recente, de 2025, é 2,48% do PIB. O pior ano foi 1990 (nota 8,00) e o melhor, 2018 (0,00). Desde 2021, piorou: a nota subiu de 0,24 para 2,46. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",

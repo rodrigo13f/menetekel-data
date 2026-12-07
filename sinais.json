@@ -1,6 +1,26 @@
 {
- "atualizado_em": "2026-12-04T14:43:23+00:00",
+ "atualizado_em": "2026-12-07T03:12:42+00:00",
  "sinais": [
+  {
+   "id": 14,
+   "data": "2026-12-04",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "titulo": {
+    "en": "Bundibugyo virus Ebola outbreak in the Democratic Republic of the Congo",
+    "es": "Brote de ébola por el virus Bundibugyo en la República Democrática del Congo",
+    "pt": "Surto de Ebola por vírus Bundibugyo na República Democrática do Congo"
+   },
+   "resumo": {
+    "en": "As of 2 December 2026, 12,550 confirmed cases and 6,209 deaths had been reported across 69 health zones in eight provinces. Transmission remains high and sustained.",
+    "es": "Al 2 de diciembre de 2026, se habían notificado 12.550 casos confirmados y 6.209 muertes en 69 zonas sanitarias de ocho provincias. La transmisión continúa siendo alta y sostenida.",
+    "pt": "Até 2 de dezembro de 2026, foram relatados 12.550 casos confirmados e 6.209 mortes em 69 zonas de saúde de oito províncias. A transmissão permanece alta e sustentada."
+   },
+   "fonte": {
+    "nome": "OMS (Disease Outbreak News)",
+    "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+   }
+  },
   {
    "id": 5,
    "data": "2026-12-03",

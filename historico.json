@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-05",
+  "atualizado_em": "2026-12-08",
   "anos": [
     {
       "ano": 1990,
@@ -386,9 +386,9 @@
         "es": "La serie empieza en 1990, con 0 petaFLOP; el dato oficial más reciente, de 2026, es 940 mil millones de petaFLOP. El peor año fue 2026 (nota 8,36) y el mejor, 2012 (0,00). Desde 2021, empeoró: la nota subió de 5,84 a 8,36. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo."
       },
       "conquista.cves": {
-        "pt": "A série começa em 1999, com 894 CVEs no ano; o dado oficial mais recente, de 2026, é 116.796 CVEs no ano. O pior ano foi 2026 (nota 9,78) e o melhor, 1999 (0,00). Desde 2021, piorou: a nota subiu de 6,25 para 9,78.",
-        "en": "The series starts in 1999, at 894 CVEs in the year; the latest official figure, for 2026, is 116,796 CVEs in the year. The worst year was 2026 (score 9.78) and the best, 1999 (0.00). Since 2021, it has worsened: the score rose from 6.25 to 9.78.",
-        "es": "La serie empieza en 1999, con 894 CVE en el año; el dato oficial más reciente, de 2026, es 116.796 CVE en el año. El peor año fue 2026 (nota 9,78) y el mejor, 1999 (0,00). Desde 2021, empeoró: la nota subió de 6,25 a 9,78."
+        "pt": "A série começa em 1999, com 894 CVEs no ano; o dado oficial mais recente, de 2026, é 116.795 CVEs no ano. O pior ano foi 2026 (nota 9,78) e o melhor, 1999 (0,00). Desde 2021, piorou: a nota subiu de 6,25 para 9,78.",
+        "en": "The series starts in 1999, at 894 CVEs in the year; the latest official figure, for 2026, is 116,795 CVEs in the year. The worst year was 2026 (score 9.78) and the best, 1999 (0.00). Since 2021, it has worsened: the score rose from 6.25 to 9.78.",
+        "es": "La serie empieza en 1999, con 894 CVE en el año; el dato oficial más reciente, de 2026, es 116.795 CVE en el año. El peor año fue 2026 (nota 9,78) y el mejor, 1999 (0,00). Desde 2021, empeoró: la nota subió de 6,25 a 9,78."
       },
       "conquista.democracia": {
         "pt": "A série começa em 1990, com 0,320 no índice de 0 a 1; o dado oficial mais recente, de 2025, é 0,372 no índice de 0 a 1. O pior ano foi 1990 (nota 9,54) e o melhor, 2012 (7,71). Desde 2021, piorou: a nota subiu de 8,17 para 8,50. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",

@@ -410,11 +410,11 @@
           "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
         }
       ],
-      "valor": 116796.0,
+      "valor": 116794.909091,
       "valor_formatado": {
-        "pt": "116.796 CVEs no ano",
-        "en": "116,796 CVEs in the year",
-        "es": "116.796 CVE en el año"
+        "pt": "116.795 CVEs no ano",
+        "en": "116,795 CVEs in the year",
+        "es": "116.795 CVE en el año"
       },
       "piso": 894.0,
       "teto": 130443.4447,
@@ -1148,7 +1148,7 @@
         "es": "noviembre de 2026"
       },
       "avisos": [],
-      "valor": 84.691417,
+      "valor": 84.619188,
       "valor_formatado": {
         "pt": "85 mm acima da média 1993–2008",
         "en": "85 mm above the 1993–2008 average",
@@ -1157,9 +1157,9 @@
       "piso": -200.0,
       "teto": 200.0,
       "formula": {
-        "pt": "(84,69 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12",
-        "en": "(84.69 − -200.0) ÷ (200.0 − -200.0) × 10 = 7.12",
-        "es": "(84,69 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12"
+        "pt": "(84,62 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12",
+        "en": "(84.62 − -200.0) ÷ (200.0 − -200.0) × 10 = 7.12",
+        "es": "(84,62 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12"
       }
     },
     {
@@ -1568,9 +1568,9 @@
         "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2075."
       },
       "explicacao": {
-        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,158 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
-        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.158 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
-        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,158 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,085 e 0,157 ponto por ano, o que leva o sétimo selo para entre 2053 e 2075. A data central, 2054, usa a inclinação do meio (0,152).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.085 and 0.157 points a year, which puts the seventh seal between 2053 and 2075. The central date, 2054, uses the middle slope (0.152).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,085 y 0,157 punto por año, lo que lleva el séptimo sello entre 2053 y 2075. La fecha central, 2054, usa la inclinación del medio (0,152)."
       }
     }
   }

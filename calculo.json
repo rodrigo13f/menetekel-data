@@ -410,11 +410,11 @@
           "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
         }
       ],
-      "valor": 116794.909091,
+      "valor": 116792.727273,
       "valor_formatado": {
-        "pt": "116.795 CVEs no ano",
-        "en": "116,795 CVEs in the year",
-        "es": "116.795 CVE en el año"
+        "pt": "116.793 CVEs no ano",
+        "en": "116,793 CVEs in the year",
+        "es": "116.793 CVE en el año"
       },
       "piso": 894.0,
       "teto": 130443.4447,

@@ -39,7 +39,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1991,morte.ambiente.co2,morte,355.7033333333334,4.4531,0
 1991,morte.ambiente.desastres,morte,,4.6129,0
 1991,morte.ambiente.mar,morte,-24.41199925595238,4.3897,1
-1991,morte.ambiente.temperatura,morte,0.4066666666666667,3.5333,0
+1991,morte.ambiente.temperatura,morte,0.4058333333333333,3.5292,0
 1991,morte.peste.emergencias,morte,0.0,0.0000,1
 1991,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1991,morte.peste.vacinacao,morte,71.0,9.5000,0
@@ -83,7 +83,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1993,morte.ambiente.co2,morte,357.21333333333337,4.5420,0
 1993,morte.ambiente.desastres,morte,,2.2167,0
 1993,morte.ambiente.mar,morte,-21.40703897482639,4.4648,0
-1993,morte.ambiente.temperatura,morte,0.23083333333333333,2.6542,0
+1993,morte.ambiente.temperatura,morte,0.23,2.6500,0
 1993,morte.peste.emergencias,morte,0.0,0.0000,1
 1993,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1993,morte.peste.vacinacao,morte,69.0,10.0000,0
@@ -105,7 +105,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1994,morte.ambiente.co2,morte,358.9608333333333,4.6448,0
 1994,morte.ambiente.desastres,morte,,2.9859,0
 1994,morte.ambiente.mar,morte,-16.437578016493053,4.5891,0
-1994,morte.ambiente.temperatura,morte,0.3125,3.0625,0
+1994,morte.ambiente.temperatura,morte,0.3133333333333333,3.0667,0
 1994,morte.peste.emergencias,morte,0.0,0.0000,1
 1994,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1994,morte.peste.vacinacao,morte,72.0,9.0000,0
@@ -149,7 +149,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1996,morte.ambiente.co2,morte,362.7425,4.8672,0
 1996,morte.ambiente.desastres,morte,,3.6161,0
 1996,morte.ambiente.mar,morte,-10.95624255815972,4.7261,0
-1996,morte.ambiente.temperatura,morte,0.3325,3.1625,0
+1996,morte.ambiente.temperatura,morte,0.33416666666666667,3.1708,0
 1996,morte.peste.emergencias,morte,0.0,0.0000,1
 1996,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1996,morte.peste.vacinacao,morte,72.0,9.0000,0
@@ -171,7 +171,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1997,morte.ambiente.co2,morte,363.8766666666666,4.9339,0
 1997,morte.ambiente.desastres,morte,,3.5871,0
 1997,morte.ambiente.mar,morte,-8.314965933159721,4.7921,0
-1997,morte.ambiente.temperatura,morte,0.465,3.8250,0
+1997,morte.ambiente.temperatura,morte,0.4658333333333333,3.8292,0
 1997,morte.peste.emergencias,morte,0.0,0.0000,1
 1997,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1997,morte.peste.vacinacao,morte,71.0,9.5000,0
@@ -215,7 +215,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1999,morte.ambiente.co2,morte,368.53999999999996,5.2082,0
 1999,morte.ambiente.desastres,morte,,4.4395,0
 1999,morte.ambiente.mar,morte,-7.043128766493054,4.8239,0
-1999,morte.ambiente.temperatura,morte,0.38166666666666665,3.4083,0
+1999,morte.ambiente.temperatura,morte,0.3833333333333333,3.4167,0
 1999,morte.peste.emergencias,morte,0.0,0.0000,1
 1999,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,1
 1999,morte.peste.vacinacao,morte,71.0,9.5000,0
@@ -237,7 +237,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2000,morte.ambiente.co2,morte,369.7075,5.2769,0
 2000,morte.ambiente.desastres,morte,,3.9268,0
 2000,morte.ambiente.mar,morte,-2.7207544748263874,4.9320,0
-2000,morte.ambiente.temperatura,morte,0.3925,3.4625,0
+2000,morte.ambiente.temperatura,morte,0.395,3.4750,0
 2000,morte.peste.emergencias,morte,0.0,0.0000,1
 2000,morte.peste.mortes_infecciosas,morte,32.4343027896073,8.0000,0
 2000,morte.peste.vacinacao,morte,72.0,9.0000,0
@@ -259,7 +259,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2001,morte.ambiente.co2,morte,371.31916666666666,5.3717,0
 2001,morte.ambiente.desastres,morte,,3.4597,0
 2001,morte.ambiente.mar,morte,2.3969104557291683,5.0599,0
-2001,morte.ambiente.temperatura,morte,0.5316666666666666,4.1583,0
+2001,morte.ambiente.temperatura,morte,0.5358333333333333,4.1792,0
 2001,morte.peste.emergencias,morte,0.0,0.0000,1
 2001,morte.peste.mortes_infecciosas,morte,31.63938881887062,7.5504,1
 2001,morte.peste.vacinacao,morte,72.0,9.0000,0
@@ -281,7 +281,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2002,morte.ambiente.co2,morte,373.45166666666665,5.4972,0
 2002,morte.ambiente.desastres,morte,,7.9988,0
 2002,morte.ambiente.mar,morte,4.4706310251736125,5.1118,0
-2002,morte.ambiente.temperatura,morte,0.6291666666666667,4.6458,0
+2002,morte.ambiente.temperatura,morte,0.6316666666666667,4.6583,0
 2002,morte.peste.emergencias,morte,0.0,0.0000,1
 2002,morte.peste.mortes_infecciosas,morte,30.84447484813394,7.1007,1
 2002,morte.peste.vacinacao,morte,72.0,9.0000,0
@@ -303,7 +303,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2003,morte.ambiente.co2,morte,375.9841666666667,5.6461,0
 2003,morte.ambiente.desastres,morte,,7.3189,0
 2003,morte.ambiente.mar,morte,7.6068560529513904,5.1902,0
-2003,morte.ambiente.temperatura,morte,0.6158333333333333,4.5792,0
+2003,morte.ambiente.temperatura,morte,0.6166666666666667,4.5833,0
 2003,morte.peste.emergencias,morte,0.0,0.0000,1
 2003,morte.peste.mortes_infecciosas,morte,30.049560877397262,6.6511,1
 2003,morte.peste.vacinacao,morte,74.0,8.0000,0
@@ -325,7 +325,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2004,morte.ambiente.co2,morte,377.69666666666666,5.7469,0
 2004,morte.ambiente.desastres,morte,,6.8534,0
 2004,morte.ambiente.mar,morte,9.239840150173613,5.2310,0
-2004,morte.ambiente.temperatura,morte,0.5341666666666667,4.1708,0
+2004,morte.ambiente.temperatura,morte,0.535,4.1750,0
 2004,morte.peste.emergencias,morte,0.0,0.0000,1
 2004,morte.peste.mortes_infecciosas,morte,29.254646906660582,6.2015,1
 2004,morte.peste.vacinacao,morte,76.0,7.0000,0
@@ -347,7 +347,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2005,morte.ambiente.co2,morte,379.98333333333335,5.8814,0
 2005,morte.ambiente.desastres,morte,,6.7381,0
 2005,morte.ambiente.mar,morte,13.264881552951392,5.3316,0
-2005,morte.ambiente.temperatura,morte,0.6783333333333333,4.8917,0
+2005,morte.ambiente.temperatura,morte,0.6816666666666666,4.9083,0
 2005,morte.peste.emergencias,morte,0.0,0.0000,1
 2005,morte.peste.mortes_infecciosas,morte,28.459732935923903,5.7519,1
 2005,morte.peste.vacinacao,morte,77.0,6.5000,0
@@ -369,7 +369,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2006,morte.ambiente.co2,morte,382.08916666666664,6.0052,0
 2006,morte.ambiente.desastres,morte,,6.5952,0
 2006,morte.ambiente.mar,morte,14.838990983506948,5.3710,0
-2006,morte.ambiente.temperatura,morte,0.6416666666666667,4.7083,0
+2006,morte.ambiente.temperatura,morte,0.6441666666666667,4.7208,0
 2006,morte.peste.emergencias,morte,0.0,0.0000,1
 2006,morte.peste.mortes_infecciosas,morte,27.664818965187223,5.3022,1
 2006,morte.peste.vacinacao,morte,78.0,6.0000,0
@@ -391,7 +391,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2007,morte.ambiente.co2,morte,384.02416666666664,6.1191,0
 2007,morte.ambiente.desastres,morte,,3.1403,0
 2007,morte.ambiente.mar,morte,15.88385319184028,5.3971,0
-2007,morte.ambiente.temperatura,morte,0.6641666666666667,4.8208,0
+2007,morte.ambiente.temperatura,morte,0.6675,4.8375,0
 2007,morte.peste.emergencias,morte,0.0,0.0000,0
 2007,morte.peste.mortes_infecciosas,morte,26.869904994450543,4.8526,1
 2007,morte.peste.vacinacao,morte,78.0,6.0000,0
@@ -413,7 +413,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2008,morte.ambiente.co2,morte,385.83166666666665,6.2254,0
 2008,morte.ambiente.desastres,morte,,2.8415,0
 2008,morte.ambiente.mar,morte,19.474855608506946,5.4869,0
-2008,morte.ambiente.temperatura,morte,0.5433333333333333,4.2167,0
+2008,morte.ambiente.temperatura,morte,0.545,4.2250,0
 2008,morte.peste.emergencias,morte,0.0,0.0000,0
 2008,morte.peste.mortes_infecciosas,morte,26.07499102371386,4.4030,1
 2008,morte.peste.vacinacao,morte,81.0,4.5000,0
@@ -435,7 +435,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2009,morte.ambiente.co2,morte,387.6425,6.3319,0
 2009,morte.ambiente.desastres,morte,,2.8260,0
 2009,morte.ambiente.mar,morte,23.000590816840283,5.5750,0
-2009,morte.ambiente.temperatura,morte,0.6558333333333334,4.7792,0
+2009,morte.ambiente.temperatura,morte,0.66,4.8000,0
 2009,morte.peste.emergencias,morte,0.6833333333333332,2.2396,0
 2009,morte.peste.mortes_infecciosas,morte,25.28007705297718,3.9533,1
 2009,morte.peste.vacinacao,morte,83.0,3.5000,0
@@ -457,7 +457,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2010,morte.ambiente.co2,morte,390.1016666666667,6.4766,0
 2010,morte.ambiente.desastres,morte,,3.7139,0
 2010,morte.ambiente.mar,morte,24.785147150173614,5.6196,0
-2010,morte.ambiente.temperatura,morte,0.7225,5.1125,0
+2010,morte.ambiente.temperatura,morte,0.7266666666666667,5.1333,0
 2010,morte.peste.emergencias,morte,0.6102150833333333,2.0000,0
 2010,morte.peste.mortes_infecciosas,morte,24.4851630822405,3.5037,0
 2010,morte.peste.vacinacao,morte,83.0,3.5000,0
@@ -479,7 +479,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2011,morte.ambiente.co2,morte,391.84999999999997,6.5794,0
 2011,morte.ambiente.desastres,morte,,4.4505,0
 2011,morte.ambiente.mar,morte,24.059169025173613,5.6015,0
-2011,morte.ambiente.temperatura,morte,0.6083333333333333,4.5417,0
+2011,morte.ambiente.temperatura,morte,0.6108333333333333,4.5542,0
 2011,morte.peste.emergencias,morte,0.0,0.0000,0
 2011,morte.peste.mortes_infecciosas,morte,23.75811405565308,3.0925,1
 2011,morte.peste.vacinacao,morte,84.0,3.0000,0
@@ -501,7 +501,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2012,morte.ambiente.co2,morte,394.05583333333334,6.7092,0
 2012,morte.ambiente.desastres,morte,,3.8546,0
 2012,morte.ambiente.mar,morte,33.862904108506946,5.8466,0
-2012,morte.ambiente.temperatura,morte,0.645,4.7250,0
+2012,morte.ambiente.temperatura,morte,0.6483333333333333,4.7417,0
 2012,morte.peste.emergencias,morte,0.0,0.0000,0
 2012,morte.peste.mortes_infecciosas,morte,23.03106502906566,2.6812,1
 2012,morte.peste.vacinacao,morte,84.0,3.0000,0
@@ -523,7 +523,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2013,morte.ambiente.co2,morte,396.7375,6.8669,0
 2013,morte.ambiente.desastres,morte,,3.0210,0
 2013,morte.ambiente.mar,morte,36.44776581684028,5.9112,0
-2013,morte.ambiente.temperatura,morte,0.6741666666666667,4.8708,0
+2013,morte.ambiente.temperatura,morte,0.6783333333333333,4.8917,0
 2013,morte.peste.emergencias,morte,0.0,0.0000,0
 2013,morte.peste.mortes_infecciosas,morte,22.30401600247824,2.2700,1
 2013,morte.peste.vacinacao,morte,84.0,3.0000,0
@@ -545,7 +545,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2014,morte.ambiente.co2,morte,398.81333333333333,6.9890,0
 2014,morte.ambiente.desastres,morte,,2.7085,0
 2014,morte.ambiente.mar,morte,38.88835548350695,5.9722,0
-2014,morte.ambiente.temperatura,morte,0.7466666666666667,5.2333,0
+2014,morte.ambiente.temperatura,morte,0.7508333333333334,5.2542,0
 2014,morte.peste.emergencias,morte,1.0537634999999999,3.4537,0
 2014,morte.peste.mortes_infecciosas,morte,21.57696697589082,1.8587,1
 2014,morte.peste.vacinacao,morte,84.0,3.0000,0
@@ -567,7 +567,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2015,morte.ambiente.co2,morte,401.0125,7.1184,0
 2015,morte.ambiente.desastres,morte,,2.5949,0
 2015,morte.ambiente.mar,morte,47.83648548350695,6.1959,0
-2015,morte.ambiente.temperatura,morte,0.895,5.9750,0
+2015,morte.ambiente.temperatura,morte,0.8983333333333333,5.9917,0
 2015,morte.peste.emergencias,morte,2.0,6.5551,0
 2015,morte.peste.mortes_infecciosas,morte,20.8499179493034,1.4475,0
 2015,morte.peste.vacinacao,morte,85.0,2.5000,0
@@ -589,7 +589,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2016,morte.ambiente.co2,morte,404.41333333333336,7.3184,0
 2016,morte.ambiente.desastres,morte,,3.7902,0
 2016,morte.ambiente.mar,morte,51.92841027517361,6.2982,0
-2016,morte.ambiente.temperatura,morte,1.0108333333333335,6.5542,0
+2016,morte.ambiente.temperatura,morte,1.0133333333333334,6.5667,0
 2016,morte.peste.emergencias,morte,2.044623666666667,6.7013,0
 2016,morte.peste.mortes_infecciosas,morte,20.210145859212673,1.0856,1
 2016,morte.peste.vacinacao,morte,86.0,2.0000,0
@@ -611,7 +611,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2017,morte.ambiente.co2,morte,406.7583333333334,7.4564,0
 2017,morte.ambiente.desastres,morte,,3.6302,0
 2017,morte.ambiente.mar,morte,52.369543566840285,6.3092,0
-2017,morte.ambiente.temperatura,morte,0.9125,6.0625,0
+2017,morte.ambiente.temperatura,morte,0.915,6.0750,0
 2017,morte.peste.emergencias,morte,1.0,3.2775,0
 2017,morte.peste.mortes_infecciosas,morte,19.57037376912195,0.7238,1
 2017,morte.peste.vacinacao,morte,86.0,2.0000,0
@@ -633,7 +633,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2018,morte.ambiente.co2,morte,408.71583333333336,7.5715,0
 2018,morte.ambiente.desastres,morte,,3.4379,0
 2018,morte.ambiente.mar,morte,54.77978569184028,6.3695,0
-2018,morte.ambiente.temperatura,morte,0.8483333333333333,5.7417,0
+2018,morte.ambiente.temperatura,morte,0.8516666666666667,5.7583,0
 2018,morte.peste.emergencias,morte,1.0,3.2775,0
 2018,morte.peste.mortes_infecciosas,morte,18.930601679031227,0.3619,1
 2018,morte.peste.vacinacao,morte,86.0,2.0000,0
@@ -655,7 +655,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2019,morte.ambiente.co2,morte,411.65000000000003,7.7441,0
 2019,morte.ambiente.desastres,morte,,3.4269,0
 2019,morte.ambiente.mar,morte,61.17759694184028,6.5294,0
-2019,morte.ambiente.temperatura,morte,0.9775,6.3875,0
+2019,morte.ambiente.temperatura,morte,0.9791666666666666,6.3958,0
 2019,morte.peste.emergencias,morte,1.4569892500000001,4.7753,0
 2019,morte.peste.mortes_infecciosas,morte,18.2908295889405,0.0000,0
 2019,morte.peste.vacinacao,morte,86.0,2.0000,0
@@ -677,7 +677,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2020,morte.ambiente.co2,morte,414.21333333333337,7.8949,0
 2020,morte.ambiente.desastres,morte,,2.2499,0
 2020,morte.ambiente.mar,morte,63.50406260850695,6.5876,0
-2020,morte.ambiente.temperatura,morte,1.0050000000000001,6.5250,0
+2020,morte.ambiente.temperatura,morte,1.0075,6.5375,0
 2020,morte.peste.emergencias,morte,2.4109319166666667,7.9019,0
 2020,morte.peste.mortes_infecciosas,morte,22.7744853883909,2.5361,0
 2020,morte.peste.vacinacao,morte,83.0,3.5000,0
@@ -699,7 +699,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2021,morte.ambiente.co2,morte,416.41333333333336,8.0243,0
 2021,morte.ambiente.desastres,morte,,0.0000,0
 2021,morte.ambiente.mar,morte,68.16499294184028,6.7041,0
-2021,morte.ambiente.temperatura,morte,0.8466666666666667,5.7333,0
+2021,morte.ambiente.temperatura,morte,0.8483333333333333,5.7417,0
 2021,morte.peste.emergencias,morte,2.0,6.5551,0
 2021,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,0
 2021,morte.peste.vacinacao,morte,81.0,4.5000,0
@@ -721,7 +721,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2022,morte.ambiente.co2,morte,418.52833333333336,8.1487,0
 2022,morte.ambiente.desastres,morte,,0.7499,0
 2022,morte.ambiente.mar,morte,70.21913281684027,6.7555,0
-2022,morte.ambiente.temperatura,morte,0.8916666666666666,5.9583,0
+2022,morte.ambiente.temperatura,morte,0.8908333333333333,5.9542,0
 2022,morte.peste.emergencias,morte,2.44086025,8.0000,0
 2022,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,1
 2022,morte.peste.vacinacao,morte,85.0,2.5000,0
@@ -743,7 +743,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2023,morte.ambiente.co2,morte,421.08166666666665,8.2989,0
 2023,morte.ambiente.desastres,morte,,1.1033,0
 2023,morte.ambiente.mar,morte,75.56440181684029,6.8891,0
-2023,morte.ambiente.temperatura,morte,1.1691666666666667,7.3458,0
+2023,morte.ambiente.temperatura,morte,1.1683333333333332,7.3417,0
 2023,morte.peste.emergencias,morte,1.7096774166666666,5.6035,0
 2023,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,1
 2023,morte.peste.vacinacao,morte,84.0,3.0000,0
@@ -809,7 +809,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2026,morte.ambiente.co2,morte,428.974,8.7632,0
 2026,morte.ambiente.desastres,morte,,1.5929,1
 2026,morte.ambiente.mar,morte,84.61918788123423,7.1155,0
-2026,morte.ambiente.temperatura,morte,1.268,7.8400,0
+2026,morte.ambiente.temperatura,morte,1.309090909090909,8.0455,0
 2026,morte.peste.emergencias,morte,1.6236559166666666,5.3216,0
 2026,morte.peste.mortes_infecciosas,morte,27.3660870888546,5.1333,1
 2026,morte.peste.vacinacao,morte,85.0,2.5000,1

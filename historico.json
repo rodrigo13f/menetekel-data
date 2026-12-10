@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-09",
+  "atualizado_em": "2026-12-10",
   "anos": [
     {
       "ano": 1990,
@@ -49,7 +49,7 @@
       "conquista": 4.44,
       "guerra": 5.55,
       "fome": 5.82,
-      "morte": 5.25,
+      "morte": 5.26,
       "estimado": false
     },
     {
@@ -115,11 +115,11 @@
     {
       "ano": 2001,
       "selos": 2.94,
-      "total": 4.2,
+      "total": 4.21,
       "conquista": 4.56,
       "guerra": 3.26,
       "fome": 5.22,
-      "morte": 5.52,
+      "morte": 5.53,
       "estimado": false
     },
     {
@@ -129,7 +129,7 @@
       "conquista": 4.61,
       "guerra": 3.24,
       "fome": 5.11,
-      "morte": 5.6,
+      "morte": 5.61,
       "estimado": false
     },
     {
@@ -159,7 +159,7 @@
       "conquista": 4.94,
       "guerra": 2.93,
       "fome": 4.8,
-      "morte": 5.05,
+      "morte": 5.06,
       "estimado": false
     },
     {
@@ -179,7 +179,7 @@
       "conquista": 5.07,
       "guerra": 2.98,
       "fome": 5.02,
-      "morte": 4.83,
+      "morte": 4.84,
       "estimado": false
     },
     {
@@ -189,7 +189,7 @@
       "conquista": 4.98,
       "guerra": 3.12,
       "fome": 5.42,
-      "morte": 4.48,
+      "morte": 4.49,
       "estimado": false
     },
     {
@@ -209,7 +209,7 @@
       "conquista": 4.85,
       "guerra": 2.96,
       "fome": 4.78,
-      "morte": 4.68,
+      "morte": 4.69,
       "estimado": false
     },
     {
@@ -255,7 +255,7 @@
     {
       "ano": 2015,
       "selos": 2.92,
-      "total": 4.17,
+      "total": 4.18,
       "conquista": 5.58,
       "guerra": 3.91,
       "fome": 3.68,
@@ -299,7 +299,7 @@
       "conquista": 6.4,
       "guerra": 3.82,
       "fome": 3.74,
-      "morte": 4.82,
+      "morte": 4.83,
       "estimado": false
     },
     {
@@ -364,20 +364,20 @@
     },
     {
       "ano": 2026,
-      "selos": 4.11,
+      "selos": 4.12,
       "total": 5.88,
       "conquista": 8.7,
       "guerra": 5.35,
       "fome": 4.8,
-      "morte": 6.35,
+      "morte": 6.38,
       "estimado": false
     }
   ],
   "comentarios": {
     "cavaleiros": {
-      "pt": "Desde 1990, subiram Conquista (de 4,91 para 8,70) e Morte (de 4,99 para 6,35); caíram Fome (de 5,83 para 4,80) e Guerra (de 6,13 para 5,35). O conjunto teve seu ponto mais baixo em 2013; desde então, os quatro subiram. Hoje, o mais alto é Conquista (8,70) e o mais baixo, Fome (4,80).",
-      "en": "Since 1990, Conquest (from 4.91 to 8.70) and Death (from 4.99 to 6.35) rose; Famine (from 5.83 to 4.80) and War (from 6.13 to 5.35) fell. Together they hit their lowest point in 2013; since then, all four have risen. Today the highest is Conquest (8.70) and the lowest, Famine (4.80).",
-      "es": "Desde 1990, subieron Conquista (de 4,91 a 8,70) y Muerte (de 4,99 a 6,35); bajaron Hambre (de 5,83 a 4,80) y Guerra (de 6,13 a 5,35). El conjunto tuvo su punto más bajo en 2013; desde entonces, los cuatro subieron. Hoy, el más alto es Conquista (8,70) y el más bajo, Hambre (4,80)."
+      "pt": "Desde 1990, subiram Conquista (de 4,91 para 8,70) e Morte (de 4,99 para 6,38); caíram Fome (de 5,83 para 4,80) e Guerra (de 6,13 para 5,35). O conjunto teve seu ponto mais baixo em 2013; desde então, os quatro subiram. Hoje, o mais alto é Conquista (8,70) e o mais baixo, Fome (4,80).",
+      "en": "Since 1990, Conquest (from 4.91 to 8.70) and Death (from 4.99 to 6.38) rose; Famine (from 5.83 to 4.80) and War (from 6.13 to 5.35) fell. Together they hit their lowest point in 2013; since then, all four have risen. Today the highest is Conquest (8.70) and the lowest, Famine (4.80).",
+      "es": "Desde 1990, subieron Conquista (de 4,91 a 8,70) y Muerte (de 4,99 a 6,38); bajaron Hambre (de 5,83 a 4,80) y Guerra (de 6,13 a 5,35). El conjunto tuvo su punto más bajo en 2013; desde entonces, los cuatro subieron. Hoy, el más alto es Conquista (8,70) y el más bajo, Hambre (4,80)."
     },
     "indicadores": {
       "conquista.compute": {
@@ -471,9 +471,9 @@
         "es": "La serie empieza en 1992, con -24 mm sobre el promedio 1993–2008; el dato oficial más reciente, de 2026, es 85 mm sobre el promedio 1993–2008. El peor año fue 2026 (nota 7,12) y el mejor, 1992 (4,39). Desde 2021, empeoró: la nota subió de 6,70 a 7,12."
       },
       "morte.ambiente.temperatura": {
-        "pt": "A série começa em 1990, com 0,45 °C; o dado oficial mais recente, de 2026, é 1,27 °C. O pior ano foi 2024 (nota 7,91) e o melhor, 1992 (2,61). Desde 2021, piorou: a nota subiu de 5,73 para 7,84.",
-        "en": "The series starts in 1990, at 0.45 °C; the latest official figure, for 2026, is 1.27 °C. The worst year was 2024 (score 7.91) and the best, 1992 (2.61). Since 2021, it has worsened: the score rose from 5.73 to 7.84.",
-        "es": "La serie empieza en 1990, con 0,45 °C; el dato oficial más reciente, de 2026, es 1,27 °C. El peor año fue 2024 (nota 7,91) y el mejor, 1992 (2,61). Desde 2021, empeoró: la nota subió de 5,73 a 7,84."
+        "pt": "A série começa em 1990, com 0,45 °C; o dado oficial mais recente, de 2026, é 1,31 °C. O pior ano foi 2026 (nota 8,05) e o melhor, 1992 (2,61). Desde 2021, piorou: a nota subiu de 5,74 para 8,05.",
+        "en": "The series starts in 1990, at 0.45 °C; the latest official figure, for 2026, is 1.31 °C. The worst year was 2026 (score 8.05) and the best, 1992 (2.61). Since 2021, it has worsened: the score rose from 5.74 to 8.05.",
+        "es": "La serie empieza en 1990, con 0,45 °C; el dato oficial más reciente, de 2026, es 1,31 °C. El peor año fue 2026 (nota 8,05) y el mejor, 1992 (2,61). Desde 2021, empeoró: la nota subió de 5,74 a 8,05."
       },
       "morte.peste.emergencias": {
         "pt": "A série começa em 2007, com 0,00 emergências ativas por dia; o dado oficial mais recente, de 2026, é 1,62 emergências ativas por dia. O pior ano foi 2022 (nota 8,00) e o melhor, 2013 (0,00). Desde 2021, melhorou: a nota caiu de 6,56 para 5,32.",

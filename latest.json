@@ -44,6 +44,553 @@
       "es": "**En la imagen del Apocalipsis, los cuatro jinetes ya salieron.** En 2025, el índice pasó de 4 sellos por primera vez desde 1990. En el Apocalipsis, la apertura de los cuatro primeros sellos suelta a los cuatro jinetes; aquí, quiere decir que la guerra, el hambre, la enfermedad y el poder fuera de control ya pesan juntos en el mundo. No es el fin: aún faltan tres sellos, y cada sello roto puede volver a cerrarse."
     }
   },
+  "fontes": {
+    "organizacoes": [
+      {
+        "id": "vdem",
+        "nome": {
+          "pt": "V-Dem (Universidade de Gotemburgo)",
+          "en": "V-Dem (University of Gothenburg)",
+          "es": "V-Dem (Universidad de Gotemburgo)"
+        },
+        "url": "https://v-dem.net",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "conquista"
+        ],
+        "indicadores": [
+          {
+            "id": "conquista.democracia",
+            "nome_curto": {
+              "pt": "Democracia liberal no mundo",
+              "en": "Liberal democracy worldwide",
+              "es": "Democracia liberal en el mundo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "aiid",
+        "nome": {
+          "pt": "AI Incident Database",
+          "en": "AI Incident Database",
+          "es": "AI Incident Database"
+        },
+        "url": "https://incidentdatabase.ai",
+        "via": "AI Index (Stanford HAI) e Our World in Data",
+        "cavaleiros": [
+          "conquista"
+        ],
+        "indicadores": [
+          {
+            "id": "conquista.incidentes",
+            "nome_curto": {
+              "pt": "Incidentes com IA",
+              "en": "AI incidents",
+              "es": "Incidentes con IA"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nist",
+        "nome": {
+          "pt": "NIST – Banco Nacional de Vulnerabilidades (EUA)",
+          "en": "NIST – National Vulnerability Database (US)",
+          "es": "NIST – Base Nacional de Vulnerabilidades (EE. UU.)"
+        },
+        "url": "https://nvd.nist.gov",
+        "via": null,
+        "cavaleiros": [
+          "conquista"
+        ],
+        "indicadores": [
+          {
+            "id": "conquista.cves",
+            "nome_curto": {
+              "pt": "Vulnerabilidades de software registradas",
+              "en": "Recorded software vulnerabilities",
+              "es": "Vulnerabilidades de software registradas"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cisa",
+        "nome": {
+          "pt": "CISA – Agência de Cibersegurança (EUA)",
+          "en": "CISA – Cybersecurity and Infrastructure Security Agency (US)",
+          "es": "CISA – Agencia de Ciberseguridad (EE. UU.)"
+        },
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "via": null,
+        "cavaleiros": [
+          "conquista"
+        ],
+        "indicadores": [
+          {
+            "id": "conquista.kev",
+            "nome_curto": {
+              "pt": "Falhas de software exploradas em ataques reais",
+              "en": "Software flaws exploited in real attacks",
+              "es": "Fallas de software explotadas en ataques reales"
+            }
+          }
+        ]
+      },
+      {
+        "id": "epoch",
+        "nome": {
+          "pt": "Epoch AI",
+          "en": "Epoch AI",
+          "es": "Epoch AI"
+        },
+        "url": "https://epoch.ai/data/notable-ai-models",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "conquista"
+        ],
+        "indicadores": [
+          {
+            "id": "conquista.compute",
+            "nome_curto": {
+              "pt": "Fronteira da IA (computação de treino)",
+              "en": "AI frontier (training compute)",
+              "es": "Frontera de la IA (cómputo de entrenamiento)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ucdp",
+        "nome": {
+          "pt": "UCDP – Programa de Dados de Conflitos de Uppsala",
+          "en": "UCDP – Uppsala Conflict Data Program",
+          "es": "UCDP – Programa de Datos de Conflictos de Uppsala"
+        },
+        "url": "https://ucdp.uu.se",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "guerra"
+        ],
+        "indicadores": [
+          {
+            "id": "guerra.mortes_conflito",
+            "nome_curto": {
+              "pt": "Mortes em conflitos armados",
+              "en": "Deaths in armed conflicts",
+              "es": "Muertes en conflictos armados"
+            }
+          },
+          {
+            "id": "guerra.conflitos",
+            "nome_curto": {
+              "pt": "Conflitos armados ativos",
+              "en": "Active armed conflicts",
+              "es": "Conflictos armados activos"
+            }
+          }
+        ]
+      },
+      {
+        "id": "prio",
+        "nome": {
+          "pt": "PRIO – Instituto de Pesquisa da Paz de Oslo",
+          "en": "PRIO – Peace Research Institute Oslo",
+          "es": "PRIO – Instituto de Investigación para la Paz de Oslo"
+        },
+        "url": "https://www.prio.org",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "guerra"
+        ],
+        "indicadores": [
+          {
+            "id": "guerra.conflitos",
+            "nome_curto": {
+              "pt": "Conflitos armados ativos",
+              "en": "Active armed conflicts",
+              "es": "Conflictos armados activos"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sipri",
+        "nome": {
+          "pt": "SIPRI – Instituto Internacional de Pesquisa para a Paz de Estocolmo",
+          "en": "SIPRI – Stockholm International Peace Research Institute",
+          "es": "SIPRI – Instituto Internacional de Estocolmo para la Investigación de la Paz"
+        },
+        "url": "https://www.sipri.org",
+        "via": "Banco Mundial",
+        "cavaleiros": [
+          "guerra"
+        ],
+        "indicadores": [
+          {
+            "id": "guerra.gasto_militar",
+            "nome_curto": {
+              "pt": "Gasto militar mundial (% do PIB)",
+              "en": "Global military spending (% of GDP)",
+              "es": "Gasto militar mundial (% del PIB)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fas",
+        "nome": {
+          "pt": "Federação de Cientistas Americanos (FAS)",
+          "en": "Federation of American Scientists (FAS)",
+          "es": "Federación de Científicos Estadounidenses (FAS)"
+        },
+        "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "guerra"
+        ],
+        "indicadores": [
+          {
+            "id": "guerra.ogivas",
+            "nome_curto": {
+              "pt": "Ogivas nucleares",
+              "en": "Nuclear warheads",
+              "es": "Ojivas nucleares"
+            }
+          }
+        ]
+      },
+      {
+        "id": "acnur",
+        "nome": {
+          "pt": "ACNUR – Agência da ONU para Refugiados (com UNRWA e IDMC)",
+          "en": "UNHCR – UN Refugee Agency (with UNRWA and IDMC)",
+          "es": "ACNUR – Agencia de la ONU para los Refugiados (con UNRWA e IDMC)"
+        },
+        "url": "https://www.unhcr.org/refugee-statistics/",
+        "via": null,
+        "cavaleiros": [
+          "guerra"
+        ],
+        "indicadores": [
+          {
+            "id": "guerra.deslocados",
+            "nome_curto": {
+              "pt": "Pessoas deslocadas à força",
+              "en": "Forcibly displaced people",
+              "es": "Personas desplazadas por la fuerza"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fao",
+        "nome": {
+          "pt": "FAO – Organização das Nações Unidas para a Alimentação e a Agricultura",
+          "en": "FAO – Food and Agriculture Organization of the UN",
+          "es": "FAO – Organización de las Naciones Unidas para la Alimentación y la Agricultura"
+        },
+        "url": "https://www.fao.org",
+        "via": null,
+        "cavaleiros": [
+          "fome"
+        ],
+        "indicadores": [
+          {
+            "id": "fome.fpi",
+            "nome_curto": {
+              "pt": "Preço real dos alimentos",
+              "en": "Real food prices",
+              "es": "Precio real de los alimentos"
+            }
+          },
+          {
+            "id": "fome.subnutricao",
+            "nome_curto": {
+              "pt": "Subnutrição",
+              "en": "Undernourishment",
+              "es": "Subalimentación"
+            }
+          }
+        ]
+      },
+      {
+        "id": "grfc",
+        "nome": {
+          "pt": "Relatório Global sobre Crises Alimentares (FAO",
+          "PMA e parceiros)": null,
+          "en": "Global Report on Food Crises (FAO",
+          "WFP and partners)": null,
+          "es": "Informe Mundial sobre las Crisis Alimentarias (FAO",
+          "PMA y socios)": null
+        },
+        "url": "https://www.fsinplatform.org/global-report-food-crises",
+        "via": null,
+        "cavaleiros": [
+          "fome"
+        ],
+        "indicadores": [
+          {
+            "id": "fome.crise_aguda",
+            "nome_curto": {
+              "pt": "Crise alimentar aguda",
+              "en": "Acute food crisis",
+              "es": "Crisis alimentaria aguda"
+            }
+          }
+        ]
+      },
+      {
+        "id": "banco_mundial",
+        "nome": {
+          "pt": "Banco Mundial",
+          "en": "World Bank",
+          "es": "Banco Mundial"
+        },
+        "url": "https://data.worldbank.org",
+        "via": null,
+        "cavaleiros": [
+          "fome"
+        ],
+        "indicadores": [
+          {
+            "id": "fome.pobreza",
+            "nome_curto": {
+              "pt": "Pobreza extrema",
+              "en": "Extreme poverty",
+              "es": "Pobreza extrema"
+            }
+          }
+        ]
+      },
+      {
+        "id": "oms",
+        "nome": {
+          "pt": "OMS – Organização Mundial da Saúde",
+          "en": "WHO – World Health Organization",
+          "es": "OMS – Organización Mundial de la Salud"
+        },
+        "url": "https://www.who.int",
+        "via": null,
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.peste.mortes_infecciosas",
+            "nome_curto": {
+              "pt": "Mortes por doenças transmissíveis",
+              "en": "Deaths from communicable diseases",
+              "es": "Muertes por enfermedades transmisibles"
+            }
+          },
+          {
+            "id": "morte.peste.emergencias",
+            "nome_curto": {
+              "pt": "Emergências de saúde pública internacionais",
+              "en": "International public health emergencies",
+              "es": "Emergencias de salud pública internacionales"
+            }
+          },
+          {
+            "id": "morte.peste.vacinacao",
+            "nome_curto": {
+              "pt": "Cobertura vacinal infantil",
+              "en": "Childhood vaccination coverage",
+              "es": "Cobertura de vacunación infantil"
+            }
+          }
+        ]
+      },
+      {
+        "id": "unicef",
+        "nome": {
+          "pt": "UNICEF",
+          "en": "UNICEF",
+          "es": "UNICEF"
+        },
+        "url": "https://data.unicef.org",
+        "via": null,
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.peste.vacinacao",
+            "nome_curto": {
+              "pt": "Cobertura vacinal infantil",
+              "en": "Childhood vaccination coverage",
+              "es": "Cobertura de vacunación infantil"
+            }
+          }
+        ]
+      },
+      {
+        "id": "nasa",
+        "nome": {
+          "pt": "NASA",
+          "en": "NASA",
+          "es": "NASA"
+        },
+        "url": "https://data.giss.nasa.gov/gistemp/",
+        "via": null,
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.ambiente.temperatura",
+            "nome_curto": {
+              "pt": "Aquecimento global",
+              "en": "Global warming",
+              "es": "Calentamiento global"
+            }
+          },
+          {
+            "id": "morte.ambiente.mar",
+            "nome_curto": {
+              "pt": "Nível médio do mar",
+              "en": "Global mean sea level",
+              "es": "Nivel medio del mar"
+            }
+          }
+        ]
+      },
+      {
+        "id": "noaa",
+        "nome": {
+          "pt": "NOAA – Administração Oceânica e Atmosférica (EUA) e Instituto Scripps",
+          "en": "NOAA – National Oceanic and Atmospheric Administration (US) and Scripps Institution",
+          "es": "NOAA – Administración Oceánica y Atmosférica (EE. UU.) e Instituto Scripps"
+        },
+        "url": "https://gml.noaa.gov/ccgg/trends/",
+        "via": null,
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.ambiente.co2",
+            "nome_curto": {
+              "pt": "CO₂ na atmosfera",
+              "en": "CO₂ in the atmosphere",
+              "es": "CO₂ en la atmósfera"
+            }
+          }
+        ]
+      },
+      {
+        "id": "emdat",
+        "nome": {
+          "pt": "EM-DAT (CRED",
+          "UCLouvain)": null,
+          "en": "EM-DAT (CRED",
+          "es": "EM-DAT (CRED"
+        },
+        "url": "https://www.emdat.be",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.ambiente.desastres",
+            "nome_curto": {
+              "pt": "Pessoas afetadas por desastres",
+              "en": "People affected by disasters",
+              "es": "Personas afectadas por desastres"
+            }
+          }
+        ]
+      },
+      {
+        "id": "iucn",
+        "nome": {
+          "pt": "IUCN – União Internacional para a Conservação da Natureza",
+          "en": "IUCN – International Union for Conservation of Nature",
+          "es": "UICN – Unión Internacional para la Conservación de la Naturaleza"
+        },
+        "url": "https://www.iucnredlist.org",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.ambiente.biodiversidade",
+            "nome_curto": {
+              "pt": "Espécies ameaçadas (Red List Index)",
+              "en": "Threatened species (Red List Index)",
+              "es": "Especies amenazadas (Red List Index)"
+            }
+          }
+        ]
+      }
+    ],
+    "intermediarios": [
+      {
+        "nome": {
+          "pt": "Our World in Data",
+          "en": "Our World in Data",
+          "es": "Our World in Data"
+        },
+        "url": "https://ourworldindata.org"
+      },
+      {
+        "nome": {
+          "pt": "Banco Mundial (Indicadores de Desenvolvimento Mundial)",
+          "en": "World Bank (World Development Indicators)",
+          "es": "Banco Mundial (Indicadores del Desarrollo Mundial)"
+        },
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      }
+    ],
+    "projecoes": [
+      {
+        "nome": {
+          "pt": "IPCC – Painel Intergovernamental sobre Mudanças Climáticas",
+          "en": "IPCC – Intergovernmental Panel on Climate Change",
+          "es": "IPCC – Grupo Intergubernamental de Expertos sobre el Cambio Climático"
+        },
+        "url": "https://www.ipcc.ch"
+      }
+    ],
+    "noticias": [
+      {
+        "nome": {
+          "pt": "ONU News",
+          "en": "ONU News",
+          "es": "ONU News"
+        },
+        "url": "https://news.un.org"
+      },
+      {
+        "nome": {
+          "pt": "OMS – Notícias de surtos",
+          "en": "WHO – Disease Outbreak News",
+          "es": "OMS – Noticias sobre brotes"
+        },
+        "url": "https://www.who.int/emergencies/disease-outbreak-news"
+      },
+      {
+        "nome": {
+          "pt": "GDACS (ONU e Comissão Europeia)",
+          "en": "GDACS (ONU e Comissão Europeia)",
+          "es": "GDACS (ONU e Comissão Europeia)"
+        },
+        "url": "https://www.gdacs.org"
+      },
+      {
+        "nome": {
+          "pt": "CISA",
+          "en": "CISA",
+          "es": "CISA"
+        },
+        "url": "https://www.cisa.gov"
+      }
+    ]
+  },
   "momento_historico": {
     "tipo": "desde_inicio",
     "ano": 1990
@@ -54,9 +601,9 @@
     "es": "4,12"
   },
   "apresentacao": {
-    "pt": "No livro do Apocalipse, um rolo está fechado com sete selos. Ao abrir os quatro primeiros, saem quatro cavaleiros: Conquista, Guerra, Fome e Morte (Ap 6). Aqui, essa imagem é uma metáfora: os selos medem, com dados oficiais, o quanto o mundo se aproxima do colapso. Não é profecia.",
-    "en": "In the Book of Revelation, a scroll is sealed with seven seals. When the first four are opened, four horsemen ride out: Conquest, War, Famine and Death (Rev 6). Here that image is a metaphor: the seals measure, with official data, how close the world is to collapse. It is not a prophecy.",
-    "es": "En el libro del Apocalipsis, un rollo está cerrado con siete sellos. Al abrir los cuatro primeros, salen cuatro jinetes: Conquista, Guerra, Hambre y Muerte (Ap 6). Aquí esa imagen es una metáfora: los sellos miden, con datos oficiales, cuánto se acerca el mundo al colapso. No es una profecía."
+    "pt": "No livro do Apocalipse, um rolo está fechado com sete selos. Ao abrir os quatro primeiros, saem quatro cavaleiros: Conquista, Guerra, Fome e Morte (Ap 6). Aqui, essa imagem é uma metáfora: os selos medem, com dados oficiais, o quanto o mundo se aproxima do colapso. Não é profecia nem previsão: o futuro depende das escolhas de hoje.",
+    "en": "In the Book of Revelation, a scroll is sealed with seven seals. When the first four are opened, four horsemen ride out: Conquest, War, Famine and Death (Rev 6). Here that image is a metaphor: the seals measure, with official data, how close the world is to collapse. It is neither prophecy nor forecast: the future depends on today's choices.",
+    "es": "En el libro del Apocalipsis, un rollo está cerrado con siete sellos. Al abrir los cuatro primeros, salen cuatro jinetes: Conquista, Guerra, Hambre y Muerte (Ap 6). Aquí esa imagen es una metáfora: los sellos miden, con datos oficiales, cuánto se acerca el mundo al colapso. No es profecía ni pronóstico: el futuro depende de las decisiones de hoy."
   },
   "em_poucas_palavras": {
     "pt": "O Mene Tekel reúne 22 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 9 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
@@ -1492,9 +2039,9 @@
         "es": "Informativo"
       },
       "texto": {
-        "pt": "Tem nota e aparece aqui, mas não entra na conta. Mede adaptação, não perigo, e puxaria o índice na direção errada.",
-        "en": "It has a score and is shown here, but it is not counted. It measures adaptation, not danger, and would pull the index the wrong way.",
-        "es": "Tiene nota y aparece aquí, pero no entra en el cálculo. Mide adaptación, no peligro, y empujaría el índice en la dirección equivocada."
+        "pt": "Tem nota e aparece aqui, mas não entra na conta, porque a série ainda é curta ou porque o número não mede bem o perigo (por exemplo, mede capacidade ou adaptação).",
+        "en": "It has a score and is shown here, but it is not counted, because the series is still short or the number does not measure danger well (for example, it measures capability or adaptation).",
+        "es": "Tiene nota y aparece aquí, pero no entra en el cálculo, porque la serie aún es corta o porque el número no mide bien el peligro (por ejemplo, mide capacidad o adaptación)."
       }
     },
     "meta": {

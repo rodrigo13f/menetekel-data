@@ -12,6 +12,7 @@ nos dados ou no cálculo, o que mantém o histórico público e auditável.
 | --- | --- |
 | [`latest.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/latest.json) | Índice atual: selos, total, tendência, projeção, cavaleiros e indicadores |
 | [`historico.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/historico.json) | Série anual desde 1990 |
+| [`projecoes.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/projecoes.json) | Projeções oficiais (IPCC) por cenário, ao lado das séries |
 | [`indicadores.csv`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/indicadores.csv) | Valor e nota de cada indicador, ano a ano |
 | [`sobre.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/sobre.json) | Texto da página "Sobre": por que existe, princípios, quem faz, créditos e contato |
 | [`calculo.json`](https://raw.githubusercontent.com/rodrigo13f/menetekel-data/main/calculo.json) | A conta do dia passo a passo: régua e nota de cada indicador, cavaleiros, interações, total, selos e projeção |

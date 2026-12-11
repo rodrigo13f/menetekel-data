@@ -1,0 +1,315 @@
+{
+  "versao_metodologia": "1.3.0",
+  "indicadores": {
+    "morte.ambiente.temperatura": {
+      "fonte": {
+        "nome": {
+          "pt": "IPCC – Painel Intergovernamental sobre Mudanças Climáticas",
+          "en": "IPCC – Intergovernmental Panel on Climate Change",
+          "es": "IPCC – Grupo Intergubernamental de Expertos sobre el Cambio Climático"
+        },
+        "documento": "IPCC AR6, Grupo de Trabalho I (2021), Resumo para Formuladores de Políticas, Tabela SPM.1",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/",
+        "licenca": "© IPCC; reprodução não comercial com citação"
+      },
+      "unidade_original": "°C acima de 1850–1900",
+      "conversao": {
+        "pt": "Os valores do IPCC são relativos a 1850–1900; para comparar com a série da NASA (base 1951–1980), subtraímos 0,3 °C, a mesma diferença que a metodologia usa para o clima pré-industrial.",
+        "en": "IPCC values are relative to 1850–1900; to compare with the NASA series (1951–1980 baseline), we subtract 0.3 °C, the same difference the methodology uses for the pre-industrial climate.",
+        "es": "Los valores del IPCC son relativos a 1850–1900; para compararlos con la serie de la NASA (base 1951–1980), restamos 0,3 °C, la misma diferencia que la metodología usa para el clima preindustrial."
+      },
+      "intervalo": {
+        "pt": "A faixa é a \"muito provável\" do IPCC (90% de chance de o valor real ficar dentro dela).",
+        "en": "The range is the IPCC \"very likely\" range (90% chance that the real value falls within it).",
+        "es": "El rango es el \"muy probable\" del IPCC (90% de probabilidad de que el valor real quede dentro)."
+      },
+      "aviso": {
+        "pt": "O IPCC não diz qual cenário é o mais provável. Os cenários mostram o que acontece conforme as escolhas de emissões.",
+        "en": "The IPCC does not say which scenario is most likely. The scenarios show what happens depending on emission choices.",
+        "es": "El IPCC no dice cuál escenario es el más probable. Los escenarios muestran lo que pasa según las decisiones sobre emisiones."
+      },
+      "cenarios": [
+        {
+          "id": "ssp1_19",
+          "sigla": "SSP1-1.9",
+          "nome": {
+            "pt": "Emissões muito baixas",
+            "en": "Very low emissions",
+            "es": "Emisiones muy bajas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ zeram por volta de 2050.",
+            "en": "CO₂ emissions reach net zero around 2050.",
+            "es": "Las emisiones de CO₂ llegan a cero neto hacia 2050."
+          },
+          "pontos": [
+            {
+              "ano": 2031,
+              "periodo": "2021–2040",
+              "valor": 1.2,
+              "min": 0.9,
+              "max": 1.4,
+              "valor_original": 1.5,
+              "min_original": 1.2,
+              "max_original": 1.7,
+              "nota": 7.5,
+              "nota_min": 6.0,
+              "nota_max": 8.5
+            },
+            {
+              "ano": 2051,
+              "periodo": "2041–2060",
+              "valor": 1.3,
+              "min": 0.9,
+              "max": 1.7,
+              "valor_original": 1.6,
+              "min_original": 1.2,
+              "max_original": 2.0,
+              "nota": 8.0,
+              "nota_min": 6.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2091,
+              "periodo": "2081–2100",
+              "valor": 1.1,
+              "min": 0.7,
+              "max": 1.5,
+              "valor_original": 1.4,
+              "min_original": 1.0,
+              "max_original": 1.8,
+              "nota": 7.0,
+              "nota_min": 5.0,
+              "nota_max": 9.0
+            }
+          ]
+        },
+        {
+          "id": "ssp1_26",
+          "sigla": "SSP1-2.6",
+          "nome": {
+            "pt": "Emissões baixas",
+            "en": "Low emissions",
+            "es": "Emisiones bajas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ zeram por volta de 2075.",
+            "en": "CO₂ emissions reach net zero around 2075.",
+            "es": "Las emisiones de CO₂ llegan a cero neto hacia 2075."
+          },
+          "pontos": [
+            {
+              "ano": 2031,
+              "periodo": "2021–2040",
+              "valor": 1.2,
+              "min": 0.9,
+              "max": 1.5,
+              "valor_original": 1.5,
+              "min_original": 1.2,
+              "max_original": 1.8,
+              "nota": 7.5,
+              "nota_min": 6.0,
+              "nota_max": 9.0
+            },
+            {
+              "ano": 2051,
+              "periodo": "2041–2060",
+              "valor": 1.4,
+              "min": 1.0,
+              "max": 1.9,
+              "valor_original": 1.7,
+              "min_original": 1.3,
+              "max_original": 2.2,
+              "nota": 8.5,
+              "nota_min": 6.5,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2091,
+              "periodo": "2081–2100",
+              "valor": 1.5,
+              "min": 1.0,
+              "max": 2.1,
+              "valor_original": 1.8,
+              "min_original": 1.3,
+              "max_original": 2.4,
+              "nota": 9.0,
+              "nota_min": 6.5,
+              "nota_max": 10.0
+            }
+          ]
+        },
+        {
+          "id": "ssp2_45",
+          "sigla": "SSP2-4.5",
+          "nome": {
+            "pt": "Emissões intermediárias",
+            "en": "Intermediate emissions",
+            "es": "Emisiones intermedias"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ perto das atuais até meados do século.",
+            "en": "CO₂ emissions around current levels until mid-century.",
+            "es": "Emisiones de CO₂ cerca de las actuales hasta mediados de siglo."
+          },
+          "pontos": [
+            {
+              "ano": 2031,
+              "periodo": "2021–2040",
+              "valor": 1.2,
+              "min": 0.9,
+              "max": 1.5,
+              "valor_original": 1.5,
+              "min_original": 1.2,
+              "max_original": 1.8,
+              "nota": 7.5,
+              "nota_min": 6.0,
+              "nota_max": 9.0
+            },
+            {
+              "ano": 2051,
+              "periodo": "2041–2060",
+              "valor": 1.7,
+              "min": 1.3,
+              "max": 2.2,
+              "valor_original": 2.0,
+              "min_original": 1.6,
+              "max_original": 2.5,
+              "nota": 10.0,
+              "nota_min": 8.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2091,
+              "periodo": "2081–2100",
+              "valor": 2.4,
+              "min": 1.8,
+              "max": 3.2,
+              "valor_original": 2.7,
+              "min_original": 2.1,
+              "max_original": 3.5,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        },
+        {
+          "id": "ssp3_70",
+          "sigla": "SSP3-7.0",
+          "nome": {
+            "pt": "Emissões altas",
+            "en": "High emissions",
+            "es": "Emisiones altas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ dobram até 2100.",
+            "en": "CO₂ emissions double by 2100.",
+            "es": "Las emisiones de CO₂ se duplican hacia 2100."
+          },
+          "pontos": [
+            {
+              "ano": 2031,
+              "periodo": "2021–2040",
+              "valor": 1.2,
+              "min": 0.9,
+              "max": 1.5,
+              "valor_original": 1.5,
+              "min_original": 1.2,
+              "max_original": 1.8,
+              "nota": 7.5,
+              "nota_min": 6.0,
+              "nota_max": 9.0
+            },
+            {
+              "ano": 2051,
+              "periodo": "2041–2060",
+              "valor": 1.8,
+              "min": 1.4,
+              "max": 2.3,
+              "valor_original": 2.1,
+              "min_original": 1.7,
+              "max_original": 2.6,
+              "nota": 10.0,
+              "nota_min": 8.5,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2091,
+              "periodo": "2081–2100",
+              "valor": 3.3,
+              "min": 2.5,
+              "max": 4.3,
+              "valor_original": 3.6,
+              "min_original": 2.8,
+              "max_original": 4.6,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        },
+        {
+          "id": "ssp5_85",
+          "sigla": "SSP5-8.5",
+          "nome": {
+            "pt": "Emissões muito altas",
+            "en": "Very high emissions",
+            "es": "Emisiones muy altas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ dobram até 2050.",
+            "en": "CO₂ emissions double by 2050.",
+            "es": "Las emisiones de CO₂ se duplican hacia 2050."
+          },
+          "pontos": [
+            {
+              "ano": 2031,
+              "periodo": "2021–2040",
+              "valor": 1.3,
+              "min": 1.0,
+              "max": 1.6,
+              "valor_original": 1.6,
+              "min_original": 1.3,
+              "max_original": 1.9,
+              "nota": 8.0,
+              "nota_min": 6.5,
+              "nota_max": 9.5
+            },
+            {
+              "ano": 2051,
+              "periodo": "2041–2060",
+              "valor": 2.1,
+              "min": 1.6,
+              "max": 2.7,
+              "valor_original": 2.4,
+              "min_original": 1.9,
+              "max_original": 3.0,
+              "nota": 10.0,
+              "nota_min": 9.5,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2091,
+              "periodo": "2081–2100",
+              "valor": 4.1,
+              "min": 3.0,
+              "max": 5.4,
+              "valor_original": 4.4,
+              "min_original": 3.3,
+              "max_original": 5.7,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        }
+      ],
+      "comentario": {
+        "pt": "Nas projeções oficiais, a nota chega a 10 (2 °C acima do pré-industrial, o limite máximo do Acordo de Paris) já em 2041–2060 nos cenários de emissões intermediárias, emissões altas e emissões muito altas. Só com emissões muito baixas e emissões baixas ela fica abaixo de 10 até 2100. O IPCC não diz qual cenário é o mais provável. Os cenários mostram o que acontece conforme as escolhas de emissões.",
+        "en": "In the official projections, the score reaches 10 (2 °C above pre-industrial, the upper limit of the Paris Agreement) as early as 2041–2060 in the scenarios of intermediate emissions, high emissions and very high emissions. Only with very low emissions and low emissions does it stay below 10 until 2100. The IPCC does not say which scenario is most likely. The scenarios show what happens depending on emission choices.",
+        "es": "En las proyecciones oficiales, la nota llega a 10 (2 °C por encima del preindustrial, el límite máximo del Acuerdo de París) ya en 2041–2060 en los escenarios de emisiones intermedias, emisiones altas y emisiones muy altas. Solo con emisiones muy bajas y emisiones bajas se mantiene por debajo de 10 hasta 2100. El IPCC no dice cuál escenario es el más probable. Los escenarios muestran lo que pasa según las decisiones sobre emisiones."
+      }
+    }
+  }
+}

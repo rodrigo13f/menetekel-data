@@ -182,6 +182,22 @@
             "en": "The date is neither a prophecy nor a forecast. Even the Bible distrusts those who set dates: \"of that day and hour knoweth no man\" (Matt 24:36). No pace lasts for decades unchanged. A war, a pandemic, a scientific breakthrough or an agreement between countries can speed everything up or slow it down, and no index can foresee those shocks. The date is a mirror of the present: it shows where today's path leads if nobody changes course.",
             "es": "La fecha no es una profecía ni un pronóstico. Hasta la Biblia desconfía de quien pone fechas: \"del día y hora nadie sabe\" (Mt 24:36). Ningún ritmo dura décadas sin cambiar. Una guerra, una pandemia, un descubrimiento científico o un acuerdo entre países puede acelerar o frenar todo, y ningún índice puede prever esos choques. La fecha es un espejo del presente: muestra adónde lleva el camino de hoy si nadie cambia de rumbo."
           }
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "O colapso, se vier, também não teria data. Civilizações raramente caem num dia: Roma levou séculos para deixar de ser Roma, e quem vivia lá não sabia que estava \"no colapso\". O mais provável é uma longa emergência: crises que se somam, regiões que quebram antes de outras, um mundo mais pobre, mais frágil e mais difícil de governar. Em alguns lugares, isso já é o presente.",
+            "en": "Collapse, if it comes, would not have a date either. Civilizations rarely fall in a day: Rome took centuries to stop being Rome, and those who lived there did not know they were \"in the collapse\". The likelier path is a long emergency: crises that add up, regions that break before others, a world that is poorer, more fragile and harder to govern. In some places, that is already the present.",
+            "es": "El colapso, si llega, tampoco tendría fecha. Las civilizaciones rara vez caen en un día: Roma tardó siglos en dejar de ser Roma, y quien vivía allí no sabía que estaba \"en el colapso\". Lo más probable es una larga emergencia: crisis que se suman, regiones que se quiebran antes que otras, un mundo más pobre, más frágil y más difícil de gobernar. En algunos lugares, eso ya es el presente."
+          }
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": {
+            "pt": "E o futuro não está escrito. Quase todo o risco medido aqui depende de decisões humanas (guerra ou paz, como usamos a tecnologia, quanto cortamos de emissões), e não de leis da física. Por isso o índice fala em ritmo, e não em destino. Na história de Daniel, a escrita na parede foi a sentença de um rei. Aqui é diferente: o mundo é pesado de novo todo dia, e a balança pode mudar.",
+            "en": "And the future is not written. Almost all the risk measured here depends on human decisions (war or peace, how we use technology, how much we cut emissions), not on the laws of physics. That is why the index speaks of pace, not destiny. In the story of Daniel, the writing on the wall was a king's sentence. Here it is different: the world is weighed again every day, and the scales can change.",
+            "es": "Y el futuro no está escrito. Casi todo el riesgo medido aquí depende de decisiones humanas (guerra o paz, cómo usamos la tecnología, cuánto recortamos las emisiones), y no de leyes de la física. Por eso el índice habla de ritmo, y no de destino. En la historia de Daniel, la escritura en la pared fue la sentencia de un rey. Aquí es distinto: el mundo se pesa de nuevo cada día, y la balanza puede cambiar."
+          }
         }
       ],
       "paragrafos": [
@@ -189,6 +205,16 @@
           "pt": "A data não é uma profecia nem uma previsão. Até a Bíblia desconfia de quem marca datas: \"daquele dia e hora ninguém sabe\" (Mt 24:36). Nenhum ritmo dura décadas sem mudar. Uma guerra, uma pandemia, uma descoberta científica ou um acordo entre países pode acelerar ou frear tudo, e nenhum índice consegue prever esses choques. A data é um espelho do presente: mostra para onde o caminho de hoje leva, se ninguém mudar de caminho.",
           "en": "The date is neither a prophecy nor a forecast. Even the Bible distrusts those who set dates: \"of that day and hour knoweth no man\" (Matt 24:36). No pace lasts for decades unchanged. A war, a pandemic, a scientific breakthrough or an agreement between countries can speed everything up or slow it down, and no index can foresee those shocks. The date is a mirror of the present: it shows where today's path leads if nobody changes course.",
           "es": "La fecha no es una profecía ni un pronóstico. Hasta la Biblia desconfía de quien pone fechas: \"del día y hora nadie sabe\" (Mt 24:36). Ningún ritmo dura décadas sin cambiar. Una guerra, una pandemia, un descubrimiento científico o un acuerdo entre países puede acelerar o frenar todo, y ningún índice puede prever esos choques. La fecha es un espejo del presente: muestra adónde lleva el camino de hoy si nadie cambia de rumbo."
+        },
+        {
+          "pt": "O colapso, se vier, também não teria data. Civilizações raramente caem num dia: Roma levou séculos para deixar de ser Roma, e quem vivia lá não sabia que estava \"no colapso\". O mais provável é uma longa emergência: crises que se somam, regiões que quebram antes de outras, um mundo mais pobre, mais frágil e mais difícil de governar. Em alguns lugares, isso já é o presente.",
+          "en": "Collapse, if it comes, would not have a date either. Civilizations rarely fall in a day: Rome took centuries to stop being Rome, and those who lived there did not know they were \"in the collapse\". The likelier path is a long emergency: crises that add up, regions that break before others, a world that is poorer, more fragile and harder to govern. In some places, that is already the present.",
+          "es": "El colapso, si llega, tampoco tendría fecha. Las civilizaciones rara vez caen en un día: Roma tardó siglos en dejar de ser Roma, y quien vivía allí no sabía que estaba \"en el colapso\". Lo más probable es una larga emergencia: crisis que se suman, regiones que se quiebran antes que otras, un mundo más pobre, más frágil y más difícil de gobernar. En algunos lugares, eso ya es el presente."
+        },
+        {
+          "pt": "E o futuro não está escrito. Quase todo o risco medido aqui depende de decisões humanas (guerra ou paz, como usamos a tecnologia, quanto cortamos de emissões), e não de leis da física. Por isso o índice fala em ritmo, e não em destino. Na história de Daniel, a escrita na parede foi a sentença de um rei. Aqui é diferente: o mundo é pesado de novo todo dia, e a balança pode mudar.",
+          "en": "And the future is not written. Almost all the risk measured here depends on human decisions (war or peace, how we use technology, how much we cut emissions), not on the laws of physics. That is why the index speaks of pace, not destiny. In the story of Daniel, the writing on the wall was a king's sentence. Here it is different: the world is weighed again every day, and the scales can change.",
+          "es": "Y el futuro no está escrito. Casi todo el riesgo medido aquí depende de decisiones humanas (guerra o paz, cómo usamos la tecnología, cuánto recortamos las emisiones), y no de leyes de la física. Por eso el índice habla de ritmo, y no de destino. En la historia de Daniel, la escritura en la pared fue la sentencia de un rey. Aquí es distinto: el mundo se pesa de nuevo cada día, y la balanza puede cambiar."
         }
       ]
     },

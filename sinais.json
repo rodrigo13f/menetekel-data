@@ -1,6 +1,26 @@
 {
- "atualizado_em": "2026-12-07T03:12:42+00:00",
+ "atualizado_em": "2026-12-11T16:20:59+00:00",
  "sinais": [
+  {
+   "id": 35,
+   "data": "2026-12-10",
+   "cavaleiro": "fome",
+   "indicador": "fome.crise_aguda",
+   "titulo": {
+    "en": "South Sudan: Record 8.7 million may face food insecurity",
+    "es": "Sudán del Sur: récord de 8,7 millones podrían sufrir inseguridad alimentaria",
+    "pt": "Sudão do Sul: recorde de 8,7 milhões podem enfrentar insegurança alimentar"
+   },
+   "resumo": {
+    "en": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season after dry spells and conflict damaged this year’s harvest, three UN agencies warned.",
+    "es": "Se prevé que un récord de 8,7 millones de personas en Sudán del Sur enfrenten altos niveles de inseguridad alimentaria aguda durante la próxima temporada de escasez, tras los daños a la cosecha de este año causados por períodos secos y conflictos, advirtieron tres agencias de la ONU.",
+    "pt": "Um recorde de 8,7 milhões de pessoas no Sudão do Sul devem enfrentar altos níveis de insegurança alimentar aguda na próxima temporada de escassez, após estiagens e conflitos prejudicarem a colheita deste ano, alertaram três agências da ONU."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+   }
+  },
   {
    "id": 14,
    "data": "2026-12-04",

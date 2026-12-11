@@ -621,6 +621,279 @@
         "en": "In the official projections, the score reaches 10 (20 cm above the 1993–2008 average) by 2050 in the scenarios of low emissions, intermediate emissions, high emissions and very high emissions; and by 2100 in the scenario of very low emissions. The IPCC does not say which scenario is most likely. Until 2050 the scenarios barely differ; the gap between them shows up at the end of the century.",
         "es": "En las proyecciones oficiales, la nota llega a 10 (20 cm por encima del promedio de 1993–2008) en 2050 en los escenarios de emisiones bajas, emisiones intermedias, emisiones altas y emisiones muy altas; y en 2100 en el escenario de emisiones muy bajas. El IPCC no dice cuál escenario es el más probable. Hasta 2050 los escenarios casi no se separan; la diferencia aparece al final del siglo."
       }
+    },
+    "morte.ambiente.co2": {
+      "fonte": {
+        "nome": {
+          "pt": "IPCC – cenários de concentração do CMIP6 (Meinshausen et al. 2020)",
+          "en": "IPCC – CMIP6 concentration scenarios (Meinshausen et al. 2020)",
+          "es": "IPCC – escenarios de concentración del CMIP6 (Meinshausen et al. 2020)"
+        },
+        "documento": "Meinshausen et al. (2020), Geoscientific Model Development 13, 3571–3605, Tabela 5: concentrações usadas nas projeções do IPCC AR6",
+        "url": "https://gmd.copernicus.org/articles/13/3571/2020/",
+        "licenca": "CC BY 4.0"
+      },
+      "unidade_original": "ppm, média global",
+      "conversao": {
+        "pt": "Os cenários dão a média global de CO₂ (399,9 ppm em 2015). A série do site é a de Mauna Loa, um pouco mais alta; somamos aos cenários a diferença entre as duas em 2015.",
+        "en": "The scenarios give the global-average CO₂ (399.9 ppm in 2015). The site's series is Mauna Loa, slightly higher; we add the difference between the two in 2015 to the scenarios.",
+        "es": "Los escenarios dan el promedio global de CO₂ (399,9 ppm en 2015). La serie del sitio es la de Mauna Loa, un poco más alta; sumamos a los escenarios la diferencia entre ambas en 2015."
+      },
+      "intervalo": {
+        "pt": "Aqui não há faixa de incerteza. Estas são as concentrações que cada cenário assume e que os modelos climáticos do IPCC usaram como ponto de partida.",
+        "en": "There is no uncertainty range here. These are the concentrations each scenario assumes, which the IPCC climate models used as their starting point.",
+        "es": "Aquí no hay rango de incertidumbre. Son las concentraciones que cada escenario supone y que los modelos climáticos del IPCC usaron como punto de partida."
+      },
+      "aviso": {
+        "pt": "O IPCC não diz qual cenário é o mais provável. O CO₂ é a parte do clima que responde mais direto às escolhas de emissões.",
+        "en": "The IPCC does not say which scenario is most likely. CO₂ is the part of the climate that responds most directly to emission choices.",
+        "es": "El IPCC no dice cuál escenario es el más probable. El CO₂ es la parte del clima que responde más directamente a las decisiones sobre emisiones."
+      },
+      "pontos_explicacao": {
+        "pt": "Os pontos são os anos de 2050 e 2100. Nos cenários de emissões baixas e muito baixas, o CO₂ passa por um pico e depois cai, porque a natureza e as tecnologias de remoção voltam a tirar carbono do ar.",
+        "en": "The points are the years 2050 and 2100. In the low and very low emission scenarios, CO₂ peaks and then falls, as nature and removal technologies take carbon back out of the air.",
+        "es": "Los puntos son los años 2050 y 2100. En los escenarios de emisiones bajas y muy bajas, el CO₂ llega a un pico y luego baja, porque la naturaleza y las tecnologías de remoción vuelven a sacar carbono del aire."
+      },
+      "ligar_ao_real": true,
+      "ajuste_base": 1.113,
+      "fator": 1.0,
+      "cenarios": [
+        {
+          "id": "ssp1_19",
+          "sigla": "SSP1-1.9",
+          "nome": {
+            "pt": "Emissões muito baixas",
+            "en": "Very low emissions",
+            "es": "Emisiones muy bajas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ zeram por volta de 2050.",
+            "en": "CO₂ emissions reach net zero around 2050.",
+            "es": "Las emisiones de CO₂ llegan a cero neto hacia 2050."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 438.713,
+              "min": 438.713,
+              "max": 438.713,
+              "valor_original": 437.6,
+              "min_original": 437.6,
+              "max_original": 437.6,
+              "nota": 9.34,
+              "nota_min": 9.34,
+              "nota_max": 9.34
+            },
+            {
+              "ano": 2100,
+              "periodo": "2100",
+              "de": 2100,
+              "ate": 2100,
+              "valor": 394.613,
+              "min": 394.613,
+              "max": 394.613,
+              "valor_original": 393.5,
+              "min_original": 393.5,
+              "max_original": 393.5,
+              "nota": 6.74,
+              "nota_min": 6.74,
+              "nota_max": 6.74
+            }
+          ]
+        },
+        {
+          "id": "ssp1_26",
+          "sigla": "SSP1-2.6",
+          "nome": {
+            "pt": "Emissões baixas",
+            "en": "Low emissions",
+            "es": "Emisiones bajas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ zeram por volta de 2075.",
+            "en": "CO₂ emissions reach net zero around 2075.",
+            "es": "Las emisiones de CO₂ llegan a cero neto hacia 2075."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 470.413,
+              "min": 470.413,
+              "max": 470.413,
+              "valor_original": 469.3,
+              "min_original": 469.3,
+              "max_original": 469.3,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2100,
+              "periodo": "2100",
+              "de": 2100,
+              "ate": 2100,
+              "valor": 446.713,
+              "min": 446.713,
+              "max": 446.713,
+              "valor_original": 445.6,
+              "min_original": 445.6,
+              "max_original": 445.6,
+              "nota": 9.81,
+              "nota_min": 9.81,
+              "nota_max": 9.81
+            }
+          ]
+        },
+        {
+          "id": "ssp2_45",
+          "sigla": "SSP2-4.5",
+          "nome": {
+            "pt": "Emissões intermediárias",
+            "en": "Intermediate emissions",
+            "es": "Emisiones intermedias"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ perto das atuais até meados do século.",
+            "en": "CO₂ emissions around current levels until mid-century.",
+            "es": "Emisiones de CO₂ cerca de las actuales hasta mediados de siglo."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 508.012,
+              "min": 508.012,
+              "max": 508.012,
+              "valor_original": 506.9,
+              "min_original": 506.9,
+              "max_original": 506.9,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2100,
+              "periodo": "2100",
+              "de": 2100,
+              "ate": 2100,
+              "valor": 603.912,
+              "min": 603.912,
+              "max": 603.912,
+              "valor_original": 602.8,
+              "min_original": 602.8,
+              "max_original": 602.8,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        },
+        {
+          "id": "ssp3_70",
+          "sigla": "SSP3-7.0",
+          "nome": {
+            "pt": "Emissões altas",
+            "en": "High emissions",
+            "es": "Emisiones altas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ dobram até 2100.",
+            "en": "CO₂ emissions double by 2100.",
+            "es": "Las emisiones de CO₂ se duplican hacia 2100."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 541.713,
+              "min": 541.713,
+              "max": 541.713,
+              "valor_original": 540.6,
+              "min_original": 540.6,
+              "max_original": 540.6,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2100,
+              "periodo": "2100",
+              "de": 2100,
+              "ate": 2100,
+              "valor": 868.312,
+              "min": 868.312,
+              "max": 868.312,
+              "valor_original": 867.2,
+              "min_original": 867.2,
+              "max_original": 867.2,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        },
+        {
+          "id": "ssp5_85",
+          "sigla": "SSP5-8.5",
+          "nome": {
+            "pt": "Emissões muito altas",
+            "en": "Very high emissions",
+            "es": "Emisiones muy altas"
+          },
+          "descricao": {
+            "pt": "Emissões de CO₂ dobram até 2050.",
+            "en": "CO₂ emissions double by 2050.",
+            "es": "Las emisiones de CO₂ se duplican hacia 2050."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 563.912,
+              "min": 563.912,
+              "max": 563.912,
+              "valor_original": 562.8,
+              "min_original": 562.8,
+              "max_original": 562.8,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            },
+            {
+              "ano": 2100,
+              "periodo": "2100",
+              "de": 2100,
+              "ate": 2100,
+              "valor": 1136.312,
+              "min": 1136.312,
+              "max": 1136.312,
+              "valor_original": 1135.2,
+              "min_original": 1135.2,
+              "max_original": 1135.2,
+              "nota": 10.0,
+              "nota_min": 10.0,
+              "nota_max": 10.0
+            }
+          ]
+        }
+      ],
+      "comentario": {
+        "pt": "Nas projeções oficiais, a nota chega a 10 (450 ppm) já em 2050 nos cenários de emissões baixas, emissões intermediárias, emissões altas e emissões muito altas. Só com emissões muito baixas ela fica abaixo de 10 até 2100. O IPCC não diz qual cenário é o mais provável. O CO₂ é a parte do clima que responde mais direto às escolhas de emissões.",
+        "en": "In the official projections, the score reaches 10 (450 ppm) as early as 2050 in the scenarios of low emissions, intermediate emissions, high emissions and very high emissions. Only with very low emissions does it stay below 10 until 2100. The IPCC does not say which scenario is most likely. CO₂ is the part of the climate that responds most directly to emission choices.",
+        "es": "En las proyecciones oficiales, la nota llega a 10 (450 ppm) ya en 2050 en los escenarios de emisiones bajas, emisiones intermedias, emisiones altas y emisiones muy altas. Solo con emisiones muy bajas se mantiene por debajo de 10 hasta 2100. El IPCC no dice cuál escenario es el más probable. El CO₂ es la parte del clima que responde más directamente a las decisiones sobre emisiones."
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T16:20:59+00:00",
+ "atualizado_em": "2026-12-11T16:21:02+00:00",
  "sinais": [
   {
    "id": 35,
@@ -22,6 +22,46 @@
    }
   },
   {
+   "id": 40,
+   "data": "2026-12-09",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.mortes_infecciosas",
+   "titulo": {
+    "en": "Malaria efforts have saved 15 million lives since 2000",
+    "es": "Los esfuerzos contra la malaria han salvado 15 millones de vidas desde 2000",
+    "pt": "Esforços contra a malária salvaram 15 milhões de vidas desde 2000"
+   },
+   "resumo": {
+    "en": "The WHO estimates that global efforts against malaria have prevented 2.5 billion cases and saved 15 million lives since 2000. Progress is slowing.",
+    "es": "La OMS estima que los esfuerzos mundiales contra la malaria han evitado 2.500 millones de casos y salvado 15 millones de vidas desde 2000. El progreso se está desacelerando.",
+    "pt": "A OMS estima que os esforços globais contra a malária evitaram 2,5 bilhões de casos e salvaram 15 milhões de vidas desde 2000. O progresso está desacelerando."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+   }
+  },
+  {
+   "id": 46,
+   "data": "2026-12-04",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "titulo": {
+    "en": "Suspected cholera cases rise more than 60% in Somalia",
+    "es": "Los casos sospechosos de cólera aumentan más del 60% en Somalia",
+    "pt": "Casos suspeitos de cólera aumentam mais de 60% na Somália"
+   },
+   "resumo": {
+    "en": "Cases of acute watery diarrhoea and suspected cholera rose by more than 60% in three weeks in Somalia, the World Health Organization warned.",
+    "es": "Los casos de diarrea acuosa aguda y sospecha de cólera aumentaron más del 60% en tres semanas en Somalia, advirtió la Organización Mundial de la Salud.",
+    "pt": "Casos de diarreia aquosa aguda e suspeita de cólera aumentaram mais de 60% em três semanas na Somália, alertou a Organização Mundial da Saúde."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168932"
+   }
+  },
+  {
    "id": 14,
    "data": "2026-12-04",
    "cavaleiro": "morte",
@@ -39,6 +79,26 @@
    "fonte": {
     "nome": "OMS (Disease Outbreak News)",
     "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+   }
+  },
+  {
+   "id": 37,
+   "data": "2026-12-03",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.temperatura",
+   "titulo": {
+    "en": "UN warns of the strongest El Niño on record",
+    "es": "La ONU alerta sobre el El Niño más fuerte registrado",
+    "pt": "ONU alerta para o El Niño mais forte já registrado"
+   },
+   "resumo": {
+    "en": "The UN weather agency warned that the strongest El Niño on record is already affecting communities worldwide and that the worst may still be to come.",
+    "es": "La agencia meteorológica de la ONU advirtió que el El Niño más fuerte registrado ya afecta a comunidades en todo el mundo y que lo peor aún podría estar por venir.",
+    "pt": "A agência meteorológica da ONU alertou que o El Niño mais forte já registrado já afeta comunidades no mundo todo e que o pior ainda pode estar por vir."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168922"
    }
   },
   {

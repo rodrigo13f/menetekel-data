@@ -894,6 +894,191 @@
         "en": "In the official projections, the score reaches 10 (450 ppm) as early as 2050 in the scenarios of low emissions, intermediate emissions, high emissions and very high emissions. Only with very low emissions does it stay below 10 until 2100. The IPCC does not say which scenario is most likely. CO₂ is the part of the climate that responds most directly to emission choices.",
         "es": "En las proyecciones oficiales, la nota llega a 10 (450 ppm) ya en 2050 en los escenarios de emisiones bajas, emisiones intermedias, emisiones altas y emisiones muy altas. Solo con emisiones muy bajas se mantiene por debajo de 10 hasta 2100. El IPCC no dice cuál escenario es el más probable. El CO₂ es la parte del clima que responde más directamente a las decisiones sobre emisiones."
       }
+    },
+    "fome.pobreza": {
+      "fonte": {
+        "nome": {
+          "pt": "Banco Mundial (com o Relatório dos ODS 2026 da ONU)",
+          "en": "World Bank (with the UN SDG Report 2026)",
+          "es": "Banco Mundial (con el Informe de los ODS 2026 de la ONU)"
+        },
+        "documento": "Poverty, Prosperity, and Planet Report 2026 e Data Blog do Banco Mundial (26/10/2026); Relatório dos ODS 2026 da ONU, Objetivo 1",
+        "url": "https://blogs.worldbank.org/en/opendata/five-facts-about-extreme-poverty-in-the-world-in-long-time-horiz",
+        "licenca": "Banco Mundial (CC BY 4.0) e ONU"
+      },
+      "unidade_original": "% da população mundial abaixo de US$ 3,00 por dia (PPC 2021)",
+      "conversao": {
+        "pt": "Mesma medida da série do site (linha de US$ 3,00 por dia, em paridade de poder de compra de 2021); não há conversão.",
+        "en": "Same measure as the site's series ($3.00-a-day line, 2021 purchasing power parity); no conversion.",
+        "es": "Misma medida que la serie del sitio (línea de US$ 3,00 al día, en paridad de poder adquisitivo de 2021); no hay conversión."
+      },
+      "intervalo": {
+        "pt": "Não há faixa de incerteza. São caminhos de crescimento econômico, não intervalos estatísticos.",
+        "en": "There is no uncertainty range. These are economic growth paths, not statistical intervals.",
+        "es": "No hay rango de incertidumbre. Son caminos de crecimiento económico, no intervalos estadísticos."
+      },
+      "aviso": {
+        "pt": "Projeções econômicas dependem de crescimento, guerras e crises. O Banco Mundial alerta que, sem crescimento mais forte, o número de pessoas em pobreza extrema pode ser maior em 2030 do que hoje.",
+        "en": "Economic projections depend on growth, wars and crises. The World Bank warns that, without stronger growth, the number of people in extreme poverty could be higher in 2030 than today.",
+        "es": "Las proyecciones económicas dependen del crecimiento, las guerras y las crisis. El Banco Mundial advierte que, sin un crecimiento más fuerte, el número de personas en pobreza extrema podría ser mayor en 2030 que hoy."
+      },
+      "pontos_explicacao": {
+        "pt": "Os pontos são 2030 e 2050. Nem todo caminho tem os dois anos; cada um mostra o que a fonte publicou.",
+        "en": "The points are 2030 and 2050. Not every path has both years; each shows what the source published.",
+        "es": "Los puntos son 2030 y 2050. No todos los caminos tienen ambos años; cada uno muestra lo que publicó la fuente."
+      },
+      "ligar_ao_real": true,
+      "ajuste_base": 0.0,
+      "fator": 1.0,
+      "cenarios": [
+        {
+          "id": "coreia",
+          "sigla": null,
+          "nome": {
+            "pt": "No ritmo da Coreia do Sul",
+            "en": "At South Korea's pace",
+            "es": "Al ritmo de Corea del Sur"
+          },
+          "descricao": {
+            "pt": "Um caso excepcional",
+            "difícil de repetir em todo lugar.": null,
+            "en": "An exceptional case",
+            "unlikely to be replicated everywhere.": null,
+            "es": "Un caso excepcional",
+            "difícil de repetir en todas partes.": null
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 1.2,
+              "min": 1.2,
+              "max": 1.2,
+              "valor_original": 1.2,
+              "min_original": 1.2,
+              "max_original": 1.2,
+              "nota": 0.0,
+              "nota_min": 0.0,
+              "nota_max": 0.0
+            }
+          ]
+        },
+        {
+          "id": "quatro_por_cento",
+          "sigla": null,
+          "nome": {
+            "pt": "Renda por pessoa crescendo 4% ao ano",
+            "en": "Income per person growing 4% a year",
+            "es": "Ingreso por persona creciendo 4% al año"
+          },
+          "descricao": {
+            "pt": "O crescimento que levaria à meta de 3% em 2050 (o dobro do ritmo dos últimos 25 anos).",
+            "en": "The growth that would reach the 3% target by 2050 (twice the pace of the last 25 years).",
+            "es": "El crecimiento que llevaría a la meta del 3% en 2050 (el doble del ritmo de los últimos 25 años)."
+          },
+          "pontos": [
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 3.0,
+              "min": 3.0,
+              "max": 3.0,
+              "valor_original": 3.0,
+              "min_original": 3.0,
+              "max_original": 3.0,
+              "nota": 0.0,
+              "nota_min": 0.0,
+              "nota_max": 0.0
+            }
+          ]
+        },
+        {
+          "id": "previsao",
+          "sigla": null,
+          "nome": {
+            "pt": "Previsão de crescimento atual",
+            "en": "Current growth forecast",
+            "es": "Previsión de crecimiento actual"
+          },
+          "descricao": {
+            "pt": "Projeção com as previsões de crescimento das economias (Relatório dos ODS 2026).",
+            "en": "Projection using economies' growth forecasts (SDG Report 2026).",
+            "es": "Proyección con las previsiones de crecimiento de las economías (Informe de los ODS 2026)."
+          },
+          "pontos": [
+            {
+              "ano": 2030,
+              "periodo": "2030",
+              "de": 2030,
+              "ate": 2030,
+              "valor": 9.0,
+              "min": 9.0,
+              "max": 9.0,
+              "valor_original": 9.0,
+              "min_original": 9.0,
+              "max_original": 9.0,
+              "nota": 1.23,
+              "nota_min": 1.23,
+              "nota_max": 1.23
+            }
+          ]
+        },
+        {
+          "id": "tipico",
+          "sigla": null,
+          "nome": {
+            "pt": "Ritmo típico desde 1950",
+            "en": "Typical pace since 1950",
+            "es": "Ritmo típico desde 1950"
+          },
+          "descricao": {
+            "pt": "Cada país cresce no ritmo típico observado desde 1950.",
+            "en": "Each country grows at the typical pace observed since 1950.",
+            "es": "Cada país crece al ritmo típico observado desde 1950."
+          },
+          "pontos": [
+            {
+              "ano": 2030,
+              "periodo": "2030",
+              "de": 2030,
+              "ate": 2030,
+              "valor": 9.9,
+              "min": 9.9,
+              "max": 9.9,
+              "valor_original": 9.9,
+              "min_original": 9.9,
+              "max_original": 9.9,
+              "nota": 1.42,
+              "nota_min": 1.42,
+              "nota_max": 1.42
+            },
+            {
+              "ano": 2050,
+              "periodo": "2050",
+              "de": 2050,
+              "ate": 2050,
+              "valor": 8.5,
+              "min": 8.5,
+              "max": 8.5,
+              "valor_original": 8.5,
+              "min_original": 8.5,
+              "max_original": 8.5,
+              "nota": 1.13,
+              "nota_min": 1.13,
+              "nota_max": 1.13
+            }
+          ]
+        }
+      ],
+      "comentario": {
+        "pt": "O Banco Mundial projeta cerca de 9% da população mundial em pobreza extrema em 2030, três vezes a meta de 3% para esse ano. No ritmo típico de crescimento desde 1950, ainda seriam 8,5% em 2050. Chegar a 3% em 2050 exigiria que a renda por pessoa crescesse cerca de 4% ao ano, o dobro do ritmo dos últimos 25 anos; no ritmo que a Coreia do Sul teve, a pobreza extrema cairia para 1,2%. Projeções econômicas dependem de crescimento, guerras e crises. O Banco Mundial alerta que, sem crescimento mais forte, o número de pessoas em pobreza extrema pode ser maior em 2030 do que hoje.",
+        "en": "The World Bank projects about 9% of the world's population in extreme poverty in 2030, three times the 3% target for that year. At the typical growth pace since 1950, it would still be 8.5% in 2050. Reaching 3% by 2050 would require income per person to grow about 4% a year, twice the pace of the last 25 years; at the pace South Korea achieved, extreme poverty would fall to 1.2%. Economic projections depend on growth, wars and crises. The World Bank warns that, without stronger growth, the number of people in extreme poverty could be higher in 2030 than today.",
+        "es": "El Banco Mundial proyecta cerca del 9% de la población mundial en pobreza extrema en 2030, tres veces la meta del 3% para ese año. Al ritmo típico de crecimiento desde 1950, aún sería el 8,5% en 2050. Llegar al 3% en 2050 exigiría que el ingreso por persona creciera cerca del 4% al año, el doble del ritmo de los últimos 25 años; al ritmo que tuvo Corea del Sur, la pobreza extrema bajaría al 1,2%. Las proyecciones económicas dependen del crecimiento, las guerras y las crisis. El Banco Mundial advierte que, sin un crecimiento más fuerte, el número de personas en pobreza extrema podría ser mayor en 2030 que hoy."
+      }
     }
   }
 }

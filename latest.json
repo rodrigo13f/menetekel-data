@@ -554,6 +554,26 @@
           "es": "IPCC – Grupo Intergubernamental de Expertos sobre el Cambio Climático"
         },
         "url": "https://www.ipcc.ch"
+      },
+      {
+        "nome": {
+          "pt": "Banco Mundial – Relatório Pobreza",
+          "Prosperidade e Planeta": null,
+          "en": "World Bank – Poverty",
+          "Prosperity": null,
+          "and Planet Report": null,
+          "es": "Banco Mundial – Informe Pobreza",
+          "Prosperidad y Planeta": null
+        },
+        "url": "https://www.worldbank.org/3pr"
+      },
+      {
+        "nome": {
+          "pt": "ONU – Relatório dos Objetivos de Desenvolvimento Sustentável",
+          "en": "UN – Sustainable Development Goals Report",
+          "es": "ONU – Informe de los Objetivos de Desarrollo Sostenible"
+        },
+        "url": "https://unstats.un.org/sdgs/report/2026/"
       }
     ],
     "noticias": [

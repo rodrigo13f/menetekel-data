@@ -33,6 +33,7 @@
         "en": "Each IPCC point is the average of a 20-year period (2021–2040, 2041–2060 and 2081–2100), placed at its middle, not a single year. That is why the first point can sit below a very hot year such as 2026.",
         "es": "Cada punto del IPCC es el promedio de un período de 20 años (2021–2040, 2041–2060 y 2081–2100), marcado en su mitad, y no un año aislado. Por eso el primer punto puede quedar por debajo de un año muy caluroso, como 2026."
       },
+      "ligar_ao_real": false,
       "ajuste_base": -0.3,
       "fator": 1.0,
       "cenarios": [
@@ -380,6 +381,7 @@
         "en": "The points are the years 2050 and 2100. Sea level keeps rising for centuries after 2100 in every scenario, because the deep ocean and ice sheets are slow to respond.",
         "es": "Los puntos son los años 2050 y 2100. El mar sigue subiendo durante siglos después de 2100 en todos los escenarios, porque el océano profundo y los hielos tardan en responder."
       },
+      "ligar_ao_real": true,
       "ajuste_base": 10.944,
       "fator": 1000,
       "cenarios": [

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T14:56:17+00:00",
+ "atualizado_em": "2026-12-12T14:56:50+00:00",
  "sinais": [
   {
    "id": 50,
@@ -79,6 +79,26 @@
    "fonte": {
     "nome": "ONU News",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+   }
+  },
+  {
+   "id": 59,
+   "data": "2026-12-08",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "titulo": {
+    "en": "Nearly 4 million Syrians returned home in two years",
+    "es": "Casi 4 millones de sirios regresaron a sus hogares en dos años",
+    "pt": "Quase 4 milhões de sírios retornaram para casa em dois anos"
+   },
+   "resumo": {
+    "en": "Nearly 4 million Syrian refugees and internally displaced people returned home in the two years since the country's political transition, UNHCR said. The agency called for sustained international support as humanitarian funding falls short.",
+    "es": "Casi 4 millones de refugiados y desplazados internos sirios regresaron a sus hogares en los dos años transcurridos desde la transición política del país, informó ACNUR. La agencia pidió apoyo internacional sostenido ante la falta de financiación humanitaria.",
+    "pt": "Quase 4 milhões de refugiados e deslocados internos sírios retornaram para casa nos dois anos desde a transição política no país, informou o ACNUR. A agência pediu apoio internacional contínuo diante da insuficiência de financiamento humanitário."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168961"
    }
   },
   {

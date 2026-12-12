@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T14:55:52+00:00",
+ "atualizado_em": "2026-12-12T14:56:17+00:00",
  "sinais": [
   {
    "id": 50,
@@ -39,6 +39,26 @@
    "fonte": {
     "nome": "ONU News",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168980"
+   }
+  },
+  {
+   "id": 56,
+   "data": "2026-12-09",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.mortes_conflito",
+   "titulo": {
+    "en": "Civilian harm in Ukraine at highest level since early 2022, report says",
+    "es": "Los daños a civiles en Ucrania alcanzan su nivel más alto desde principios de 2022, según informe",
+    "pt": "Danos a civis na Ucrânia atingem nível mais alto desde o início de 2022, diz relatório"
+   },
+   "resumo": {
+    "en": "A new report says civilian harm in Ukraine is at its highest level since early 2022. On 2 November, Russian glide bombs struck an underground school in Komyshuvakha where civilians had gathered to collect humanitarian aid.",
+    "es": "Un nuevo informe señala que los daños a civiles en Ucrania están en su nivel más alto desde principios de 2022. El 2 de noviembre, bombas planeadoras rusas alcanzaron una escuela subterránea en Komyshuvakha donde civiles se habían reunido para recibir ayuda humanitaria.",
+    "pt": "Um novo relatório aponta que os danos a civis na Ucrânia estão no nível mais alto desde o início de 2022. Em 2 de novembro, bombas planadoras russas atingiram uma escola subterrânea em Komyshuvakha, onde civis se reuniam para receber ajuda humanitária."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168969"
    }
   },
   {

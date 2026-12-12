@@ -897,6 +897,23 @@
           "en": "0 = the largest AI training run of 2010, the start of the current era. 10 = a hundred times the largest training run ever (2025). Since this frontier has grown several times over each year, 10 marks where AI would be within a few years if nothing slows it. Logarithmic scale.",
           "es": "0 = el mayor entrenamiento de IA de 2010, inicio de la era actual. 10 = cien veces el mayor entrenamiento jamás hecho (2025). Como esa frontera ha crecido varias veces cada año, el 10 marca dónde estaría la IA en pocos años si nada la frena. Escala logarítmica."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "A maior quantidade de cálculo já usada para treinar um único modelo de inteligência artificial até aquele ano, segundo a Epoch AI.",
+          "en": "The largest amount of computation ever used to train a single artificial intelligence model up to that year, according to Epoch AI.",
+          "es": "La mayor cantidad de cálculo jamás usada para entrenar un solo modelo de inteligencia artificial hasta ese año, según Epoch AI."
+        },
+        "como_ler": {
+          "pt": "Medida em petaFLOP; um petaFLOP são mil trilhões de operações matemáticas. Cresce várias vezes a cada ano; por isso o gráfico usa escala logarítmica, em que cada linha vale 10 vezes a anterior.",
+          "en": "Measured in petaFLOP; one petaFLOP is a thousand trillion mathematical operations. It grows several times over every year, so the chart uses a logarithmic scale, where each gridline is worth 10 times the one below.",
+          "es": "Medida en petaFLOP; un petaFLOP son mil billones de operaciones matemáticas. Crece varias veces cada año; por eso el gráfico usa escala logarítmica, en la que cada línea vale 10 veces la anterior."
+        },
+        "por_que": {
+          "pt": "Mais computação costuma gerar IAs mais capazes, e essa capacidade fica concentrada em poucas empresas e governos. Mede poder, não dano; por isso aparece só como informação.",
+          "en": "More computation usually produces more capable AI, and that capability is concentrated in a few companies and governments. It measures power, not harm, so it is shown for information only.",
+          "es": "Más cálculo suele producir IA más capaz, y esa capacidad se concentra en pocas empresas y gobiernos. Mide poder, no daño; por eso aparece solo como información."
+        }
       }
     },
     {
@@ -963,6 +980,23 @@
           "en": "0 = the best level since 1999: 894 CVEs in the year (1999). Up to 2025, the worst was 48,151 CVEs in the year (2025); a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 1999: 894 CVE en el año (1999). Hasta 2025, el peor fue 48.151 CVE en el año (2025); la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Falhas de segurança em programas e sistemas, catalogadas publicamente como CVEs no banco de dados do NIST, dos EUA.",
+          "en": "Security flaws in software and systems, publicly catalogued as CVEs in the US NIST database.",
+          "es": "Fallas de seguridad en programas y sistemas, catalogadas públicamente como CVE en la base de datos del NIST de EE. UU."
+        },
+        "como_ler": {
+          "pt": "Número de falhas publicadas por mês. Também cresce porque mais gente procura e registra, por isso pesa metade na conta.",
+          "en": "Number of flaws published per month. It also grows because more people look for and report them, so it counts half.",
+          "es": "Número de fallas publicadas por mes. También crece porque más gente las busca y registra, por eso pesa la mitad."
+        },
+        "por_que": {
+          "pt": "Cada falha é uma porta que um atacante pode usar até ser corrigida. Quanto mais software vulnerável, mais fácil sabotar hospitais, redes de energia e governos.",
+          "en": "Each flaw is a door an attacker can use until it is fixed. The more vulnerable software there is, the easier it is to sabotage hospitals, power grids and governments.",
+          "es": "Cada falla es una puerta que un atacante puede usar hasta que se corrija. Cuanto más software vulnerable, más fácil sabotear hospitales, redes eléctricas y gobiernos."
+        }
       }
     },
     {
@@ -1015,6 +1049,23 @@
           "en": "0 = the whole world as a full liberal democracy (0.8 on the V-Dem index, the Nordic level). 10 = a little beyond the worst level since 1990.",
           "es": "0 = el mundo entero con democracia liberal plena (0,8 en el índice V-Dem, nivel de los países nórdicos). 10 = un poco más allá del peor nivel desde 1990."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "O índice de democracia liberal do V-Dem, que avalia eleições livres, liberdades civis, Judiciário independente e limites ao poder do governo. Aqui, a média entre os países.",
+          "en": "V-Dem's liberal democracy index, which assesses free elections, civil liberties, an independent judiciary and limits on government power. Here, the average across countries.",
+          "es": "El índice de democracia liberal de V-Dem, que evalúa elecciones libres, libertades civiles, Poder Judicial independiente y límites al poder del gobierno. Aquí, el promedio entre países."
+        },
+        "como_ler": {
+          "pt": "Vai de 0 a 1; quanto mais alto, mais democrático. A régua é invertida: a nota sobe quando a democracia cai.",
+          "en": "It ranges from 0 to 1; the higher, the more democratic. The scale is inverted: the score rises when democracy falls.",
+          "es": "Va de 0 a 1; cuanto más alto, más democrático. La escala está invertida: la nota sube cuando la democracia baja."
+        },
+        "por_que": {
+          "pt": "A Conquista é o poder que se impõe. Quando a democracia recua, o poder se concentra e fica mais difícil de frear.",
+          "en": "Conquest is power imposing itself. When democracy retreats, power concentrates and becomes harder to restrain.",
+          "es": "La Conquista es el poder que se impone. Cuando la democracia retrocede, el poder se concentra y es más difícil de frenar."
+        }
       }
     },
     {
@@ -1061,6 +1112,23 @@
           "pt": "0 = o melhor nível desde 2012, alcançado em 2013. Até 2025, o pior foi em 2025; a nota 10 fica um pouco além dele. Escala logarítmica. Hoje já passou desse nível. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
           "en": "0 = the best level since 2012, reached in 2013. Up to 2025, the worst was in 2025; a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 2012, alcanzado en 2013. Hasta 2025, el peor fue en 2025; la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Casos públicos em que sistemas de IA causaram ou quase causaram dano, como deepfakes, discriminação, acidentes com carros autônomos e desinformação, registrados pela AI Incident Database.",
+          "en": "Public cases in which AI systems caused or nearly caused harm, such as deepfakes, discrimination, self-driving car crashes and disinformation, recorded by the AI Incident Database.",
+          "es": "Casos públicos en que sistemas de IA causaron o casi causaron daño, como deepfakes, discriminación, accidentes de autos autónomos y desinformación, registrados por la AI Incident Database."
+        },
+        "como_ler": {
+          "pt": "Número de incidentes registrados no ano. Parte do aumento vem de mais atenção e mais registro, por isso pesa metade na conta.",
+          "en": "Number of incidents recorded in the year. Part of the rise comes from more attention and more reporting, so it counts half.",
+          "es": "Número de incidentes registrados en el año. Parte del aumento viene de más atención y más registro, por eso pesa la mitad."
+        },
+        "por_que": {
+          "pt": "Mostra a IA já causando danos reais, e não só como risco futuro.",
+          "en": "It shows AI already causing real harm, not just as a future risk.",
+          "es": "Muestra a la IA ya causando daños reales, y no solo como riesgo futuro."
         }
       }
     },
@@ -1127,6 +1195,23 @@
           "en": "0 = the best level since 2022: 186 exploited flaws in the year (2024). Up to 2025, the worst was 555 exploited flaws in the year; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 2022: 186 fallas explotadas en el año (2024). Hasta 2025, el peor fue 555 fallas explotadas en el año; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Falhas de software que já foram usadas em ataques reais, segundo o catálogo KEV da CISA, a agência de cibersegurança dos EUA.",
+          "en": "Software flaws already used in real attacks, according to the KEV catalogue of CISA, the US cybersecurity agency.",
+          "es": "Fallas de software ya usadas en ataques reales, según el catálogo KEV de la CISA, la agencia de ciberseguridad de EE. UU."
+        },
+        "como_ler": {
+          "pt": "Número de falhas incluídas no catálogo por mês. A série começa em 2022, por isso ainda aparece só como informação.",
+          "en": "Number of flaws added to the catalogue per month. The series starts in 2022, so it is still shown for information only.",
+          "es": "Número de fallas incluidas en el catálogo por mes. La serie empieza en 2022, por eso aún aparece solo como información."
+        },
+        "por_que": {
+          "pt": "Diferente das falhas apenas registradas, estas já foram exploradas por atacantes. É o perigo digital que de fato aconteceu.",
+          "en": "Unlike flaws that are merely reported, these have already been exploited by attackers. It is the digital danger that actually happened.",
+          "es": "A diferencia de las fallas solo registradas, estas ya fueron explotadas por atacantes. Es el peligro digital que de verdad ocurrió."
+        }
       }
     },
     {
@@ -1166,6 +1251,23 @@
           "pt": "0 = ninguém em crise alimentar aguda. 10 = um pouco além do pior nível desde 2016, quando o relatório começou (a população analisada muda a cada ano).",
           "en": "0 = no one in acute food crisis. 10 = a little beyond the worst level since 2016, when the report began (the population analysed changes every year).",
           "es": "0 = nadie en crisis alimentaria aguda. 10 = un poco más allá del peor nivel desde 2016, cuando empezó el informe (la población analizada cambia cada año)."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Pessoas em crise alimentar aguda ou pior (Fase 3 ou mais da classificação IPC/CH) nos países com crises analisados pelo Relatório Global sobre Crises Alimentares.",
+          "en": "People in acute food crisis or worse (Phase 3 or above of the IPC/CH classification) in the crisis countries analysed by the Global Report on Food Crises.",
+          "es": "Personas en crisis alimentaria aguda o peor (Fase 3 o más de la clasificación IPC/CH) en los países con crisis analizados por el Informe Mundial sobre las Crisis Alimentarias."
+        },
+        "como_ler": {
+          "pt": "Porcentagem da população analisada. Na Fase 3, as famílias vendem bens ou pulam refeições para comer; a Fase 5 é catástrofe, ou fome declarada.",
+          "en": "Percentage of the population analysed. In Phase 3, families sell assets or skip meals to eat; Phase 5 is catastrophe, or famine.",
+          "es": "Porcentaje de la población analizada. En la Fase 3, las familias venden bienes o se saltan comidas para comer; la Fase 5 es catástrofe, o hambruna."
+        },
+        "por_que": {
+          "pt": "É a fome que mata em pouco tempo, e quase sempre anda junto com a guerra.",
+          "en": "It is the hunger that kills quickly, and it almost always goes hand in hand with war.",
+          "es": "Es el hambre que mata en poco tiempo, y casi siempre va junto con la guerra."
         }
       }
     },
@@ -1215,6 +1317,23 @@
           "pt": "0 = o melhor nível desde 1990, alcançado em 2000. Até 2025, o pior foi em 2022; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
           "en": "0 = the best level since 1990, reached in 2000. Up to 2025, the worst was in 2022; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 1990, alcanzado en 2000. Hasta 2025, el peor fue en 2022; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "O índice de preços dos alimentos da FAO (cereais, óleos, carnes, laticínios e açúcar), descontada a inflação.",
+          "en": "The FAO food price index (cereals, oils, meat, dairy and sugar), adjusted for inflation.",
+          "es": "El índice de precios de los alimentos de la FAO (cereales, aceites, carnes, lácteos y azúcar), descontada la inflación."
+        },
+        "como_ler": {
+          "pt": "100 é a média de 2014–2016; 150 quer dizer alimentos 50% mais caros que naquela época, já sem a inflação.",
+          "en": "100 is the 2014–2016 average; 150 means food 50% more expensive than back then, already without inflation.",
+          "es": "100 es el promedio de 2014–2016; 150 significa alimentos 50% más caros que en esa época, ya sin la inflación."
+        },
+        "por_que": {
+          "pt": "Picos de preço empurram milhões de pessoas para a fome e já ajudaram a derrubar governos, como em 2008 e 2011.",
+          "en": "Price spikes push millions of people into hunger and have helped topple governments, as in 2008 and 2011.",
+          "es": "Los picos de precio empujan a millones de personas al hambre y ya ayudaron a derribar gobiernos, como en 2008 y 2011."
         }
       }
     },
@@ -1268,6 +1387,23 @@
           "en": "0 = extreme poverty eradicated: under 3% of people, the World Bank target. 10 = a little beyond the worst level since 1990.",
           "es": "0 = pobreza extrema erradicada: menos del 3% de la población, la meta del Banco Mundial. 10 = un poco más allá del peor nivel desde 1990."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Parte da população mundial que vive com menos de US$ 3 por dia, ajustados pelo custo de vida de cada país (Banco Mundial).",
+          "en": "The share of the world's population living on less than $3 a day, adjusted for each country's cost of living (World Bank).",
+          "es": "La parte de la población mundial que vive con menos de US$ 3 al día, ajustados por el costo de vida de cada país (Banco Mundial)."
+        },
+        "como_ler": {
+          "pt": "Porcentagem da população mundial. O 0 da régua é 3%, a meta do Banco Mundial para 2030.",
+          "en": "Percentage of the world's population. The 0 on the scale is 3%, the World Bank's target for 2030.",
+          "es": "Porcentaje de la población mundial. El 0 de la escala es 3%, la meta del Banco Mundial para 2030."
+        },
+        "por_que": {
+          "pt": "A pobreza extrema é onde a fome, a doença e a violência batem primeiro e com mais força.",
+          "en": "Extreme poverty is where hunger, disease and violence strike first and hardest.",
+          "es": "La pobreza extrema es donde el hambre, la enfermedad y la violencia golpean primero y con más fuerza."
+        }
       }
     },
     {
@@ -1320,6 +1456,23 @@
           "en": "0 = hunger eradicated: under 2.5% of people undernourished, the level FAO treats as negligible. 10 = a little beyond the worst level on record.",
           "es": "0 = hambre erradicada: menos del 2,5% de la población subalimentada, el umbral que la FAO considera despreciable. 10 = un poco más allá del peor nivel de la serie."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Parte da população mundial que não come calorias suficientes de forma contínua, segundo a FAO.",
+          "en": "The share of the world's population that does not regularly eat enough calories, according to the FAO.",
+          "es": "La parte de la población mundial que no come suficientes calorías de forma continua, según la FAO."
+        },
+        "como_ler": {
+          "pt": "Porcentagem da população mundial.",
+          "en": "Percentage of the world's population.",
+          "es": "Porcentaje de la población mundial."
+        },
+        "por_que": {
+          "pt": "É a fome crônica, a que acompanha a pessoa por meses ou anos e prejudica para sempre o desenvolvimento das crianças.",
+          "en": "It is chronic hunger, the kind that lasts months or years and permanently harms children's development.",
+          "es": "Es el hambre crónica, la que acompaña a la persona por meses o años y perjudica para siempre el desarrollo de los niños."
+        }
       }
     },
     {
@@ -1371,6 +1524,23 @@
           "pt": "0 = nenhum conflito armado envolvendo Estados. 10 = um pouco além do maior número desde 1990.",
           "en": "0 = no armed conflict involving states. 10 = a little beyond the highest number since 1990.",
           "es": "0 = ningún conflicto armado con participación de Estados. 10 = un poco más allá del mayor número desde 1990."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Conflitos armados ativos em que pelo menos um dos lados é um governo e que causaram ao menos 25 mortes em combate no ano (UCDP e PRIO).",
+          "en": "Active armed conflicts in which at least one side is a government and that caused at least 25 battle deaths in the year (UCDP and PRIO).",
+          "es": "Conflictos armados activos en que al menos uno de los lados es un gobierno y que causaron al menos 25 muertes en combate en el año (UCDP y PRIO)."
+        },
+        "como_ler": {
+          "pt": "Número de conflitos no ano.",
+          "en": "Number of conflicts in the year.",
+          "es": "Número de conflictos en el año."
+        },
+        "por_que": {
+          "pt": "Mais frentes de guerra abertas ao mesmo tempo significam mais chances de escalada e mais gente vivendo sob violência.",
+          "en": "More war fronts open at the same time mean more chances of escalation and more people living under violence.",
+          "es": "Más frentes de guerra abiertos al mismo tiempo significan más chances de escalada y más gente viviendo bajo violencia."
         }
       }
     },
@@ -1427,6 +1597,23 @@
           "pt": "0 = ninguém forçado a fugir de casa por guerra, violência ou perseguição. 10 = um pouco além do maior número desde 1990.",
           "en": "0 = no one forced to flee their home by war, violence or persecution. 10 = a little beyond the highest number since 1990.",
           "es": "0 = nadie obligado a huir de su hogar por guerra, violencia o persecución. 10 = un poco más allá del mayor número desde 1990."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Pessoas forçadas a deixar suas casas por guerra, violência ou perseguição, dentro ou fora do país (ACNUR, UNRWA e IDMC).",
+          "en": "People forced to leave their homes by war, violence or persecution, inside or outside their country (UNHCR, UNRWA and IDMC).",
+          "es": "Personas obligadas a dejar sus hogares por guerra, violencia o persecución, dentro o fuera de su país (ACNUR, UNRWA e IDMC)."
+        },
+        "como_ler": {
+          "pt": "Número de pessoas, contado no meio de cada ano.",
+          "en": "Number of people, counted in the middle of each year.",
+          "es": "Número de personas, contado a mitad de cada año."
+        },
+        "por_que": {
+          "pt": "Cada deslocado é uma vida arrancada pela guerra. O número mais do que dobrou em uma década.",
+          "en": "Each displaced person is a life uprooted by war. The number has more than doubled in a decade.",
+          "es": "Cada desplazado es una vida arrancada por la guerra. El número se duplicó con creces en una década."
         }
       }
     },
@@ -1488,6 +1675,23 @@
           "en": "0 = the best level since 1990: 2.11% of GDP (2018). Up to 2025, the worst was 3.32% of GDP (1990); a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 1990: 2,11% del PIB (2018). Hasta 2025, el peor fue 3,32% del PIB (1990); la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Quanto o mundo gasta com forças armadas, como parte de toda a riqueza produzida (SIPRI, via Banco Mundial).",
+          "en": "How much the world spends on armed forces, as a share of all the wealth it produces (SIPRI, via the World Bank).",
+          "es": "Cuánto gasta el mundo en fuerzas armadas, como parte de toda la riqueza producida (SIPRI, vía Banco Mundial)."
+        },
+        "como_ler": {
+          "pt": "Porcentagem do PIB mundial. Subir significa que os países desviam mais riqueza para a guerra.",
+          "en": "Percentage of world GDP. A rise means countries are diverting more wealth to war.",
+          "es": "Porcentaje del PIB mundial. Subir significa que los países desvían más riqueza hacia la guerra."
+        },
+        "por_que": {
+          "pt": "Corridas armamentistas costumam vir antes das guerras, e o dinheiro sai de saúde, educação e clima.",
+          "en": "Arms races tend to come before wars, and the money comes out of health, education and climate.",
+          "es": "Las carreras armamentistas suelen venir antes de las guerras, y el dinero sale de salud, educación y clima."
+        }
       }
     },
     {
@@ -1541,6 +1745,23 @@
           "en": "0 = virtually no war deaths (0.1 per 100,000 people). 10 = a little beyond the worst year since 1990. Logarithmic scale.",
           "es": "0 = prácticamente ninguna muerte en guerras (0,1 por 100 mil habitantes). 10 = un poco más allá del peor año desde 1990. Escala logarítmica."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Pessoas mortas em combates de guerras e conflitos armados no ano, segundo o UCDP (Universidade de Uppsala), divididas pela população mundial.",
+          "en": "People killed in fighting in wars and armed conflicts during the year, according to UCDP (Uppsala University), divided by world population.",
+          "es": "Personas muertas en combates de guerras y conflictos armados en el año, según el UCDP (Universidad de Uppsala), divididas por la población mundial."
+        },
+        "como_ler": {
+          "pt": "Mortes por 100 mil habitantes do planeta. Varia muito entre anos de relativa paz e anos de grandes guerras.",
+          "en": "Deaths per 100,000 people on the planet. It varies a lot between years of relative peace and years of major wars.",
+          "es": "Muertes por cada 100 mil habitantes del planeta. Varía mucho entre años de relativa paz y años de grandes guerras."
+        },
+        "por_que": {
+          "pt": "É a medida mais direta do custo humano da guerra.",
+          "en": "It is the most direct measure of the human cost of war.",
+          "es": "Es la medida más directa del costo humano de la guerra."
+        }
       }
     },
     {
@@ -1591,6 +1812,23 @@
           "pt": "0 = nenhuma ogiva nuclear, como pede o Tratado de Proibição de Armas Nucleares da ONU. 10 = um pouco além do maior estoque desde 1990.",
           "en": "0 = no nuclear warheads, as the UN Treaty on the Prohibition of Nuclear Weapons calls for. 10 = a little beyond the largest stockpile since 1990.",
           "es": "0 = ninguna ojiva nuclear, como pide el Tratado de la ONU sobre la Prohibición de las Armas Nucleares. 10 = un poco más allá del mayor arsenal desde 1990."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "O total de ogivas nucleares no mundo, contando as prontas para uso e as armazenadas, segundo a Federação de Cientistas Americanos.",
+          "en": "The total number of nuclear warheads in the world, counting those ready for use and those in storage, according to the Federation of American Scientists.",
+          "es": "El total de ojivas nucleares en el mundo, contando las listas para usar y las almacenadas, según la Federación de Científicos Estadounidenses."
+        },
+        "como_ler": {
+          "pt": "Número de ogivas. Caiu muito desde o auge da Guerra Fria, mas o ritmo de desmonte quase parou.",
+          "en": "Number of warheads. It has fallen a lot since the peak of the Cold War, but the pace of dismantling has almost stopped.",
+          "es": "Número de ojivas. Cayó mucho desde el auge de la Guerra Fría, pero el ritmo de desmantelamiento casi se detuvo."
+        },
+        "por_que": {
+          "pt": "Uma única ogiva pode destruir uma cidade. Enquanto elas existem, existe o risco de uso por erro, acidente ou decisão.",
+          "en": "A single warhead can destroy a city. As long as they exist, there is a risk of use by mistake, accident or decision.",
+          "es": "Una sola ojiva puede destruir una ciudad. Mientras existan, existe el riesgo de uso por error, accidente o decisión."
         }
       }
     },
@@ -1643,6 +1881,23 @@
           "pt": "0 = nenhuma espécie ameaçada de extinção (Red List Index = 1). 10 = um pouco além do pior nível registrado.",
           "en": "0 = no species threatened with extinction (Red List Index = 1). 10 = a little beyond the worst level on record.",
           "es": "0 = ninguna especie amenazada de extinción (Red List Index = 1). 10 = un poco más allá del peor nivel registrado."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "O Índice da Lista Vermelha da IUCN, que acompanha o risco de extinção de grupos inteiros de espécies, como mamíferos, aves, anfíbios e corais.",
+          "en": "The IUCN Red List Index, which tracks the extinction risk of whole groups of species, such as mammals, birds, amphibians and corals.",
+          "es": "El Índice de la Lista Roja de la UICN, que sigue el riesgo de extinción de grupos enteros de especies, como mamíferos, aves, anfibios y corales."
+        },
+        "como_ler": {
+          "pt": "Vai de 1 (nenhuma espécie ameaçada) a 0 (todas extintas). A régua é invertida: quanto mais o índice cai, mais a nota sobe.",
+          "en": "It ranges from 1 (no species threatened) to 0 (all extinct). The scale is inverted: the more the index falls, the higher the score.",
+          "es": "Va de 1 (ninguna especie amenazada) a 0 (todas extintas). La escala está invertida: cuanto más baja el índice, más sube la nota."
+        },
+        "por_que": {
+          "pt": "Os ecossistemas sustentam a comida, a água e o clima de que dependemos. Extinção não tem volta.",
+          "en": "Ecosystems sustain the food, water and climate we depend on. Extinction cannot be undone.",
+          "es": "Los ecosistemas sostienen la comida, el agua y el clima de los que dependemos. La extinción no tiene vuelta atrás."
         }
       }
     },
@@ -1701,6 +1956,23 @@
           "en": "0 = 280 ppm, the atmosphere's CO₂ before the industrial era. 10 = 450 ppm, a level associated with about 2 °C of warming.",
           "es": "0 = 280 ppm, el CO₂ de la atmósfera antes de la era industrial. 10 = 450 ppm, nivel asociado a un calentamiento de cerca de 2 °C."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "A quantidade de gás carbônico no ar, medida no observatório de Mauna Loa, no Havaí (NOAA e Instituto Scripps), sem a variação das estações.",
+          "en": "The amount of carbon dioxide in the air, measured at the Mauna Loa observatory in Hawaii (NOAA and Scripps Institution), without the seasonal cycle.",
+          "es": "La cantidad de dióxido de carbono en el aire, medida en el observatorio de Mauna Loa, en Hawái (NOAA e Instituto Scripps), sin la variación de las estaciones."
+        },
+        "como_ler": {
+          "pt": "Em ppm, partes por milhão. 420 ppm são 420 moléculas de CO₂ em cada milhão de moléculas de ar. Antes da era industrial eram 280.",
+          "en": "In ppm, parts per million. 420 ppm means 420 CO₂ molecules in every million molecules of air. Before the industrial era it was 280.",
+          "es": "En ppm, partes por millón. 420 ppm son 420 moléculas de CO₂ en cada millón de moléculas de aire. Antes de la era industrial eran 280."
+        },
+        "por_que": {
+          "pt": "O CO₂ é o principal gás que aquece o planeta, e o que entra no ar fica lá por séculos.",
+          "en": "CO₂ is the main gas warming the planet, and what goes into the air stays there for centuries.",
+          "es": "El CO₂ es el principal gas que calienta el planeta, y lo que entra al aire se queda allí por siglos."
+        }
       }
     },
     {
@@ -1746,6 +2018,23 @@
           "pt": "0 = o melhor nível desde 1990. 10 = um pouco além do pior nível desde então. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
           "en": "0 = the best level since 1990. 10 = a little beyond the worst level since then. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 1990. 10 = un poco más allá del peor nivel desde entonces. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Pessoas afetadas por desastres naturais, como enchentes, secas, tempestades e terremotos, segundo o EM-DAT (UCLouvain).",
+          "en": "People affected by natural disasters such as floods, droughts, storms and earthquakes, according to EM-DAT (UCLouvain).",
+          "es": "Personas afectadas por desastres naturales, como inundaciones, sequías, tormentas y terremotos, según EM-DAT (UCLouvain)."
+        },
+        "como_ler": {
+          "pt": "Número de pessoas por ano, em média de 5 anos para suavizar anos excepcionais.",
+          "en": "Number of people per year, as a 5-year average to smooth out exceptional years.",
+          "es": "Número de personas por año, en promedio de 5 años para suavizar años excepcionales."
+        },
+        "por_que": {
+          "pt": "Mostra o impacto dos desastres, mas também mede adaptação: o número cai com alertas e defesa civil, mesmo com o clima piorando. Por isso aparece só como informação.",
+          "en": "It shows the impact of disasters, but it also measures adaptation: the number falls with warnings and civil defence, even as the climate worsens. That is why it is shown for information only.",
+          "es": "Muestra el impacto de los desastres, pero también mide adaptación: el número cae con alertas y defensa civil, incluso con el clima empeorando. Por eso aparece solo como información."
         }
       }
     },
@@ -1804,6 +2093,23 @@
           "en": "0 = the sea level of 1880, about 20 cm below that of 1993–2008. 10 = 20 cm above 1993–2008: twice everything the sea has risen since 1880.",
           "es": "0 = el nivel del mar de 1880, cerca de 20 cm por debajo del de 1993–2008. 10 = 20 cm por encima de 1993–2008: el doble de todo lo que el mar ya subió desde 1880."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "O nível médio dos oceanos do planeta, medido por satélites (NASA).",
+          "en": "The average level of the planet's oceans, measured by satellites (NASA).",
+          "es": "El nivel medio de los océanos del planeta, medido por satélites (NASA)."
+        },
+        "como_ler": {
+          "pt": "Milímetros acima da média de 1993–2008. Desde 1880, o mar já subiu cerca de 20 centímetros.",
+          "en": "Millimetres above the 1993–2008 average. Since 1880, the sea has already risen about 20 centimetres.",
+          "es": "Milímetros sobre el promedio de 1993–2008. Desde 1880, el mar ya subió unos 20 centímetros."
+        },
+        "por_que": {
+          "pt": "Ameaça cidades costeiras onde vivem centenas de milhões de pessoas, e continua subindo por séculos mesmo se as emissões pararem.",
+          "en": "It threatens coastal cities where hundreds of millions of people live, and it keeps rising for centuries even if emissions stop.",
+          "es": "Amenaza ciudades costeras donde viven cientos de millones de personas, y sigue subiendo por siglos aunque las emisiones se detengan."
+        }
       }
     },
     {
@@ -1860,6 +2166,23 @@
           "en": "0 = the pre-industrial climate. 10 = 2 °C above it, the upper limit of the Paris Agreement.",
           "es": "0 = el clima preindustrial. 10 = 2 °C por encima, el límite máximo del Acuerdo de París."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Quanto a Terra está mais quente do que a média de 1951–1980, segundo a NASA.",
+          "en": "How much warmer Earth is than the 1951–1980 average, according to NASA.",
+          "es": "Cuánto más caliente está la Tierra que el promedio de 1951–1980, según la NASA."
+        },
+        "como_ler": {
+          "pt": "Graus Celsius acima dessa média. O clima pré-industrial fica cerca de 0,3 °C abaixo dela; por isso 1,3 °C aqui equivale a cerca de 1,6 °C acima do pré-industrial.",
+          "en": "Degrees Celsius above that average. The pre-industrial climate sits about 0.3 °C below it, so 1.3 °C here is about 1.6 °C above pre-industrial.",
+          "es": "Grados Celsius sobre ese promedio. El clima preindustrial queda unos 0,3 °C por debajo; por eso 1,3 °C aquí equivale a unos 1,6 °C sobre el preindustrial."
+        },
+        "por_que": {
+          "pt": "Cada fração de grau aumenta ondas de calor, secas, incêndios e enchentes.",
+          "en": "Every fraction of a degree increases heatwaves, droughts, wildfires and floods.",
+          "es": "Cada fracción de grado aumenta olas de calor, sequías, incendios e inundaciones."
+        }
       }
     },
     {
@@ -1910,6 +2233,23 @@
           "pt": "0 = nenhuma emergência de saúde pública internacional ativa. 10 = um pouco além do pior ano desde 1990.",
           "en": "0 = no public health emergency of international concern in force. 10 = a little beyond the worst year since 1990.",
           "es": "0 = ninguna emergencia de salud pública internacional activa. 10 = un poco más allá del peor año desde 1990."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Emergências de saúde pública de importância internacional declaradas pela OMS, como as de covid-19, mpox e pólio.",
+          "en": "Public health emergencies of international concern declared by the WHO, such as those for covid-19, mpox and polio.",
+          "es": "Emergencias de salud pública de importancia internacional declaradas por la OMS, como las de covid-19, mpox y polio."
+        },
+        "como_ler": {
+          "pt": "Número médio de emergências ativas por dia.",
+          "en": "Average number of emergencies active per day.",
+          "es": "Número promedio de emergencias activas por día."
+        },
+        "por_que": {
+          "pt": "É o alarme máximo da OMS para doenças que podem se espalhar pelo mundo.",
+          "en": "It is the WHO's highest alarm for diseases that could spread around the world.",
+          "es": "Es la alarma máxima de la OMS para enfermedades que pueden extenderse por el mundo."
         }
       }
     },
@@ -1971,6 +2311,23 @@
           "en": "0 = the best level since 2000: 18.3% of deaths (2019). Up to 2025, the worst was 32.4% of deaths (2000); a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
           "es": "0 = el mejor nivel desde 2000: 18,3% de las muertes (2019). Hasta 2025, el peor fue 32,4% de las muertes (2000); la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Parte das mortes no mundo causadas por doenças infecciosas, problemas na gravidez e no parto e desnutrição (OMS).",
+          "en": "The share of deaths worldwide caused by infectious diseases, pregnancy and childbirth problems and malnutrition (WHO).",
+          "es": "La parte de las muertes en el mundo causadas por enfermedades infecciosas, problemas en el embarazo y el parto y desnutrición (OMS)."
+        },
+        "como_ler": {
+          "pt": "Porcentagem do total de mortes. Caiu por décadas e voltou a subir na pandemia de covid-19.",
+          "en": "Percentage of all deaths. It fell for decades and rose again during the covid-19 pandemic.",
+          "es": "Porcentaje del total de muertes. Bajó durante décadas y volvió a subir en la pandemia de covid-19."
+        },
+        "por_que": {
+          "pt": "Mostra quanto a Peste ainda mata, e quanto disso seria evitável com saneamento, remédios e vacinas.",
+          "en": "It shows how much Pestilence still kills, and how much of it could be prevented with sanitation, medicine and vaccines.",
+          "es": "Muestra cuánto mata todavía la Peste, y cuánto de eso se podría evitar con saneamiento, medicamentos y vacunas."
+        }
       }
     },
     {
@@ -2022,6 +2379,23 @@
           "pt": "0 = 90% das crianças vacinadas, a meta global da Agenda de Imunização 2030 (OMS e UNICEF). 10 = só 70% vacinadas.",
           "en": "0 = 90% of children vaccinated, the global target of the Immunization Agenda 2030 (WHO and UNICEF). 10 = only 70% vaccinated.",
           "es": "0 = 90% de los niños vacunados, la meta mundial de la Agenda de Inmunización 2030 (OMS y UNICEF). 10 = solo 70% vacunados."
+        }
+      },
+      "sobre": {
+        "o_que": {
+          "pt": "Parte das crianças do mundo que receberam as três doses da vacina contra difteria, tétano e coqueluche (DTP3), segundo a OMS e o UNICEF.",
+          "en": "The share of the world's children who received all three doses of the diphtheria, tetanus and pertussis vaccine (DTP3), according to the WHO and UNICEF.",
+          "es": "La parte de los niños del mundo que recibieron las tres dosis de la vacuna contra difteria, tétanos y tos ferina (DTP3), según la OMS y UNICEF."
+        },
+        "como_ler": {
+          "pt": "Porcentagem das crianças. A régua é invertida: menos vacinação dá nota mais alta. O 0 é 90%, a meta global.",
+          "en": "Percentage of children. The scale is inverted: less vaccination gives a higher score. 0 is 90%, the global target.",
+          "es": "Porcentaje de niños. La escala está invertida: menos vacunación da nota más alta. El 0 es 90%, la meta mundial."
+        },
+        "por_que": {
+          "pt": "Crianças sem vacina abrem caminho para a volta de doenças que já estavam controladas.",
+          "en": "Unvaccinated children open the way for diseases that were already under control to come back.",
+          "es": "Los niños sin vacuna abren camino al regreso de enfermedades que ya estaban controladas."
         }
       }
     }

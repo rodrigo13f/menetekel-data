@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T14:56:50+00:00",
+ "atualizado_em": "2026-12-12T14:57:35+00:00",
  "sinais": [
   {
    "id": 50,
@@ -79,6 +79,26 @@
    "fonte": {
     "nome": "ONU News",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+   }
+  },
+  {
+   "id": 61,
+   "data": "2026-12-08",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "titulo": {
+    "en": "UNICEF warns of deadliest winter for children in Ukraine",
+    "es": "UNICEF alerta sobre el invierno más mortal para la niñez en Ucrania",
+    "pt": "UNICEF alerta para inverno mais mortal para crianças na Ucrânia"
+   },
+   "resumo": {
+    "en": "UNICEF warns that drone strikes and attacks on energy infrastructure, along with long power cuts, are affecting millions in Ukraine. The agency describes this as the deadliest winter for children since Russia’s full-scale invasion in 2022.",
+    "es": "UNICEF advierte que los ataques con drones y contra la infraestructura energética, junto con largos cortes de electricidad, afectan a millones en Ucrania. La agencia describe este como el invierno más mortal para la niñez desde la invasión rusa a gran escala en 2022.",
+    "pt": "A UNICEF alerta que ataques de drones e à infraestrutura energética, além de longos cortes de energia, afetam milhões na Ucrânia. A agência descreve este como o inverno mais mortal para crianças desde a invasão russa em grande escala, em 2022."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168957"
    }
   },
   {

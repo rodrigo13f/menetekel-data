@@ -1,6 +1,26 @@
 {
- "atualizado_em": "2026-12-11T16:21:02+00:00",
+ "atualizado_em": "2026-12-12T14:55:52+00:00",
  "sinais": [
+  {
+   "id": 50,
+   "data": "2026-12-11",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "titulo": {
+    "en": "Violence in Haiti forces thousands to flee their homes",
+    "es": "La violencia en Haití obliga a miles a huir de sus hogares",
+    "pt": "Violência no Haiti força milhares a deixar suas casas"
+   },
+   "resumo": {
+    "en": "Escalating armed violence in Port-au-Prince and neighbouring Carrefour is forcing thousands to flee their homes, OCHA said.",
+    "es": "La escalada de la violencia armada en Puerto Príncipe y la vecina comuna de Carrefour obliga a miles a huir de sus hogares, según OCHA.",
+    "pt": "A escalada da violência armada em Porto Príncipe e na comuna vizinha de Carrefour força milhares a fugir de suas casas, segundo o OCHA."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+   }
+  },
   {
    "id": 35,
    "data": "2026-12-10",

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-12",
   "eventos": [
     {
       "tipo": "dados",
@@ -170,18 +170,18 @@
       "tendencia_depois": 0.113,
       "itens": [
         {
-          "indicador": "fome.subnutricao",
-          "novos_periodos": 1,
-          "ultimo_periodo": "2025-01-01",
-          "correcoes": 17,
-          "cavaleiro": "fome"
-        },
-        {
           "indicador": "conquista.cves",
           "novos_periodos": 0,
           "ultimo_periodo": null,
           "correcoes": 2,
           "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "fome.subnutricao",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2025-01-01",
+          "correcoes": 17,
+          "cavaleiro": "fome"
         }
       ],
       "delta_selos": -0.01
@@ -209,18 +209,18 @@
       "tendencia_depois": 0.137,
       "itens": [
         {
-          "indicador": "morte.ambiente.temperatura",
-          "novos_periodos": 1,
-          "ultimo_periodo": "2026-10-01",
-          "correcoes": 224,
-          "cavaleiro": "morte"
-        },
-        {
           "indicador": "conquista.cves",
           "novos_periodos": 0,
           "ultimo_periodo": null,
           "correcoes": 1,
           "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "morte.ambiente.temperatura",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-10-01",
+          "correcoes": 224,
+          "cavaleiro": "morte"
         }
       ],
       "delta_selos": 0.0

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T14:57:35+00:00",
+ "atualizado_em": "2026-12-13T13:55:23+00:00",
  "sinais": [
   {
    "id": 50,
@@ -119,6 +119,26 @@
    "fonte": {
     "nome": "ONU News",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+   }
+  },
+  {
+   "id": 83,
+   "data": "2026-12-07",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.desastres",
+   "titulo": {
+    "en": "Heavy rains cause flooding and further displacement in Gaza",
+    "es": "Lluvias intensas causan inundaciones y nuevos desplazamientos en Gaza",
+    "pt": "Chuvas fortes provocam inundações e novos deslocamentos em Gaza"
+   },
+   "resumo": {
+    "en": "Heavy rains that began last week continued to affect Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, OCHA said.",
+    "es": "Las lluvias intensas que comenzaron la semana pasada continuaron afectando Gaza durante el fin de semana, causando inundaciones, nuevos desplazamientos y un aumento de las necesidades humanitarias, informó OCHA.",
+    "pt": "Chuvas fortes que começaram na semana passada continuaram a atingir Gaza durante o fim de semana, causando inundações, novos deslocamentos e aumento das necessidades humanitárias, informou o OCHA."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168951"
    }
   },
   {

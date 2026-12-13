@@ -458,6 +458,29 @@
         ]
       },
       {
+        "id": "csiro",
+        "nome": {
+          "pt": "CSIRO – reconstrução do nível do mar por marégrafos (Church & White)",
+          "en": "CSIRO – tide-gauge sea-level reconstruction (Church & White)",
+          "es": "CSIRO – reconstrucción del nivel del mar por mareógrafos (Church & White)"
+        },
+        "url": "https://www.cmar.csiro.au/sealevel/",
+        "via": "Our World in Data",
+        "cavaleiros": [
+          "morte"
+        ],
+        "indicadores": [
+          {
+            "id": "morte.ambiente.mar",
+            "nome_curto": {
+              "pt": "Nível médio do mar",
+              "en": "Global mean sea level",
+              "es": "Nivel medio del mar"
+            }
+          }
+        ]
+      },
+      {
         "id": "noaa",
         "nome": {
           "pt": "NOAA – Administração Oceânica e Atmosférica (EUA) e Instituto Scripps",
@@ -2027,9 +2050,9 @@
           "es": "Personas afectadas por desastres naturales, como inundaciones, sequías, tormentas y terremotos, según EM-DAT (UCLouvain)."
         },
         "como_ler": {
-          "pt": "Número de pessoas por ano, em média de 5 anos para suavizar anos excepcionais.",
-          "en": "Number of people per year, as a 5-year average to smooth out exceptional years.",
-          "es": "Número de personas por año, en promedio de 5 años para suavizar años excepcionales."
+          "pt": "Número de pessoas por ano, em média de 5 anos para suavizar anos excepcionais. Os anos antes de 1960 não aparecem: o registro antigo é muito incompleto e daria a falsa impressão de que os desastres aumentaram, quando o que aumentou foi o registro.",
+          "en": "Number of people per year, as a 5-year average to smooth out exceptional years. Years before 1960 are not shown: the old record is very incomplete and would give the false impression that disasters increased, when what increased was the recording.",
+          "es": "Número de personas por año, en promedio de 5 años para suavizar años excepcionales. Los años antes de 1960 no aparecen: el registro antiguo es muy incompleto y daría la falsa impresión de que los desastres aumentaron, cuando lo que aumentó fue el registro."
         },
         "por_que": {
           "pt": "Mostra o impacto dos desastres, mas também mede adaptação: o número cai com alertas e defesa civil, mesmo com o clima piorando. Por isso aparece só como informação.",
@@ -2101,9 +2124,9 @@
           "es": "El nivel medio de los océanos del planeta, medido por satélites (NASA)."
         },
         "como_ler": {
-          "pt": "Milímetros acima da média de 1993–2008. Desde 1880, o mar já subiu cerca de 20 centímetros.",
-          "en": "Millimetres above the 1993–2008 average. Since 1880, the sea has already risen about 20 centimetres.",
-          "es": "Milímetros sobre el promedio de 1993–2008. Desde 1880, el mar ya subió unos 20 centímetros."
+          "pt": "Milímetros acima da média de 1993–2008. Desde 1880, o mar já subiu cerca de 20 centímetros. Antes de 1993, quando os satélites começaram, a linha vem de marégrafos (reconstrução de Church & White, do CSIRO), ajustada à série dos satélites.",
+          "en": "Millimetres above the 1993–2008 average. Since 1880, the sea has already risen about 20 centimetres. Before 1993, when satellites began, the line comes from tide gauges (Church & White reconstruction, CSIRO), adjusted to the satellite series.",
+          "es": "Milímetros sobre el promedio de 1993–2008. Desde 1880, el mar ya subió unos 20 centímetros. Antes de 1993, cuando empezaron los satélites, la línea viene de mareógrafos (reconstrucción de Church & White, del CSIRO), ajustada a la serie de los satélites."
         },
         "por_que": {
           "pt": "Ameaça cidades costeiras onde vivem centenas de milhões de pessoas, e continua subindo por séculos mesmo se as emissões pararem.",

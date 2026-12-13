@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-13",
   "eventos": [
     {
       "tipo": "dados",
@@ -91,14 +91,14 @@
           "cavaleiro": "morte"
         },
         {
-          "indicador": "conquista.kev",
+          "indicador": "conquista.cves",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 0,
           "cavaleiro": "conquista"
         },
         {
-          "indicador": "conquista.cves",
+          "indicador": "conquista.kev",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 0,

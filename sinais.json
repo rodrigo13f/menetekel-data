@@ -1,7 +1,28 @@
 {
- "atualizado_em": "2026-12-14T12:10:53+00:00",
+ "atualizado_em": "2026-12-14T13:00:32+00:00",
  "dias": 365,
  "sinais": [
+  {
+   "id": 115,
+   "data": "2026-12-11",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Ebola outbreak tops 13,000 confirmed cases in DR Congo",
+    "es": "Brote de ébola supera los 13.000 casos confirmados en la RDC",
+    "pt": "Surto de Ebola supera 13 mil casos confirmados na RDC"
+   },
+   "resumo": {
+    "en": "The Ebola outbreak in the Democratic Republic of the Congo has surpassed 13,000 confirmed cases. Fighting and artillery fire near a displacement camp are hampering efforts to contain the disease.",
+    "es": "El brote de ébola en la República Democrática del Congo superó los 13.000 casos confirmados. Los combates y el fuego de artillería cerca de un campamento de desplazados dificultan los esfuerzos para contener la enfermedad.",
+    "pt": "O surto de Ebola na República Democrática do Congo superou 13 mil casos confirmados. Combates e fogo de artilharia perto de um campo de deslocados dificultam os esforços para conter a doença."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168991"
+   }
+  },
   {
    "id": 50,
    "data": "2026-12-11",

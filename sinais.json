@@ -1,11 +1,13 @@
 {
- "atualizado_em": "2026-12-13T13:55:23+00:00",
+ "atualizado_em": "2026-12-14T12:10:53+00:00",
+ "dias": 365,
  "sinais": [
   {
    "id": 50,
    "data": "2026-12-11",
    "cavaleiro": "guerra",
    "indicador": "guerra.deslocados",
+   "tom": "alerta",
    "titulo": {
     "en": "Violence in Haiti forces thousands to flee their homes",
     "es": "La violencia en Haití obliga a miles a huir de sus hogares",
@@ -26,6 +28,7 @@
    "data": "2026-12-10",
    "cavaleiro": "fome",
    "indicador": "fome.crise_aguda",
+   "tom": "alerta",
    "titulo": {
     "en": "South Sudan: Record 8.7 million may face food insecurity",
     "es": "Sudán del Sur: récord de 8,7 millones podrían sufrir inseguridad alimentaria",
@@ -46,6 +49,7 @@
    "data": "2026-12-09",
    "cavaleiro": "guerra",
    "indicador": "guerra.mortes_conflito",
+   "tom": "alerta",
    "titulo": {
     "en": "Civilian harm in Ukraine at highest level since early 2022, report says",
     "es": "Los daños a civiles en Ucrania alcanzan su nivel más alto desde principios de 2022, según informe",
@@ -66,6 +70,7 @@
    "data": "2026-12-09",
    "cavaleiro": "morte",
    "indicador": "morte.peste.mortes_infecciosas",
+   "tom": "esperanca",
    "titulo": {
     "en": "Malaria efforts have saved 15 million lives since 2000",
     "es": "Los esfuerzos contra la malaria han salvado 15 millones de vidas desde 2000",
@@ -86,6 +91,7 @@
    "data": "2026-12-08",
    "cavaleiro": "guerra",
    "indicador": "guerra.conflitos",
+   "tom": "alerta",
    "titulo": {
     "en": "UNICEF warns of deadliest winter for children in Ukraine",
     "es": "UNICEF alerta sobre el invierno más mortal para la niñez en Ucrania",
@@ -106,6 +112,7 @@
    "data": "2026-12-08",
    "cavaleiro": "guerra",
    "indicador": "guerra.deslocados",
+   "tom": "alerta",
    "titulo": {
     "en": "Nearly 4 million Syrians returned home in two years",
     "es": "Casi 4 millones de sirios regresaron a sus hogares en dos años",
@@ -126,6 +133,7 @@
    "data": "2026-12-07",
    "cavaleiro": "morte",
    "indicador": "morte.ambiente.desastres",
+   "tom": "alerta",
    "titulo": {
     "en": "Heavy rains cause flooding and further displacement in Gaza",
     "es": "Lluvias intensas causan inundaciones y nuevos desplazamientos en Gaza",
@@ -146,6 +154,7 @@
    "data": "2026-12-04",
    "cavaleiro": "morte",
    "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
    "titulo": {
     "en": "Suspected cholera cases rise more than 60% in Somalia",
     "es": "Los casos sospechosos de cólera aumentan más del 60% en Somalia",
@@ -166,6 +175,7 @@
    "data": "2026-12-04",
    "cavaleiro": "morte",
    "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
    "titulo": {
     "en": "Bundibugyo virus Ebola outbreak in the Democratic Republic of the Congo",
     "es": "Brote de ébola por el virus Bundibugyo en la República Democrática del Congo",
@@ -186,6 +196,7 @@
    "data": "2026-12-03",
    "cavaleiro": "morte",
    "indicador": "morte.ambiente.temperatura",
+   "tom": "alerta",
    "titulo": {
     "en": "UN warns of the strongest El Niño on record",
     "es": "La ONU alerta sobre el El Niño más fuerte registrado",
@@ -206,6 +217,7 @@
    "data": "2026-12-03",
    "cavaleiro": "morte",
    "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
    "titulo": {
     "en": "WHO reports expanding arboviral diseases across several regions",
     "es": "La OMS informa de la expansión de enfermedades arbovirales en varias regiones",
@@ -226,6 +238,7 @@
    "data": "2026-09-10",
    "cavaleiro": "morte",
    "indicador": "morte.ambiente.temperatura",
+   "tom": "alerta",
    "titulo": {
     "en": "August ties as the hottest month ever measured",
     "es": "Agosto empata como el mes más caluroso jamás medido",
@@ -246,6 +259,7 @@
    "data": "2026-06-22",
    "cavaleiro": "conquista",
    "indicador": null,
+   "tom": "alerta",
    "titulo": {
     "en": "US speeds up the switch to cryptography built for the quantum era",
     "es": "EE. UU. adelanta el cambio a una criptografía para la era cuántica",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T13:00:32+00:00",
+ "atualizado_em": "2026-12-14T13:00:34+00:00",
  "dias": 365,
  "sinais": [
   {
@@ -168,6 +168,27 @@
    "fonte": {
     "nome": "ONU News",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1168951"
+   }
+  },
+  {
+   "id": 137,
+   "data": "2026-12-05",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Violence escalates again in eastern Democratic Republic of the Congo",
+    "es": "La violencia vuelve a intensificarse en el este de la República Democrática del Congo",
+    "pt": "Violência volta a se intensificar no leste da República Democrática do Congo"
+   },
+   "resumo": {
+    "en": "UNICEF warned that violence is escalating in eastern Democratic Republic of the Congo, a year after a wave of fighting drove citizens to flee to Burundi.",
+    "es": "UNICEF alertó sobre la escalada de la violencia en el este de la República Democrática del Congo, un año después de que una ola de combates obligara a ciudadanos a huir a Burundi.",
+    "pt": "O UNICEF alertou para a escalada da violência no leste da República Democrática do Congo, um ano após uma onda de combates ter levado cidadãos a fugir para o Burundi."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168938"
    }
   },
   {

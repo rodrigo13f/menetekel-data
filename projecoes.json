@@ -28,6 +28,7 @@
         "en": "The IPCC does not say which scenario is most likely. The scenarios show what happens depending on emission choices.",
         "es": "El IPCC no dice cuál escenario es el más probable. Los escenarios muestran lo que pasa según las decisiones sobre emisiones."
       },
+      "so_texto": false,
       "pontos_explicacao": {
         "pt": "Cada ponto do IPCC é a média de um período de 20 anos (2021–2040, 2041–2060 e 2081–2100), marcada no meio dele, e não um ano isolado. Por isso o primeiro ponto pode ficar abaixo de um ano muito quente, como 2026.",
         "en": "Each IPCC point is the average of a 20-year period (2021–2040, 2041–2060 and 2081–2100), placed at its middle, not a single year. That is why the first point can sit below a very hot year such as 2026.",
@@ -376,6 +377,7 @@
         "en": "The IPCC does not say which scenario is most likely. Until 2050 the scenarios barely differ; the gap between them shows up at the end of the century.",
         "es": "El IPCC no dice cuál escenario es el más probable. Hasta 2050 los escenarios casi no se separan; la diferencia aparece al final del siglo."
       },
+      "so_texto": false,
       "pontos_explicacao": {
         "pt": "Os pontos são os anos de 2050 e 2100. O mar continua subindo por séculos depois de 2100 em todos os cenários, porque o oceano profundo e as geleiras demoram a responder.",
         "en": "The points are the years 2050 and 2100. Sea level keeps rising for centuries after 2100 in every scenario, because the deep ocean and ice sheets are slow to respond.",
@@ -649,6 +651,7 @@
         "en": "The IPCC does not say which scenario is most likely. CO₂ is the part of the climate that responds most directly to emission choices.",
         "es": "El IPCC no dice cuál escenario es el más probable. El CO₂ es la parte del clima que responde más directamente a las decisiones sobre emisiones."
       },
+      "so_texto": false,
       "pontos_explicacao": {
         "pt": "Os pontos são os anos de 2050 e 2100. Nos cenários de emissões baixas e muito baixas, o CO₂ passa por um pico e depois cai, porque a natureza e as tecnologias de remoção voltam a tirar carbono do ar.",
         "en": "The points are the years 2050 and 2100. In the low and very low emission scenarios, CO₂ peaks and then falls, as nature and removal technologies take carbon back out of the air.",
@@ -922,6 +925,7 @@
         "en": "Economic projections depend on growth, wars and crises. The World Bank warns that, without stronger growth, the number of people in extreme poverty could be higher in 2030 than today.",
         "es": "Las proyecciones económicas dependen del crecimiento, las guerras y las crisis. El Banco Mundial advierte que, sin un crecimiento más fuerte, el número de personas en pobreza extrema podría ser mayor en 2030 que hoy."
       },
+      "so_texto": false,
       "pontos_explicacao": {
         "pt": "Os pontos são 2030 e 2050. Nem todo caminho tem os dois anos; cada um mostra o que a fonte publicou.",
         "en": "The points are 2030 and 2050. Not every path has both years; each shows what the source published.",
@@ -1078,6 +1082,102 @@
         "pt": "O Banco Mundial projeta cerca de 9% da população mundial em pobreza extrema em 2030, três vezes a meta de 3% para esse ano. No ritmo típico de crescimento desde 1950, ainda seriam 8,5% em 2050. Chegar a 3% em 2050 exigiria que a renda por pessoa crescesse cerca de 4% ao ano, o dobro do ritmo dos últimos 25 anos; no ritmo que a Coreia do Sul teve, a pobreza extrema cairia para 1,2%. Projeções econômicas dependem de crescimento, guerras e crises. O Banco Mundial alerta que, sem crescimento mais forte, o número de pessoas em pobreza extrema pode ser maior em 2030 do que hoje.",
         "en": "The World Bank projects about 9% of the world's population in extreme poverty in 2030, three times the 3% target for that year. At the typical growth pace since 1950, it would still be 8.5% in 2050. Reaching 3% by 2050 would require income per person to grow about 4% a year, twice the pace of the last 25 years; at the pace South Korea achieved, extreme poverty would fall to 1.2%. Economic projections depend on growth, wars and crises. The World Bank warns that, without stronger growth, the number of people in extreme poverty could be higher in 2030 than today.",
         "es": "El Banco Mundial proyecta cerca del 9% de la población mundial en pobreza extrema en 2030, tres veces la meta del 3% para ese año. Al ritmo típico de crecimiento desde 1950, aún sería el 8,5% en 2050. Llegar al 3% en 2050 exigiría que el ingreso por persona creciera cerca del 4% al año, el doble del ritmo de los últimos 25 años; al ritmo que tuvo Corea del Sur, la pobreza extrema bajaría al 1,2%. Las proyecciones económicas dependen del crecimiento, las guerras y las crisis. El Banco Mundial advierte que, sin un crecimiento más fuerte, el número de personas en pobreza extrema podría ser mayor en 2030 que hoy."
+      }
+    },
+    "fome.subnutricao": {
+      "fonte": {
+        "nome": {
+          "pt": "FAO – O Estado da Segurança Alimentar e Nutricional no Mundo (SOFI 2026)",
+          "en": "FAO – The State of Food Security and Nutrition in the World (SOFI 2026)",
+          "es": "FAO – El estado de la seguridad alimentaria y la nutrición en el mundo (SOFI 2026)"
+        },
+        "documento": "SOFI 2026 (FAO, FIDA, UNICEF, PMA e OMS), capítulo 2: projeções para 2030",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/5eda804a-d21d-4042-a0fd-39088374c9df/content/state-food-security-and-nutrition-2026/ending-hunger-food-security.html",
+        "licenca": "CC BY-NC-SA 3.0 IGO"
+      },
+      "unidade_original": "% da população mundial subnutrida",
+      "conversao": {
+        "pt": "Mesma medida da série do site (prevalência de subnutrição da FAO); não há conversão.",
+        "en": "Same measure as the site's series (FAO prevalence of undernourishment); no conversion.",
+        "es": "Misma medida que la serie del sitio (prevalencia de subalimentación de la FAO); no hay conversión."
+      },
+      "intervalo": {
+        "pt": "A FAO dá um único caminho em porcentagem; em número de pessoas, a faixa é de 510 a 520 milhões em 2030, conforme dure o efeito do conflito no Oriente Médio sobre os preços.",
+        "en": "The FAO gives a single path as a percentage; in number of people, the range is 510 to 520 million in 2030, depending on how long the Middle East conflict keeps pushing up prices.",
+        "es": "La FAO da un único camino en porcentaje; en número de personas, el rango es de 510 a 520 millones en 2030, según cuánto dure el efecto del conflicto en Oriente Medio sobre los precios."
+      },
+      "aviso": {
+        "pt": "As projeções ainda não captam por completo um El Niño muito forte nem os cortes recentes de ajuda ao desenvolvimento.",
+        "en": "The projections do not yet fully capture a very strong El Niño or the recent cuts in development aid.",
+        "es": "Las proyecciones aún no captan por completo un El Niño muy fuerte ni los recortes recientes de la ayuda al desarrollo."
+      },
+      "so_texto": false,
+      "pontos_explicacao": {
+        "pt": "O ponto é 2030, o prazo da meta de fome zero dos Objetivos de Desenvolvimento Sustentável.",
+        "en": "The point is 2030, the deadline of the Sustainable Development Goals' zero hunger target.",
+        "es": "El punto es 2030, el plazo de la meta de hambre cero de los Objetivos de Desarrollo Sostenible."
+      },
+      "ligar_ao_real": true,
+      "ajuste_base": 0.0,
+      "fator": 1.0,
+      "cenarios": [
+        {
+          "id": "tendencia",
+          "sigla": null,
+          "nome": {
+            "pt": "Tendência atual (FAO)",
+            "en": "Current trend (FAO)",
+            "es": "Tendencia actual (FAO)"
+          },
+          "descricao": {
+            "pt": "Se as tendências atuais continuarem (SOFI 2026).",
+            "en": "If current trends continue (SOFI 2026).",
+            "es": "Si las tendencias actuales continúan (SOFI 2026)."
+          },
+          "pontos": [
+            {
+              "ano": 2030,
+              "periodo": "2030",
+              "de": 2030,
+              "ate": 2030,
+              "valor": 6.2,
+              "min": 6.2,
+              "max": 6.2,
+              "valor_original": 6.2,
+              "min_original": 6.2,
+              "max_original": 6.2,
+              "nota": 3.09,
+              "nota_min": 3.09,
+              "nota_max": 3.09
+            }
+          ]
+        }
+      ],
+      "comentario": {
+        "pt": "Se as tendências atuais continuarem, a FAO projeta 6,2% da população mundial subnutrida em 2030, ainda entre 510 e 520 milhões de pessoas, mais da metade delas na África. A fome cai, mas longe do ritmo necessário para a meta de fome zero. As projeções ainda não captam por completo um El Niño muito forte nem os cortes recentes de ajuda ao desenvolvimento.",
+        "en": "If current trends continue, the FAO projects 6.2% of the world's population undernourished in 2030, still between 510 and 520 million people, more than half of them in Africa. Hunger is falling, but far from the pace needed for the zero hunger target. The projections do not yet fully capture a very strong El Niño or the recent cuts in development aid.",
+        "es": "Si las tendencias actuales continúan, la FAO proyecta un 6,2% de la población mundial subalimentada en 2030, todavía entre 510 y 520 millones de personas, más de la mitad en África. El hambre baja, pero lejos del ritmo necesario para la meta de hambre cero. Las proyecciones aún no captan por completo un El Niño muy fuerte ni los recortes recientes de la ayuda al desarrollo."
+      }
+    },
+    "fome.fpi": {
+      "so_texto": true,
+      "fonte": {
+        "nome": {
+          "pt": "OCDE e FAO – Perspectivas Agrícolas 2026–2035",
+          "en": "OECD and FAO – Agricultural Outlook 2026–2035",
+          "es": "OCDE y FAO – Perspectivas Agrícolas 2026–2035"
+        },
+        "documento": "OECD-FAO Agricultural Outlook 2026-2035, resumo executivo e cenário adverso",
+        "url": "https://www.oecd.org/en/publications/2026/06/oecd-fao-agricultural-outlook-2026-2035_5610f218.html",
+        "licenca": "© OCDE/FAO 2026"
+      },
+      "unidade_original": "preços reais das commodities agrícolas",
+      "cenarios": [],
+      "ligar_ao_real": true,
+      "comentario": {
+        "pt": "A OCDE e a FAO não projetam o índice de preços em números, só a direção. Elas esperam que os preços reais dos alimentos fiquem estáveis ou um pouco abaixo dos níveis atuais até 2035, graças a ganhos de produtividade e a um clima dentro do normal. No cenário adverso, com energia e fertilizantes mais caros, os preços sobem em 2026 e 2027. Por isso não há linha projetada neste gráfico.",
+        "en": "The OECD and the FAO do not project the price index in numbers, only its direction. They expect real food prices to stay stable or slightly below current levels until 2035, thanks to productivity gains and normal weather. In the adverse scenario, with more expensive energy and fertilisers, prices rise in 2026 and 2027. That is why there is no projected line on this chart.",
+        "es": "La OCDE y la FAO no proyectan el índice de precios en números, solo su dirección. Esperan que los precios reales de los alimentos se mantengan estables o un poco por debajo de los niveles actuales hasta 2035, gracias a mejoras de productividad y a un clima normal. En el escenario adverso, con energía y fertilizantes más caros, los precios suben en 2026 y 2027. Por eso no hay línea proyectada en este gráfico."
       }
     }
   }

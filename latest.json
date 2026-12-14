@@ -597,6 +597,22 @@
           "es": "ONU – Informe de los Objetivos de Desarrollo Sostenible"
         },
         "url": "https://unstats.un.org/sdgs/report/2026/"
+      },
+      {
+        "nome": {
+          "pt": "FAO – Relatório SOFI (Segurança Alimentar e Nutrição no Mundo)",
+          "en": "FAO – SOFI report (State of Food Security and Nutrition in the World)",
+          "es": "FAO – Informe SOFI (Seguridad Alimentaria y Nutrición en el Mundo)"
+        },
+        "url": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world"
+      },
+      {
+        "nome": {
+          "pt": "OCDE e FAO – Perspectivas Agrícolas",
+          "en": "OECD and FAO – Agricultural Outlook",
+          "es": "OCDE y FAO – Perspectivas Agrícolas"
+        },
+        "url": "https://www.agri-outlook.org"
       }
     ],
     "noticias": [
@@ -1278,19 +1294,19 @@
       },
       "sobre": {
         "o_que": {
-          "pt": "Pessoas em crise alimentar aguda ou pior (Fase 3 ou mais da classificação IPC/CH) nos países com crises analisados pelo Relatório Global sobre Crises Alimentares.",
-          "en": "People in acute food crisis or worse (Phase 3 or above of the IPC/CH classification) in the crisis countries analysed by the Global Report on Food Crises.",
-          "es": "Personas en crisis alimentaria aguda o peor (Fase 3 o más de la clasificación IPC/CH) en los países con crisis analizados por el Informe Mundial sobre las Crisis Alimentarias."
+          "pt": "Quantas pessoas estão em crise alimentar aguda ou pior nos países com crises de fome analisados a cada ano pelo Relatório Global sobre Crises Alimentares: cerca de 50 países, com mais de 1 bilhão de habitantes no total.",
+          "en": "How many people are in acute food crisis or worse in the countries with hunger crises analysed each year by the Global Report on Food Crises: about 50 countries, with more than 1 billion inhabitants in total.",
+          "es": "Cuántas personas están en crisis alimentaria aguda o peor en los países con crisis de hambre analizados cada año por el Informe Mundial sobre las Crisis Alimentarias: unos 50 países, con más de mil millones de habitantes en total."
         },
         "como_ler": {
-          "pt": "Porcentagem da população analisada. Na Fase 3, as famílias vendem bens ou pulam refeições para comer; a Fase 5 é catástrofe, ou fome declarada.",
-          "en": "Percentage of the population analysed. In Phase 3, families sell assets or skip meals to eat; Phase 5 is catastrophe, or famine.",
-          "es": "Porcentaje de la población analizada. En la Fase 3, las familias venden bienes o se saltan comidas para comer; la Fase 5 es catástrofe, o hambruna."
+          "pt": "A ONU classifica cada região numa escala de 5 fases: 1 mínima, 2 estresse, 3 crise (famílias vendem bens ou pulam refeições), 4 emergência e 5 catástrofe ou fome. O indicador é a porcentagem das pessoas analisadas que estão na fase 3 ou pior. A fase não tem relação com a nota do gráfico: a nota 0 é ninguém em crise, e a nota 10 é cerca de um quarto das pessoas analisadas, um pouco acima do pior nível já registrado. A licença da fonte só permite mostrar a nota, não a porcentagem.",
+          "en": "The UN classifies each area on a 5-phase scale: 1 minimal, 2 stressed, 3 crisis (families sell assets or skip meals), 4 emergency and 5 catastrophe or famine. The indicator is the percentage of the people analysed who are in phase 3 or worse. The phase has nothing to do with the chart's score: score 0 means no one in crisis, and score 10 is about a quarter of the people analysed, slightly above the worst level ever recorded. The source's licence only allows showing the score, not the percentage.",
+          "es": "La ONU clasifica cada zona en una escala de 5 fases: 1 mínima, 2 estrés, 3 crisis (las familias venden bienes o se saltan comidas), 4 emergencia y 5 catástrofe o hambruna. El indicador es el porcentaje de las personas analizadas que están en fase 3 o peor. La fase no tiene relación con la nota del gráfico: la nota 0 es nadie en crisis, y la nota 10 es cerca de un cuarto de las personas analizadas, un poco por encima del peor nivel registrado. La licencia de la fuente solo permite mostrar la nota, no el porcentaje."
         },
         "por_que": {
-          "pt": "É a fome que mata em pouco tempo, e quase sempre anda junto com a guerra.",
-          "en": "It is the hunger that kills quickly, and it almost always goes hand in hand with war.",
-          "es": "Es el hambre que mata en poco tiempo, y casi siempre va junto con la guerra."
+          "pt": "É a fome que mata em pouco tempo, e quase sempre anda junto com a guerra. A série começa em 2016, quando o relatório passou a ser publicado; como os países analisados mudam um pouco a cada ano, o indicador pesa metade na conta.",
+          "en": "It is the hunger that kills quickly, and it almost always goes hand in hand with war. The series starts in 2016, when the report began; since the countries analysed change a little each year, the indicator counts half.",
+          "es": "Es el hambre que mata en poco tiempo, y casi siempre va junto con la guerra. La serie empieza en 2016, cuando comenzó el informe; como los países analizados cambian un poco cada año, el indicador pesa la mitad."
         }
       }
     },
@@ -2050,9 +2066,9 @@
           "es": "Personas afectadas por desastres naturales, como inundaciones, sequías, tormentas y terremotos, según EM-DAT (UCLouvain)."
         },
         "como_ler": {
-          "pt": "Número de pessoas por ano, em média de 5 anos para suavizar anos excepcionais. Os anos antes de 1960 não aparecem: o registro antigo é muito incompleto e daria a falsa impressão de que os desastres aumentaram, quando o que aumentou foi o registro.",
-          "en": "Number of people per year, as a 5-year average to smooth out exceptional years. Years before 1960 are not shown: the old record is very incomplete and would give the false impression that disasters increased, when what increased was the recording.",
-          "es": "Número de personas por año, en promedio de 5 años para suavizar años excepcionales. Los años antes de 1960 no aparecen: el registro antiguo es muy incompleto y daría la falsa impresión de que los desastres aumentaron, cuando lo que aumentó fue el registro."
+          "pt": "Número de pessoas por ano, em média de 5 anos para suavizar anos excepcionais. Os anos antes de 1990 não aparecem: o registro antigo é muito incompleto e daria a falsa impressão de que os desastres aumentaram, quando o que aumentou foi o registro.",
+          "en": "Number of people per year, as a 5-year average to smooth out exceptional years. Years before 1990 are not shown: the old record is very incomplete and would give the false impression that disasters increased, when what increased was the recording.",
+          "es": "Número de personas por año, en promedio de 5 años para suavizar años excepcionales. Los años antes de 1990 no aparecen: el registro antiguo es muy incompleto y daría la falsa impresión de que los desastres aumentaron, cuando lo que aumentó fue el registro."
         },
         "por_que": {
           "pt": "Mostra o impacto dos desastres, mas também mede adaptação: o número cai com alertas e defesa civil, mesmo com o clima piorando. Por isso aparece só como informação.",

@@ -410,11 +410,11 @@
           "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
         }
       ],
-      "valor": 116798.181818,
+      "valor": 116790.545455,
       "valor_formatado": {
-        "pt": "116.798 CVEs no ano",
-        "en": "116,798 CVEs in the year",
-        "es": "116.798 CVE en el año"
+        "pt": "116.791 CVEs no ano",
+        "en": "116,791 CVEs in the year",
+        "es": "116.791 CVE en el año"
       },
       "piso": 894.0,
       "teto": 130443.4447,
@@ -1129,10 +1129,10 @@
         "es": "Nivel medio del mar"
       },
       "fonte": "NASA-SSH (PO.DAAC); reserva NOAA Laboratory for Satellite Altimetry",
-      "nota": 7.12,
+      "nota": 7.13,
       "peso": 0.5,
       "peso_no_cavaleiro": 0.0833,
-      "contribuicao": 0.593,
+      "contribuicao": 0.594,
       "informativo": false,
       "estimado": false,
       "escala_log": false,
@@ -1143,12 +1143,12 @@
         "es": "promedio de los meses del año"
       },
       "ultimo_dado_texto": {
-        "pt": "novembro de 2026",
-        "en": "November 2026",
-        "es": "noviembre de 2026"
+        "pt": "dezembro de 2026",
+        "en": "December 2026",
+        "es": "diciembre de 2026"
       },
       "avisos": [],
-      "valor": 84.619188,
+      "valor": 85.312492,
       "valor_formatado": {
         "pt": "85 mm acima da média 1993–2008",
         "en": "85 mm above the 1993–2008 average",
@@ -1157,9 +1157,9 @@
       "piso": -200.0,
       "teto": 200.0,
       "formula": {
-        "pt": "(84,62 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12",
-        "en": "(84.62 − -200.0) ÷ (200.0 − -200.0) × 10 = 7.12",
-        "es": "(84,62 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,12"
+        "pt": "(85,31 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,13",
+        "en": "(85.31 − -200.0) ÷ (200.0 − -200.0) × 10 = 7.13",
+        "es": "(85,31 − -200,0) ÷ (200,0 − -200,0) × 10 = 7,13"
       }
     },
     {
@@ -1397,7 +1397,7 @@
         "en": "Death",
         "es": "Muerte"
       },
-      "nota": 6.38,
+      "nota": 6.39,
       "subindices": [
         {
           "id": "ambiente",
@@ -1406,12 +1406,12 @@
             "en": "Environment",
             "es": "Ambiente"
           },
-          "nota": 8.45,
+          "nota": 8.46,
           "peso": 0.5,
           "formula": {
-            "pt": "(9,37 × 1,0 + 8,76 × 0,5 + 7,12 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,45",
-            "en": "(9.37 × 1.0 + 8.76 × 0.5 + 7.12 × 0.5 + 8.05 × 1.0) ÷ 3.0 = 8.45",
-            "es": "(9,37 × 1,0 + 8,76 × 0,5 + 7,12 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,45"
+            "pt": "(9,37 × 1,0 + 8,76 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46",
+            "en": "(9.37 × 1.0 + 8.76 × 0.5 + 7.13 × 0.5 + 8.05 × 1.0) ÷ 3.0 = 8.46",
+            "es": "(9,37 × 1,0 + 8,76 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46"
           }
         },
         {
@@ -1431,17 +1431,17 @@
         }
       ],
       "formula": {
-        "pt": "8,45 × 0,50 + 4,32 × 0,50 = 6,38",
-        "en": "8.45 × 0.50 + 4.32 × 0.50 = 6.38",
-        "es": "8,45 × 0,50 + 4,32 × 0,50 = 6,38"
+        "pt": "8,46 × 0,50 + 4,32 × 0,50 = 6,39",
+        "en": "8.46 × 0.50 + 4.32 × 0.50 = 6.39",
+        "es": "8,46 × 0,50 + 4,32 × 0,50 = 6,39"
       }
     }
   ],
   "total": {
-    "base": 6.3087,
-    "interacao": 0.7529,
+    "base": 6.3091,
+    "interacao": 0.753,
     "fator": 1.2,
-    "total": 5.8847,
+    "total": 5.885,
     "interacoes": [
       {
         "a": "guerra",
@@ -1471,9 +1471,9 @@
         "coeficiente": 0.04,
         "termo": 0.1227,
         "formula": {
-          "pt": "0,04 × 4,80 × 6,38 ÷ 10 = 0,123",
-          "en": "0.04 × 4.80 × 6.38 ÷ 10 = 0.123",
-          "es": "0,04 × 4,80 × 6,38 ÷ 10 = 0,123"
+          "pt": "0,04 × 4,80 × 6,39 ÷ 10 = 0,123",
+          "en": "0.04 × 4.80 × 6.39 ÷ 10 = 0.123",
+          "es": "0,04 × 4,80 × 6,39 ÷ 10 = 0,123"
         }
       },
       {
@@ -1482,9 +1482,9 @@
         "coeficiente": 0.03,
         "termo": 0.1025,
         "formula": {
-          "pt": "0,03 × 5,35 × 6,38 ÷ 10 = 0,102",
-          "en": "0.03 × 5.35 × 6.38 ÷ 10 = 0.102",
-          "es": "0,03 × 5,35 × 6,38 ÷ 10 = 0,102"
+          "pt": "0,03 × 5,35 × 6,39 ÷ 10 = 0,103",
+          "en": "0.03 × 5.35 × 6.39 ÷ 10 = 0.103",
+          "es": "0,03 × 5,35 × 6,39 ÷ 10 = 0,103"
         }
       },
       {
@@ -1493,29 +1493,29 @@
         "coeficiente": 0.03,
         "termo": 0.1666,
         "formula": {
-          "pt": "0,03 × 8,70 × 6,38 ÷ 10 = 0,167",
-          "en": "0.03 × 8.70 × 6.38 ÷ 10 = 0.167",
-          "es": "0,03 × 8,70 × 6,38 ÷ 10 = 0,167"
+          "pt": "0,03 × 8,70 × 6,39 ÷ 10 = 0,167",
+          "en": "0.03 × 8.70 × 6.39 ÷ 10 = 0.167",
+          "es": "0,03 × 8,70 × 6,39 ÷ 10 = 0,167"
         }
       }
     ],
     "formula_base": {
-      "pt": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,38 × 0,25 = 6,31",
-      "en": "8.70 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 6.38 × 0.25 = 6.31",
-      "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,38 × 0,25 = 6,31"
+      "pt": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,39 × 0,25 = 6,31",
+      "en": "8.70 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 6.39 × 0.25 = 6.31",
+      "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,39 × 0,25 = 6,31"
     },
     "formula": {
-      "pt": "(6,31 + 0,753) ÷ 1,20 = 5,88",
-      "en": "(6.31 + 0.753) ÷ 1.20 = 5.88",
-      "es": "(6,31 + 0,753) ÷ 1,20 = 5,88"
+      "pt": "(6,31 + 0,753) ÷ 1,20 = 5,89",
+      "en": "(6.31 + 0.753) ÷ 1.20 = 5.89",
+      "es": "(6,31 + 0,753) ÷ 1,20 = 5,89"
     }
   },
   "selos": {
     "selos": 4.12,
     "formula": {
-      "pt": "5,88 × 7 ÷ 10 = 4,12",
-      "en": "5.88 × 7 ÷ 10 = 4.12",
-      "es": "5,88 × 7 ÷ 10 = 4,12"
+      "pt": "5,89 × 7 ÷ 10 = 4,12",
+      "en": "5.89 × 7 ÷ 10 = 4.12",
+      "es": "5,89 × 7 ÷ 10 = 4,12"
     }
   },
   "projecao": {
@@ -1545,9 +1545,9 @@
     "situacao": "piora",
     "ano_setimo_selo": 2053,
     "formula": {
-      "pt": "(10 − 5,88) ÷ 0,155 = 26,6 → 2053",
-      "en": "(10 − 5.88) ÷ 0.155 = 26.6 → 2053",
-      "es": "(10 − 5,88) ÷ 0,155 = 26,6 → 2053"
+      "pt": "(10 − 5,89) ÷ 0,155 = 26,6 → 2053",
+      "en": "(10 − 5.89) ÷ 0.155 = 26.6 → 2053",
+      "es": "(10 − 5,89) ÷ 0,155 = 26,6 → 2053"
     },
     "faixa": {
       "de": 2052,
@@ -1568,9 +1568,9 @@
         "es": "Al ritmo actual, el séptimo sello se rompe entre 2052 y 2074."
       },
       "explicacao": {
-        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,086 e 0,161 ponto por ano, o que leva o sétimo selo para entre 2052 e 2074. A data central, 2053, usa a inclinação do meio (0,155).",
-        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.086 and 0.161 points a year, which puts the seventh seal between 2052 and 2074. The central date, 2053, uses the middle slope (0.155).",
-        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,086 y 0,161 punto por año, lo que lleva el séptimo sello entre 2052 y 2074. La fecha central, 2053, usa la inclinación del medio (0,155)."
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,086 e 0,162 ponto por ano, o que leva o sétimo selo para entre 2052 e 2074. A data central, 2053, usa a inclinação do meio (0,155).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.086 and 0.162 points a year, which puts the seventh seal between 2052 and 2074. The central date, 2053, uses the middle slope (0.155).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,086 y 0,162 punto por año, lo que lleva el séptimo sello entre 2052 y 2074. La fecha central, 2053, usa la inclinación del medio (0,155)."
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "anos": [
     {
       "ano": 1990,
@@ -365,19 +365,19 @@
     {
       "ano": 2026,
       "selos": 4.12,
-      "total": 5.88,
+      "total": 5.89,
       "conquista": 8.7,
       "guerra": 5.35,
       "fome": 4.8,
-      "morte": 6.38,
+      "morte": 6.39,
       "estimado": false
     }
   ],
   "comentarios": {
     "cavaleiros": {
-      "pt": "Desde 1990, subiram Conquista (de 4,91 para 8,70) e Morte (de 4,99 para 6,38); caíram Fome (de 5,83 para 4,80) e Guerra (de 6,13 para 5,35). O conjunto teve seu ponto mais baixo em 2013; desde então, os quatro subiram. Hoje, o mais alto é Conquista (8,70) e o mais baixo, Fome (4,80).",
-      "en": "Since 1990, Conquest (from 4.91 to 8.70) and Death (from 4.99 to 6.38) rose; Famine (from 5.83 to 4.80) and War (from 6.13 to 5.35) fell. Together they hit their lowest point in 2013; since then, all four have risen. Today the highest is Conquest (8.70) and the lowest, Famine (4.80).",
-      "es": "Desde 1990, subieron Conquista (de 4,91 a 8,70) y Muerte (de 4,99 a 6,38); bajaron Hambre (de 5,83 a 4,80) y Guerra (de 6,13 a 5,35). El conjunto tuvo su punto más bajo en 2013; desde entonces, los cuatro subieron. Hoy, el más alto es Conquista (8,70) y el más bajo, Hambre (4,80)."
+      "pt": "Desde 1990, subiram Conquista (de 4,91 para 8,70) e Morte (de 4,99 para 6,39); caíram Fome (de 5,83 para 4,80) e Guerra (de 6,13 para 5,35). O conjunto teve seu ponto mais baixo em 2013; desde então, os quatro subiram. Hoje, o mais alto é Conquista (8,70) e o mais baixo, Fome (4,80).",
+      "en": "Since 1990, Conquest (from 4.91 to 8.70) and Death (from 4.99 to 6.39) rose; Famine (from 5.83 to 4.80) and War (from 6.13 to 5.35) fell. Together they hit their lowest point in 2013; since then, all four have risen. Today the highest is Conquest (8.70) and the lowest, Famine (4.80).",
+      "es": "Desde 1990, subieron Conquista (de 4,91 a 8,70) y Muerte (de 4,99 a 6,39); bajaron Hambre (de 5,83 a 4,80) y Guerra (de 6,13 a 5,35). El conjunto tuvo su punto más bajo en 2013; desde entonces, los cuatro subieron. Hoy, el más alto es Conquista (8,70) y el más bajo, Hambre (4,80)."
     },
     "indicadores": {
       "conquista.compute": {
@@ -386,9 +386,9 @@
         "es": "La serie empieza en 1990, con 0,0015 petaFLOP; el dato oficial más reciente, de 2026, es 940 mil millones de petaFLOP. El peor año fue 2026 (nota 8,36) y el mejor, 2012 (0,00). Desde 2021, empeoró: la nota subió de 5,84 a 8,36. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo."
       },
       "conquista.cves": {
-        "pt": "A série começa em 1999, com 894 CVEs no ano; o dado oficial mais recente, de 2026, é 116.798 CVEs no ano. O pior ano foi 2026 (nota 9,78) e o melhor, 1999 (0,00). Desde 2021, piorou: a nota subiu de 6,25 para 9,78.",
-        "en": "The series starts in 1999, at 894 CVEs in the year; the latest official figure, for 2026, is 116,798 CVEs in the year. The worst year was 2026 (score 9.78) and the best, 1999 (0.00). Since 2021, it has worsened: the score rose from 6.25 to 9.78.",
-        "es": "La serie empieza en 1999, con 894 CVE en el año; el dato oficial más reciente, de 2026, es 116.798 CVE en el año. El peor año fue 2026 (nota 9,78) y el mejor, 1999 (0,00). Desde 2021, empeoró: la nota subió de 6,25 a 9,78."
+        "pt": "A série começa em 1999, com 894 CVEs no ano; o dado oficial mais recente, de 2026, é 116.791 CVEs no ano. O pior ano foi 2026 (nota 9,78) e o melhor, 1999 (0,00). Desde 2021, piorou: a nota subiu de 6,25 para 9,78.",
+        "en": "The series starts in 1999, at 894 CVEs in the year; the latest official figure, for 2026, is 116,791 CVEs in the year. The worst year was 2026 (score 9.78) and the best, 1999 (0.00). Since 2021, it has worsened: the score rose from 6.25 to 9.78.",
+        "es": "La serie empieza en 1999, con 894 CVE en el año; el dato oficial más reciente, de 2026, es 116.791 CVE en el año. El peor año fue 2026 (nota 9,78) y el mejor, 1999 (0,00). Desde 2021, empeoró: la nota subió de 6,25 a 9,78."
       },
       "conquista.democracia": {
         "pt": "A série começa em 1990, com 0,320 no índice de 0 a 1; o dado oficial mais recente, de 2025, é 0,372 no índice de 0 a 1. O pior ano foi 1990 (nota 9,54) e o melhor, 2012 (7,71). Desde 2021, piorou: a nota subiu de 8,17 para 8,50. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano.",
@@ -466,9 +466,9 @@
         "es": "La serie empieza en 1990, con nota 2,80; en 2025, la nota es 1,59. El peor año fue 2002 (nota 8,00) y el mejor, 2021 (0,00). Desde 2021, empeoró: la nota subió de 0,00 a 1,59. El valor de 2026 es estimado: la fuente aún no publicó el dato del año. Este indicador es solo informativo: aparece en el sitio, pero no entra en el cálculo. La licencia de la fuente no permite republicar los valores; mostramos solo la nota."
       },
       "morte.ambiente.mar": {
-        "pt": "A série começa em 1992, com 24 mm abaixo da média 1993–2008; o dado oficial mais recente, de 2026, é 85 mm acima da média 1993–2008. O pior ano foi 2026 (nota 7,12) e o melhor, 1992 (4,39). Desde 2021, piorou: a nota subiu de 6,70 para 7,12.",
-        "en": "The series starts in 1992, at 24 mm below the 1993–2008 average; the latest official figure, for 2026, is 85 mm above the 1993–2008 average. The worst year was 2026 (score 7.12) and the best, 1992 (4.39). Since 2021, it has worsened: the score rose from 6.70 to 7.12.",
-        "es": "La serie empieza en 1992, con 24 mm por debajo del promedio 1993–2008; el dato oficial más reciente, de 2026, es 85 mm sobre el promedio 1993–2008. El peor año fue 2026 (nota 7,12) y el mejor, 1992 (4,39). Desde 2021, empeoró: la nota subió de 6,70 a 7,12."
+        "pt": "A série começa em 1992, com 24 mm abaixo da média 1993–2008; o dado oficial mais recente, de 2026, é 85 mm acima da média 1993–2008. O pior ano foi 2026 (nota 7,13) e o melhor, 1992 (4,39). Desde 2021, piorou: a nota subiu de 6,70 para 7,13.",
+        "en": "The series starts in 1992, at 24 mm below the 1993–2008 average; the latest official figure, for 2026, is 85 mm above the 1993–2008 average. The worst year was 2026 (score 7.13) and the best, 1992 (4.39). Since 2021, it has worsened: the score rose from 6.70 to 7.13.",
+        "es": "La serie empieza en 1992, con 24 mm por debajo del promedio 1993–2008; el dato oficial más reciente, de 2026, es 85 mm sobre el promedio 1993–2008. El peor año fue 2026 (nota 7,13) y el mejor, 1992 (4,39). Desde 2021, empeoró: la nota subió de 6,70 a 7,13."
       },
       "morte.ambiente.temperatura": {
         "pt": "A série começa em 1990, com 0,45 °C; o dado oficial mais recente, de 2026, é 1,31 °C. O pior ano foi 2026 (nota 8,05) e o melhor, 1992 (2,61). Desde 2021, piorou: a nota subiu de 5,74 para 8,05.",

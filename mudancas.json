@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-15",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2026-12-15",
+      "selos_antes": 4.12,
+      "selos_depois": 4.12,
+      "ano_setimo_selo_antes": 2053,
+      "ano_setimo_selo_depois": 2053,
+      "tendencia_antes": 0.155,
+      "tendencia_depois": 0.155,
+      "itens": [
+        {
+          "indicador": "morte.ambiente.mar",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-12-01",
+          "correcoes": 1,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": 0.0
+    },
     {
       "tipo": "dados",
       "data": "2026-12-10",
@@ -91,14 +111,14 @@
           "cavaleiro": "morte"
         },
         {
-          "indicador": "conquista.cves",
+          "indicador": "conquista.kev",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 0,
           "cavaleiro": "conquista"
         },
         {
-          "indicador": "conquista.kev",
+          "indicador": "conquista.cves",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 0,
@@ -170,18 +190,18 @@
       "tendencia_depois": 0.113,
       "itens": [
         {
-          "indicador": "conquista.cves",
-          "novos_periodos": 0,
-          "ultimo_periodo": null,
-          "correcoes": 2,
-          "cavaleiro": "conquista"
-        },
-        {
           "indicador": "fome.subnutricao",
           "novos_periodos": 1,
           "ultimo_periodo": "2025-01-01",
           "correcoes": 17,
           "cavaleiro": "fome"
+        },
+        {
+          "indicador": "conquista.cves",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 2,
+          "cavaleiro": "conquista"
         }
       ],
       "delta_selos": -0.01

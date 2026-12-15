@@ -2324,14 +2324,14 @@
       "cavaleiro": "morte",
       "subindice": "peste",
       "nome": "Mortes por doenças transmissíveis, maternas, perinatais e nutricionais (% do total de mortes)",
-      "fonte": "OMS Global Health Estimates (via Banco Mundial, WDI)",
-      "fonte_url": "https://data.worldbank.org/indicator/SH.DTH.COMM.ZS",
+      "fonte": "OMS, Global Health Estimates",
+      "fonte_url": "https://www.who.int/data/global-health-estimates",
       "nome_curto": {
         "pt": "Mortes por doenças transmissíveis",
         "en": "Deaths from communicable diseases",
         "es": "Muertes por enfermedades transmisibles"
       },
-      "licenca": "CC-BY 4.0",
+      "licenca": "CC BY 4.0 (termos de dados da OMS)",
       "peso": 1.0,
       "informativo": false,
       "nota": 5.13,
@@ -2385,9 +2385,9 @@
           "es": "La parte de las muertes en el mundo causadas por enfermedades infecciosas, problemas en el embarazo y el parto y desnutrición (OMS)."
         },
         "como_ler": {
-          "pt": "Porcentagem do total de mortes. Caiu por décadas e voltou a subir na pandemia de covid-19.",
-          "en": "Percentage of all deaths. It fell for decades and rose again during the covid-19 pandemic.",
-          "es": "Porcentaje del total de muertes. Bajó durante décadas y volvió a subir en la pandemia de covid-19."
+          "pt": "Porcentagem do total de mortes. Caiu por décadas, saltou na pandemia de covid-19 (pico em 2021) e já voltou ao nível de antes.",
+          "en": "Percentage of all deaths. It fell for decades, jumped during the covid-19 pandemic (peak in 2021) and is already back to its earlier level.",
+          "es": "Porcentaje del total de muertes. Bajó durante décadas, saltó en la pandemia de covid-19 (pico en 2021) y ya volvió al nivel de antes."
         },
         "por_que": {
           "pt": "Mostra quanto a Peste ainda mata, e quanto disso seria evitável com saneamento, remédios e vacinas.",

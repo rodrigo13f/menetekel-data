@@ -21,6 +21,7 @@ Fontes:
 - FAO Food Price Index real, mensal (2014-2016 = 100): FAO (CC-BY-NC-SA 3.0 IGO) — só a nota é publicada
 - Pobreza extrema (% da população mundial): Banco Mundial PIP (via WDI) (CC-BY 4.0)
 - Prevalência de subnutrição (% da população): FAO SOFI (via Our World in Data) (CC-BY 4.0 (OWID))
+- Prevalência de subnutrição (% da população), Banco Mundial, segunda fonte: FAO via Banco Mundial (WDI) (CC-BY 4.0)
 - Conflitos estatais ativos: UCDP/PRIO (via Our World in Data) (CC-BY 4.0 (OWID))
 - Pessoas deslocadas à força por guerras, violência e perseguição (refugiados, solicitantes de asilo, refugiados palestinos e deslocados internos): ACNUR Refugee Data Finder (com UNRWA e IDMC) (CC-BY 4.0 (ACNUR))
 - Gasto militar mundial (% do PIB): SIPRI (via Banco Mundial, WDI) (CC-BY 4.0)
@@ -28,10 +29,13 @@ Fontes:
 - Estoque mundial de ogivas nucleares: Federation of American Scientists (via Our World in Data) (CC-BY 4.0 (OWID))
 - Red List Index (1 = nenhuma espécie ameaçada): IUCN (via Our World in Data / ODS 15.5.1) (CC-BY 4.0 (OWID))
 - CO₂ na atmosfera, média mensal sem o ciclo das estações (ppm, Mauna Loa): NOAA Global Monitoring Laboratory e Scripps (Domínio público (governo dos EUA))
+- CO₂ na atmosfera, média global da rede marinha da NOAA (ppm), segunda fonte: NOAA Global Monitoring Laboratory (média global) (Domínio público (governo dos EUA))
 - Pessoas afetadas por desastres naturais por ano (média móvel de 5 anos): EM-DAT (CRED/UCLouvain), via Our World in Data (Uso não comercial; sem redistribuição (EM-DAT)) — só a nota é publicada
 - Nível médio global do mar medido por satélite, média mensal (mm, relativo à média 1993–2008): NASA-SSH (PO.DAAC); reserva NOAA Laboratory for Satellite Altimetry (Domínio público (governo dos EUA); NOAA LSA com crédito)
 - Nível médio do mar reconstruído por marégrafos (só para a história anterior aos satélites): CSIRO – Church & White (2011), via Our World in Data (CC BY 4.0 (Our World in Data))
 - Anomalia de temperatura global, mensal (°C, relativa a 1951–1980): NASA GISTEMP v4 (Domínio público (governo dos EUA))
 - Emergências de saúde pública internacionais (PHEIC) ativas por dia, média do mês: OMS (cronologia curada em app/data/pheic.yaml) (Fato público)
-- Mortes por doenças transmissíveis, maternas, perinatais e nutricionais (% do total de mortes): OMS Global Health Estimates (via Banco Mundial, WDI) (CC-BY 4.0)
+- Mortes por doenças transmissíveis, maternas, perinatais e nutricionais (% do total de mortes): OMS, Global Health Estimates (CC BY 4.0 (termos de dados da OMS))
+- Mortes por doenças transmissíveis (% do total de mortes), Banco Mundial, segunda fonte: OMS via Banco Mundial (WDI) (CC-BY 4.0)
 - Cobertura vacinal DTP3 global (%): WHO/UNICEF WUENIC (via Our World in Data) (CC-BY 4.0 (OWID))
+- Cobertura vacinal DTP3 (% das crianças de 12–23 meses), Banco Mundial, segunda fonte: WHO/UNICEF via Banco Mundial (WDI) (CC-BY 4.0)

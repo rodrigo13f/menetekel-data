@@ -1,7 +1,138 @@
 {
- "atualizado_em": "2026-12-14T13:00:34+00:00",
+ "atualizado_em": "2026-12-15T09:15:27+00:00",
  "dias": 365,
+ "radar": {
+  "dias": 30,
+  "temas": [
+   {
+    "chave": "morte.peste.emergencias",
+    "indicador": "morte.peste.emergencias",
+    "cavaleiro": "morte",
+    "nome": {
+     "pt": "Emergências de saúde pública internacionais",
+     "en": "International public health emergencies",
+     "es": "Emergencias de salud pública internacionales"
+    },
+    "n": 4,
+    "ultimo": {
+     "id": 115,
+     "data": "2026-12-11",
+     "titulo": {
+      "en": "Ebola outbreak tops 13,000 confirmed cases in DR Congo",
+      "es": "Brote de ébola supera los 13.000 casos confirmados en la RDC",
+      "pt": "Surto de Ebola supera 13 mil casos confirmados na RDC"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991"
+    }
+   },
+   {
+    "chave": "guerra.conflitos",
+    "indicador": "guerra.conflitos",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Conflitos armados ativos",
+     "en": "Active armed conflicts",
+     "es": "Conflictos armados activos"
+    },
+    "n": 3,
+    "ultimo": {
+     "id": 190,
+     "data": "2026-12-14",
+     "titulo": {
+      "en": "UN reports intensifying Russian attacks in Ukraine",
+      "es": "La ONU informa de una intensificación de los ataques rusos en Ucrania",
+      "pt": "ONU relata intensificação de ataques russos na Ucrânia"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168998"
+    }
+   },
+   {
+    "chave": "guerra.mortes_conflito",
+    "indicador": "guerra.mortes_conflito",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Mortes em conflitos armados",
+     "en": "Deaths in armed conflicts",
+     "es": "Muertes en conflictos armados"
+    },
+    "n": 2,
+    "ultimo": {
+     "id": 189,
+     "data": "2026-12-14",
+     "titulo": {
+      "en": "Human cost of Ukraine war reaches highest level since 2022",
+      "es": "El costo humano de la guerra en Ucrania alcanza su nivel más alto desde 2022",
+      "pt": "Custo humano da guerra na Ucrânia atinge maior nível desde 2022"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+    }
+   }
+  ]
+ },
  "sinais": [
+  {
+   "id": 190,
+   "data": "2026-12-14",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN reports intensifying Russian attacks in Ukraine",
+    "es": "La ONU informa de una intensificación de los ataques rusos en Ucrania",
+    "pt": "ONU relata intensificação de ataques russos na Ucrânia"
+   },
+   "resumo": {
+    "en": "The Security Council heard briefings on Russian drone attacks and strikes on civilians, as well as growing casualties and widespread damage in Ukraine.",
+    "es": "El Consejo de Seguridad recibió informes sobre ataques rusos con drones y bombardeos contra civiles, además del aumento de bajas y daños generalizados en Ucrania.",
+    "pt": "O Conselho de Segurança ouviu informes sobre ataques russos com drones e bombardeios contra civis, além de aumento de baixas e danos generalizados na Ucrânia."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168998"
+   }
+  },
+  {
+   "id": 189,
+   "data": "2026-12-14",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.mortes_conflito",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Human cost of Ukraine war reaches highest level since 2022",
+    "es": "El costo humano de la guerra en Ucrania alcanza su nivel más alto desde 2022",
+    "pt": "Custo humano da guerra na Ucrânia atinge maior nível desde 2022"
+   },
+   "resumo": {
+    "en": "UN human rights chief Volker Türk said the human cost of Russia’s full-scale invasion of Ukraine has reached its highest level since 2022.",
+    "es": "El alto comisionado de la ONU para los derechos humanos, Volker Türk, afirmó que el costo humano de la invasión a gran escala de Rusia en Ucrania alcanzó su nivel más alto desde 2022.",
+    "pt": "O chefe de direitos humanos da ONU, Volker Türk, afirmou que o custo humano da invasão em grande escala da Rússia na Ucrânia atingiu seu nível mais alto desde 2022."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+   }
+  },
+  {
+   "id": 185,
+   "data": "2026-12-14",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.desastres",
+   "tom": "alerta",
+   "titulo": {
+    "en": "El Niño threatens more than 2 million children in Burundi",
+    "es": "El Niño amenaza a más de 2 millones de niños en Burundi",
+    "pt": "El Niño ameaça mais de 2 milhões de crianças no Burundi"
+   },
+   "resumo": {
+    "en": "More than 2 million children in Burundi face growing threats from El Niño-driven flooding, displacement and disease.",
+    "es": "Más de 2 millones de niños en Burundi enfrentan amenazas crecientes de inundaciones, desplazamiento y enfermedades provocados por El Niño.",
+    "pt": "Mais de 2 milhões de crianças no Burundi enfrentam ameaças crescentes de inundações, deslocamento e doenças provocados pelo El Niño."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168996"
+   }
+  },
   {
    "id": 115,
    "data": "2026-12-11",

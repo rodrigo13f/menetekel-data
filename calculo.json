@@ -1278,11 +1278,11 @@
         "es": "Muertes por enfermedades transmisibles"
       },
       "fonte": "OMS, Global Health Estimates",
-      "nota": 5.13,
+      "nota": 0.0,
       "peso": 1.0,
       "peso_cheio": 1.0,
       "peso_no_cavaleiro": 0.1667,
-      "contribuicao": 0.856,
+      "contribuicao": 0.0,
       "informativo": false,
       "estimado": true,
       "escala_log": false,
@@ -1293,9 +1293,9 @@
         "es": "valor del año"
       },
       "ultimo_dado_texto": {
-        "pt": "2021",
-        "en": "2021",
-        "es": "2021"
+        "pt": "2023",
+        "en": "2023",
+        "es": "2023"
       },
       "avisos": [
         {
@@ -1304,18 +1304,18 @@
           "es": "Sin dato nuevo este año: usamos el último disponible."
         }
       ],
-      "valor": 27.366087,
+      "valor": 18.195677,
       "valor_formatado": {
-        "pt": "27,4% das mortes",
-        "en": "27.4% of deaths",
-        "es": "27,4% de las muertes"
+        "pt": "18,2% das mortes",
+        "en": "18.2% of deaths",
+        "es": "18,2% de las muertes"
       },
       "piso": 18.29083,
       "teto": 35.970171,
       "formula": {
-        "pt": "(27,37 − 18,29) ÷ (35,97 − 18,29) × 10 = 5,13",
-        "en": "(27.37 − 18.29) ÷ (35.97 − 18.29) × 10 = 5.13",
-        "es": "(27,37 − 18,29) ÷ (35,97 − 18,29) × 10 = 5,13"
+        "pt": "(18,20 − 18,29) ÷ (35,97 − 18,29) × 10 = -0,05 → passou da régua: fica em 0",
+        "en": "(18.20 − 18.29) ÷ (35.97 − 18.29) × 10 = -0.05 → beyond the scale: stays at 0",
+        "es": "(18,20 − 18,29) ÷ (35,97 − 18,29) × 10 = -0,05 → pasó la escala: queda en 0"
       }
     },
     {
@@ -1419,7 +1419,7 @@
         "en": "Death",
         "es": "Muerte"
       },
-      "nota": 6.39,
+      "nota": 5.53,
       "subindices": [
         {
           "id": "ambiente",
@@ -1443,27 +1443,27 @@
             "en": "Plague",
             "es": "Peste"
           },
-          "nota": 4.32,
+          "nota": 2.61,
           "peso": 0.5,
           "formula": {
-            "pt": "(5,32 × 1,0 + 5,13 × 1,0 + 2,50 × 1,0) ÷ 3,0 = 4,32",
-            "en": "(5.32 × 1.0 + 5.13 × 1.0 + 2.50 × 1.0) ÷ 3.0 = 4.32",
-            "es": "(5,32 × 1,0 + 5,13 × 1,0 + 2,50 × 1,0) ÷ 3,0 = 4,32"
+            "pt": "(5,32 × 1,0 + 0,00 × 1,0 + 2,50 × 1,0) ÷ 3,0 = 2,61",
+            "en": "(5.32 × 1.0 + 0.00 × 1.0 + 2.50 × 1.0) ÷ 3.0 = 2.61",
+            "es": "(5,32 × 1,0 + 0,00 × 1,0 + 2,50 × 1,0) ÷ 3,0 = 2,61"
           }
         }
       ],
       "formula": {
-        "pt": "8,46 × 0,50 + 4,32 × 0,50 = 6,39",
-        "en": "8.46 × 0.50 + 4.32 × 0.50 = 6.39",
-        "es": "8,46 × 0,50 + 4,32 × 0,50 = 6,39"
+        "pt": "8,46 × 0,50 + 2,61 × 0,50 = 5,53",
+        "en": "8.46 × 0.50 + 2.61 × 0.50 = 5.53",
+        "es": "8,46 × 0,50 + 2,61 × 0,50 = 5,53"
       }
     }
   ],
   "total": {
-    "base": 6.3091,
-    "interacao": 0.753,
+    "base": 6.0952,
+    "interacao": 0.7005,
     "fator": 1.2,
-    "total": 5.885,
+    "total": 5.6631,
     "interacoes": [
       {
         "a": "guerra",
@@ -1491,108 +1491,108 @@
         "a": "fome",
         "b": "morte",
         "coeficiente": 0.04,
-        "termo": 0.1227,
+        "termo": 0.1062,
         "formula": {
-          "pt": "0,04 × 4,80 × 6,39 ÷ 10 = 0,123",
-          "en": "0.04 × 4.80 × 6.39 ÷ 10 = 0.123",
-          "es": "0,04 × 4,80 × 6,39 ÷ 10 = 0,123"
+          "pt": "0,04 × 4,80 × 5,53 ÷ 10 = 0,106",
+          "en": "0.04 × 4.80 × 5.53 ÷ 10 = 0.106",
+          "es": "0,04 × 4,80 × 5,53 ÷ 10 = 0,106"
         }
       },
       {
         "a": "guerra",
         "b": "morte",
         "coeficiente": 0.03,
-        "termo": 0.1025,
+        "termo": 0.0888,
         "formula": {
-          "pt": "0,03 × 5,35 × 6,39 ÷ 10 = 0,103",
-          "en": "0.03 × 5.35 × 6.39 ÷ 10 = 0.103",
-          "es": "0,03 × 5,35 × 6,39 ÷ 10 = 0,103"
+          "pt": "0,03 × 5,35 × 5,53 ÷ 10 = 0,089",
+          "en": "0.03 × 5.35 × 5.53 ÷ 10 = 0.089",
+          "es": "0,03 × 5,35 × 5,53 ÷ 10 = 0,089"
         }
       },
       {
         "a": "conquista",
         "b": "morte",
         "coeficiente": 0.03,
-        "termo": 0.1666,
+        "termo": 0.1443,
         "formula": {
-          "pt": "0,03 × 8,70 × 6,39 ÷ 10 = 0,167",
-          "en": "0.03 × 8.70 × 6.39 ÷ 10 = 0.167",
-          "es": "0,03 × 8,70 × 6,39 ÷ 10 = 0,167"
+          "pt": "0,03 × 8,70 × 5,53 ÷ 10 = 0,144",
+          "en": "0.03 × 8.70 × 5.53 ÷ 10 = 0.144",
+          "es": "0,03 × 8,70 × 5,53 ÷ 10 = 0,144"
         }
       }
     ],
     "formula_base": {
-      "pt": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,39 × 0,25 = 6,31",
-      "en": "8.70 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 6.39 × 0.25 = 6.31",
-      "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 6,39 × 0,25 = 6,31"
+      "pt": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 6,10",
+      "en": "8.70 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 5.53 × 0.25 = 6.10",
+      "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 6,10"
     },
     "formula": {
-      "pt": "(6,31 + 0,753) ÷ 1,20 = 5,89",
-      "en": "(6.31 + 0.753) ÷ 1.20 = 5.89",
-      "es": "(6,31 + 0,753) ÷ 1,20 = 5,89"
+      "pt": "(6,10 + 0,700) ÷ 1,20 = 5,66",
+      "en": "(6.10 + 0.700) ÷ 1.20 = 5.66",
+      "es": "(6,10 + 0,700) ÷ 1,20 = 5,66"
     }
   },
   "selos": {
-    "selos": 4.12,
+    "selos": 3.96,
     "formula": {
-      "pt": "5,89 × 7 ÷ 10 = 4,12",
-      "en": "5.89 × 7 ÷ 10 = 4.12",
-      "es": "5,89 × 7 ÷ 10 = 4,12"
+      "pt": "5,66 × 7 ÷ 10 = 3,96",
+      "en": "5.66 × 7 ÷ 10 = 3.96",
+      "es": "5,66 × 7 ÷ 10 = 3,96"
     }
   },
   "projecao": {
-    "tendencia": 0.1546,
+    "tendencia": 0.1534,
     "serie": [
       {
         "ano": 2022,
-        "total": 5.48
+        "total": 5.318
       },
       {
         "ano": 2023,
-        "total": 5.407
+        "total": 5.188
       },
       {
         "ano": 2024,
-        "total": 5.558
+        "total": 5.338
       },
       {
         "ano": 2025,
-        "total": 5.723
+        "total": 5.502
       },
       {
         "ano": 2026,
-        "total": 5.885
+        "total": 5.663
       }
     ],
     "situacao": "piora",
-    "ano_setimo_selo": 2053,
+    "ano_setimo_selo": 2055,
     "formula": {
-      "pt": "(10 − 5,89) ÷ 0,155 = 26,6 → 2053",
-      "en": "(10 − 5.89) ÷ 0.155 = 26.6 → 2053",
-      "es": "(10 − 5,89) ÷ 0,155 = 26,6 → 2053"
+      "pt": "(10 − 5,66) ÷ 0,153 = 28,3 → 2055",
+      "en": "(10 − 5.66) ÷ 0.153 = 28.3 → 2055",
+      "es": "(10 − 5,66) ÷ 0,153 = 28,3 → 2055"
     },
     "faixa": {
-      "de": 2052,
-      "ate": 2074,
+      "de": 2054,
+      "ate": 2091,
       "curta": {
-        "pt": "2052–2074",
-        "en": "2052–2074",
-        "es": "2052–2074"
+        "pt": "2054–2091",
+        "en": "2054–2091",
+        "es": "2054–2091"
       },
       "entre": {
-        "pt": "entre 2052 e 2074",
-        "en": "between 2052 and 2074",
-        "es": "entre 2052 y 2074"
+        "pt": "entre 2054 e 2091",
+        "en": "between 2054 and 2091",
+        "es": "entre 2054 y 2091"
       },
       "frase": {
-        "pt": "No ritmo atual, o sétimo selo se rompe entre 2052 e 2074.",
-        "en": "At the current pace, the seventh seal breaks between 2052 and 2074.",
-        "es": "Al ritmo actual, el séptimo sello se rompe entre 2052 y 2074."
+        "pt": "No ritmo atual, o sétimo selo se rompe entre 2054 e 2091.",
+        "en": "At the current pace, the seventh seal breaks between 2054 and 2091.",
+        "es": "Al ritmo actual, el séptimo sello se rompe entre 2054 y 2091."
       },
       "explicacao": {
-        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,086 e 0,162 ponto por ano, o que leva o sétimo selo para entre 2052 e 2074. A data central, 2053, usa a inclinação do meio (0,155).",
-        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.086 and 0.162 points a year, which puts the seventh seal between 2052 and 2074. The central date, 2053, uses the middle slope (0.155).",
-        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,086 y 0,162 punto por año, lo que lleva el séptimo sello entre 2052 y 2074. La fecha central, 2053, usa la inclinación del medio (0,155)."
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,068 e 0,160 ponto por ano, o que leva o sétimo selo para entre 2054 e 2091. A data central, 2055, usa a inclinação do meio (0,153).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.068 and 0.160 points a year, which puts the seventh seal between 2054 and 2091. The central date, 2055, uses the middle slope (0.153).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,068 y 0,160 punto por año, lo que lleva el séptimo sello entre 2054 y 2091. La fecha central, 2055, usa la inclinación del medio (0,153)."
       }
     }
   }

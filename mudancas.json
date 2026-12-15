@@ -5,6 +5,26 @@
       "tipo": "dados",
       "data": "2026-12-15",
       "selos_antes": 4.12,
+      "selos_depois": 3.96,
+      "ano_setimo_selo_antes": 2053,
+      "ano_setimo_selo_depois": 2055,
+      "tendencia_antes": 0.155,
+      "tendencia_depois": 0.153,
+      "itens": [
+        {
+          "indicador": "morte.peste.mortes_infecciosas",
+          "novos_periodos": 2,
+          "ultimo_periodo": "2023-01-01",
+          "correcoes": 6,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": -0.16
+    },
+    {
+      "tipo": "dados",
+      "data": "2026-12-15",
+      "selos_antes": 4.12,
       "selos_depois": 4.12,
       "ano_setimo_selo_antes": 2053,
       "ano_setimo_selo_depois": 2053,
@@ -229,18 +249,18 @@
       "tendencia_depois": 0.137,
       "itens": [
         {
-          "indicador": "conquista.cves",
-          "novos_periodos": 0,
-          "ultimo_periodo": null,
-          "correcoes": 1,
-          "cavaleiro": "conquista"
-        },
-        {
           "indicador": "morte.ambiente.temperatura",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-10-01",
           "correcoes": 224,
           "cavaleiro": "morte"
+        },
+        {
+          "indicador": "conquista.cves",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 1,
+          "cavaleiro": "conquista"
         }
       ],
       "delta_selos": 0.0

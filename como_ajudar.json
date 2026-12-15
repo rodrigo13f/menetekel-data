@@ -1,0 +1,502 @@
+{
+  "revisado_em": "2026-12-15",
+  "titulo": {
+    "pt": "Como ajudar",
+    "en": "How to help",
+    "es": "Cómo ayudar"
+  },
+  "topo": {
+    "pt": "O índice mostra para onde vamos no ritmo atual. O ritmo depende de escolhas, inclusive as pequenas.",
+    "en": "The index shows where we are heading at the current pace. The pace depends on choices, including small ones.",
+    "es": "El índice muestra hacia dónde vamos al ritmo actual. El ritmo depende de decisiones, incluso las pequeñas."
+  },
+  "rodape": {
+    "pt": "Não somos consultoria. Confira cada instituição antes de doar. As indicações são revistas uma vez por ano, em janeiro, junto com a metodologia.",
+    "en": "We are not advisers. Check each organization before giving. These suggestions are reviewed once a year, in January, together with the methodology.",
+    "es": "No somos asesores. Revise cada institución antes de donar. Las sugerencias se revisan una vez al año, en enero, junto con la metodología."
+  },
+  "criterios_titulo": {
+    "pt": "Como escolhemos as instituições",
+    "en": "How we choose organizations",
+    "es": "Cómo elegimos las instituciones"
+  },
+  "criterios": [
+    {
+      "pt": "Sem fins lucrativos e sem ligação com partidos ou igrejas.",
+      "en": "Non-profit, with no ties to political parties or churches.",
+      "es": "Sin fines de lucro y sin vínculos con partidos ni iglesias."
+    },
+    {
+      "pt": "Contas publicadas e auditadas por auditor independente.",
+      "en": "Accounts published and audited by an independent auditor.",
+      "es": "Cuentas publicadas y auditadas por un auditor independiente."
+    },
+    {
+      "pt": "Avaliação independente (GiveWell, Giving Green ou Charity Navigator com 4 estrelas) ou mandato internacional (ONU, Cruz Vermelha).",
+      "en": "Independent evaluation (GiveWell, Giving Green or a 4-star Charity Navigator rating) or an international mandate (UN, Red Cross).",
+      "es": "Evaluación independiente (GiveWell, Giving Green o 4 estrellas en Charity Navigator) o mandato internacional (ONU, Cruz Roja)."
+    },
+    {
+      "pt": "Sem link de afiliado: o Mene Tekel não recebe nada por indicar.",
+      "en": "No affiliate links: Mene Tekel receives nothing for these suggestions.",
+      "es": "Sin enlaces de afiliado: Mene Tekel no recibe nada por recomendar."
+    }
+  ],
+  "rotulos": {
+    "acoes": {
+      "pt": "No dia a dia",
+      "en": "In everyday life",
+      "es": "En el día a día"
+    },
+    "instituicoes": {
+      "pt": "Quem faz isso em grande escala",
+      "en": "Who does this at scale",
+      "es": "Quién lo hace a gran escala"
+    },
+    "por_que": {
+      "pt": "Por que confiamos",
+      "en": "Why we trust it",
+      "es": "Por qué confiamos"
+    },
+    "visitar": {
+      "pt": "Visitar o site",
+      "en": "Visit website",
+      "es": "Visitar el sitio"
+    }
+  },
+  "ordem": [
+    "conquista",
+    "guerra",
+    "fome",
+    "morte"
+  ],
+  "cavaleiros": {
+    "conquista": {
+      "secoes": [
+        {
+          "tema": "conquista",
+          "titulo": {
+            "pt": "IA, ataques digitais e democracia",
+            "en": "AI, cyberattacks and democracy",
+            "es": "IA, ataques digitales y democracia"
+          },
+          "acoes": [
+            {
+              "pt": "Ative a verificação em duas etapas e deixe as atualizações automáticas ligadas. As falhas exploradas que medimos são fechadas justamente por atualizações.",
+              "en": "Turn on two-step verification and keep automatic updates on. The exploited flaws we measure are closed precisely by updates.",
+              "es": "Active la verificación en dos pasos y mantenga las actualizaciones automáticas. Las fallas explotadas que medimos se corrigen justamente con actualizaciones."
+            },
+            {
+              "pt": "Combine uma \"palavra-senha\" com a família contra golpes de voz e vídeo feitos com IA. Desconfie de qualquer pedido urgente de dinheiro.",
+              "en": "Agree on a \"safe word\" with your family against AI voice and video scams. Be wary of any urgent request for money.",
+              "es": "Acuerde una \"palabra clave\" con su familia contra estafas de voz y video hechas con IA. Desconfíe de cualquier pedido urgente de dinero."
+            },
+            {
+              "pt": "Confira a fonte antes de compartilhar e participe da vida cívica: vote, acompanhe e valorize imprensa, justiça e eleições independentes.",
+              "en": "Check the source before sharing and take part in civic life: vote, follow up, and value an independent press, courts and elections.",
+              "es": "Verifique la fuente antes de compartir y participe en la vida cívica: vote, dé seguimiento y valore una prensa, una justicia y unas elecciones independientes."
+            }
+          ],
+          "instituicoes": [
+            {
+              "nome": {
+                "pt": "ISRG / Let's Encrypt",
+                "en": "ISRG / Let's Encrypt",
+                "es": "ISRG / Let's Encrypt"
+              },
+              "o_que": {
+                "pt": "A organização sem fins lucrativos por trás do Let's Encrypt, que dá criptografia gratuita a mais de 500 milhões de sites.",
+                "en": "The non-profit behind Let's Encrypt, which gives free encryption to more than 500 million websites.",
+                "es": "La organización sin fines de lucro detrás de Let's Encrypt, que da cifrado gratuito a más de 500 millones de sitios."
+              },
+              "criterio": {
+                "pt": "Entidade sem fins lucrativos nos EUA (501(c)(3)), com relatório anual público.",
+                "en": "US non-profit (501(c)(3)) with a public annual report.",
+                "es": "Entidad sin fines de lucro en EE. UU. (501(c)(3)), con informe anual público."
+              },
+              "url": {
+                "pt": "https://www.abetterinternet.org/",
+                "en": "https://www.abetterinternet.org/",
+                "es": "https://www.abetterinternet.org/"
+              },
+              "evidencia": "https://www.abetterinternet.org/annual-reports/"
+            },
+            {
+              "nome": {
+                "pt": "Shadowserver Foundation",
+                "en": "Shadowserver Foundation",
+                "es": "Shadowserver Foundation"
+              },
+              "o_que": {
+                "pt": "O maior fornecedor do mundo de alertas gratuitos sobre ameaças digitais, usados por equipes nacionais de resposta a incidentes em 175 países.",
+                "en": "The world's largest provider of free cyber-threat alerts, used by national incident-response teams in 175 countries.",
+                "es": "El mayor proveedor del mundo de alertas gratuitas sobre amenazas digitales, usadas por equipos nacionales de respuesta a incidentes en 175 países."
+              },
+              "criterio": {
+                "pt": "Fundação sem fins lucrativos e sem atividade de lobby, nos EUA e na Holanda.",
+                "en": "Non-profit, non-lobbying foundation in the US and the Netherlands.",
+                "es": "Fundación sin fines de lucro y sin actividad de lobby, en EE. UU. y Países Bajos."
+              },
+              "url": {
+                "pt": "https://www.shadowserver.org/",
+                "en": "https://www.shadowserver.org/",
+                "es": "https://www.shadowserver.org/"
+              },
+              "evidencia": "https://www.shadowserver.org/who-we-are/"
+            }
+          ],
+          "sem_instituicao": {
+            "pt": "Na parte de democracia não indicamos instituição: não encontramos nenhuma reconhecida como apartidária em todos os países.",
+            "en": "For democracy we do not suggest an organization: we found none recognized as nonpartisan in every country.",
+            "es": "En el tema de democracia no recomendamos ninguna institución: no encontramos ninguna reconocida como apartidaria en todos los países."
+          }
+        }
+      ]
+    },
+    "guerra": {
+      "secoes": [
+        {
+          "tema": "guerra",
+          "titulo": {
+            "pt": "Conflitos, deslocados e armas",
+            "en": "Conflicts, displacement and weapons",
+            "es": "Conflictos, desplazados y armas"
+          },
+          "acoes": [
+            {
+              "pt": "Acolha quem chega: na sua cidade há refugiados precisando de aula de idioma, emprego e documentos.",
+              "en": "Welcome newcomers: in your city there are refugees who need language classes, jobs and paperwork help.",
+              "es": "Acoja a quien llega: en su ciudad hay refugiados que necesitan clases de idioma, empleo y documentos."
+            },
+            {
+              "pt": "Não compartilhe conteúdo que desumaniza um povo inteiro.",
+              "en": "Don't share content that dehumanizes an entire people.",
+              "es": "No comparta contenido que deshumaniza a un pueblo entero."
+            },
+            {
+              "pt": "Doe para quem atende todos os lados.",
+              "en": "Give to those who help people on every side.",
+              "es": "Done a quienes atienden a todos los lados."
+            }
+          ],
+          "instituicoes": [
+            {
+              "nome": {
+                "pt": "CICV (Comitê Internacional da Cruz Vermelha)",
+                "en": "ICRC (International Committee of the Red Cross)",
+                "es": "CICR (Comité Internacional de la Cruz Roja)"
+              },
+              "o_que": {
+                "pt": "Protege e socorre vítimas de guerra, de qualquer lado do conflito.",
+                "en": "Protects and assists victims of war, on any side of a conflict.",
+                "es": "Protege y asiste a las víctimas de la guerra, de cualquier lado del conflicto."
+              },
+              "criterio": {
+                "pt": "Mandato internacional dado pelas Convenções de Genebra; neutro e imparcial por princípio; publica relatório financeiro com parecer do auditor externo.",
+                "en": "International mandate under the Geneva Conventions; neutral and impartial by principle; publishes a financial report with the external auditor's opinion.",
+                "es": "Mandato internacional de los Convenios de Ginebra; neutral e imparcial por principio; publica un informe financiero con el dictamen del auditor externo."
+              },
+              "url": {
+                "pt": "https://www.icrc.org/pt",
+                "en": "https://www.icrc.org/en",
+                "es": "https://www.icrc.org/es"
+              },
+              "evidencia": "https://www.icrc.org/en/document/icrcs-funding-and-spending"
+            },
+            {
+              "nome": {
+                "pt": "ACNUR",
+                "en": "UNHCR",
+                "es": "ACNUR"
+              },
+              "o_que": {
+                "pt": "A agência da ONU para refugiados. Tem escritório no Brasil.",
+                "en": "The UN Refugee Agency.",
+                "es": "La Agencia de la ONU para los Refugiados."
+              },
+              "criterio": {
+                "pt": "Mandato da ONU; contas auditadas pela Junta de Auditores das Nações Unidas.",
+                "en": "UN mandate; accounts audited by the UN Board of Auditors.",
+                "es": "Mandato de la ONU; cuentas auditadas por la Junta de Auditores de las Naciones Unidas."
+              },
+              "url": {
+                "pt": "https://www.acnur.org/br",
+                "en": "https://www.unhcr.org/",
+                "es": "https://www.acnur.org/"
+              },
+              "evidencia": "https://www.unhcr.org/sites/default/files/2025-08/financial-report-audited-financial-statements-and-report-boa-advance-copy.pdf"
+            },
+            {
+              "nome": {
+                "pt": "Médicos Sem Fronteiras",
+                "en": "Doctors Without Borders (MSF)",
+                "es": "Médicos Sin Fronteras"
+              },
+              "o_que": {
+                "pt": "Leva atendimento médico a vítimas de guerras, epidemias e desastres em mais de 75 países.",
+                "en": "Brings medical care to victims of war, epidemics and disasters in more than 75 countries.",
+                "es": "Lleva atención médica a víctimas de guerras, epidemias y desastres en más de 75 países."
+              },
+              "criterio": {
+                "pt": "Contas da filial brasileira auditadas por auditor independente; 4 estrelas no Charity Navigator (filial dos EUA).",
+                "en": "4 stars on Charity Navigator (US section); Brazilian section accounts audited independently.",
+                "es": "4 estrellas en Charity Navigator (sección de EE. UU.); cuentas de la sección brasileña auditadas por auditor independiente."
+              },
+              "url": {
+                "pt": "https://www.msf.org.br/",
+                "en": "https://www.msf.org/",
+                "es": "https://www.msf.org/"
+              },
+              "evidencia": "https://www.charitynavigator.org/ein/133433452"
+            }
+          ]
+        }
+      ]
+    },
+    "fome": {
+      "secoes": [
+        {
+          "tema": "fome",
+          "titulo": {
+            "pt": "Fome e pobreza",
+            "en": "Hunger and poverty",
+            "es": "Hambre y pobreza"
+          },
+          "acoes": [
+            {
+              "pt": "Planeje as compras e aproveite as sobras.",
+              "en": "Plan your shopping and make use of leftovers.",
+              "es": "Planifique las compras y aproveche las sobras."
+            },
+            {
+              "pt": "Doe para o banco de alimentos da sua cidade.",
+              "en": "Give to your local food bank.",
+              "es": "Done al banco de alimentos de su ciudad."
+            }
+          ],
+          "instituicoes": [
+            {
+              "nome": {
+                "pt": "PMA (Programa Mundial de Alimentos)",
+                "en": "WFP (World Food Programme)",
+                "es": "PMA (Programa Mundial de Alimentos)"
+              },
+              "o_que": {
+                "pt": "A agência da ONU que leva comida a quem está em crise de fome, em guerras e desastres.",
+                "en": "The UN agency that brings food to people facing hunger crises, wars and disasters.",
+                "es": "La agencia de la ONU que lleva alimentos a quienes enfrentan crisis de hambre, guerras y desastres."
+              },
+              "criterio": {
+                "pt": "Mandato da ONU; o braço nos EUA tem 4 estrelas no Charity Navigator e o Selo Platina de Transparência da Candid.",
+                "en": "UN mandate; its US arm has 4 stars on Charity Navigator and Candid's Platinum Seal of Transparency.",
+                "es": "Mandato de la ONU; su rama en EE. UU. tiene 4 estrellas en Charity Navigator y el Sello Platino de Transparencia de Candid."
+              },
+              "url": {
+                "pt": "https://www.wfp.org/",
+                "en": "https://www.wfp.org/",
+                "es": "https://es.wfp.org/"
+              },
+              "evidencia": "https://wfpusa.org/news/world-food-program-usa-earns-top-scores-charity-rating-organizations"
+            },
+            {
+              "nome": {
+                "pt": "Helen Keller Intl",
+                "en": "Helen Keller Intl",
+                "es": "Helen Keller Intl"
+              },
+              "o_que": {
+                "pt": "Dá vitamina A a crianças pequenas, o que reduz mortes por desnutrição e doenças.",
+                "en": "Gives vitamin A to young children, reducing deaths from malnutrition and disease.",
+                "es": "Da vitamina A a niños pequeños, lo que reduce muertes por desnutrición y enfermedades."
+              },
+              "criterio": {
+                "pt": "Uma das quatro instituições mais recomendadas pela GiveWell.",
+                "en": "One of GiveWell's four Top Charities.",
+                "es": "Una de las cuatro instituciones más recomendadas por GiveWell."
+              },
+              "url": {
+                "pt": "https://helenkellerintl.org/",
+                "en": "https://helenkellerintl.org/",
+                "es": "https://helenkellerintl.org/"
+              },
+              "evidencia": "https://www.givewell.org/charities/top-charities"
+            }
+          ]
+        }
+      ]
+    },
+    "morte": {
+      "secoes": [
+        {
+          "tema": "peste",
+          "titulo": {
+            "pt": "Peste: epidemias e vacinas",
+            "en": "Pestilence: epidemics and vaccines",
+            "es": "Peste: epidemias y vacunas"
+          },
+          "acoes": [
+            {
+              "pt": "Mantenha as vacinas em dia, a sua e a das crianças. A vacinação é um dos nossos indicadores.",
+              "en": "Keep vaccinations up to date, yours and your children's. Vaccination is one of our indicators.",
+              "es": "Mantenga las vacunas al día, las suyas y las de los niños. La vacunación es uno de nuestros indicadores."
+            },
+            {
+              "pt": "Use antibiótico só com receita: o uso errado cria superbactérias.",
+              "en": "Use antibiotics only with a prescription: misuse creates superbugs.",
+              "es": "Use antibióticos solo con receta: el mal uso crea superbacterias."
+            },
+            {
+              "pt": "Se estiver doente, fique em casa.",
+              "en": "If you are sick, stay home.",
+              "es": "Si está enfermo, quédese en casa."
+            }
+          ],
+          "instituicoes": [
+            {
+              "nome": {
+                "pt": "GiveWell: Fundo das Melhores Instituições",
+                "en": "GiveWell Top Charities Fund",
+                "es": "GiveWell: Fondo de las Mejores Instituciones"
+              },
+              "o_que": {
+                "pt": "Reparte a doação entre quatro programas, entre eles os mosquiteiros contra malária da Against Malaria Foundation e o remédio preventivo da Malaria Consortium.",
+                "en": "Splits your gift among four programs, including the Against Malaria Foundation's bed nets and Malaria Consortium's preventive medicine.",
+                "es": "Reparte la donación entre cuatro programas, entre ellos los mosquiteros contra la malaria de Against Malaria Foundation y el medicamento preventivo de Malaria Consortium."
+              },
+              "criterio": {
+                "pt": "Avaliação independente da própria GiveWell, que publica toda a pesquisa e não cobra taxa.",
+                "en": "Independent evaluation by GiveWell, which publishes all its research and charges no fee.",
+                "es": "Evaluación independiente de GiveWell, que publica toda su investigación y no cobra comisión."
+              },
+              "url": {
+                "pt": "https://www.givewell.org/top-charities-fund",
+                "en": "https://www.givewell.org/top-charities-fund",
+                "es": "https://www.givewell.org/top-charities-fund"
+              },
+              "evidencia": "https://www.givewell.org/charities/top-charities"
+            },
+            {
+              "nome": {
+                "pt": "New Incentives",
+                "en": "New Incentives",
+                "es": "New Incentives"
+              },
+              "o_que": {
+                "pt": "Dá pequenos incentivos em dinheiro a famílias que levam as crianças para vacinar, no norte da Nigéria.",
+                "en": "Gives small cash incentives to families who bring their children to be vaccinated, in northern Nigeria.",
+                "es": "Da pequeños incentivos en dinero a familias que llevan a los niños a vacunar, en el norte de Nigeria."
+              },
+              "criterio": {
+                "pt": "Uma das quatro instituições mais recomendadas pela GiveWell.",
+                "en": "One of GiveWell's four Top Charities.",
+                "es": "Una de las cuatro instituciones más recomendadas por GiveWell."
+              },
+              "url": {
+                "pt": "https://www.newincentives.org/",
+                "en": "https://www.newincentives.org/",
+                "es": "https://www.newincentives.org/"
+              },
+              "evidencia": "https://www.givewell.org/charities/new-incentives"
+            },
+            {
+              "nome": {
+                "pt": "Médicos Sem Fronteiras",
+                "en": "Doctors Without Borders (MSF)",
+                "es": "Médicos Sin Fronteras"
+              },
+              "o_que": {
+                "pt": "Leva atendimento médico a vítimas de guerras, epidemias e desastres em mais de 75 países.",
+                "en": "Brings medical care to victims of war, epidemics and disasters in more than 75 countries.",
+                "es": "Lleva atención médica a víctimas de guerras, epidemias y desastres en más de 75 países."
+              },
+              "criterio": {
+                "pt": "Contas da filial brasileira auditadas por auditor independente; 4 estrelas no Charity Navigator (filial dos EUA).",
+                "en": "4 stars on Charity Navigator (US section); Brazilian section accounts audited independently.",
+                "es": "4 estrellas en Charity Navigator (sección de EE. UU.); cuentas de la sección brasileña auditadas por auditor independiente."
+              },
+              "url": {
+                "pt": "https://www.msf.org.br/",
+                "en": "https://www.msf.org/",
+                "es": "https://www.msf.org/"
+              },
+              "evidencia": "https://www.charitynavigator.org/ein/133433452"
+            }
+          ]
+        },
+        {
+          "tema": "ambiente",
+          "titulo": {
+            "pt": "Ambiente: clima, mar e natureza",
+            "en": "Environment: climate, sea and nature",
+            "es": "Ambiente: clima, mar y naturaleza"
+          },
+          "acoes": [
+            {
+              "pt": "Cadastre seu CEP no alerta da Defesa Civil: mande um SMS com o CEP para 40199.",
+              "en": "Sign up for your local emergency alerts.",
+              "es": "Regístrese en las alertas de emergencia de su región."
+            },
+            {
+              "pt": "Corte primeiro o que mais pesa: transporte, energia e alimentação.",
+              "en": "Cut what weighs most first: transport, energy and food.",
+              "es": "Recorte primero lo que más pesa: transporte, energía y alimentación."
+            },
+            {
+              "pt": "Plante espécies nativas.",
+              "en": "Plant native species.",
+              "es": "Plante especies nativas."
+            }
+          ],
+          "instituicoes": [
+            {
+              "nome": {
+                "pt": "Fundo da Giving Green",
+                "en": "Giving Green Fund",
+                "es": "Fondo de Giving Green"
+              },
+              "o_que": {
+                "pt": "Reparte a doação entre as organizações de clima com mais impacto, escolhidas pela pesquisa da Giving Green.",
+                "en": "Splits your gift among the highest-impact climate organizations chosen by Giving Green's research.",
+                "es": "Reparte la donación entre las organizaciones de clima de mayor impacto, elegidas por la investigación de Giving Green."
+              },
+              "criterio": {
+                "pt": "Avaliação independente da Giving Green, que publica toda a pesquisa.",
+                "en": "Independent evaluation by Giving Green, which publishes all its research.",
+                "es": "Evaluación independiente de Giving Green, que publica toda su investigación."
+              },
+              "url": {
+                "pt": "https://www.givinggreen.earth/giving-green-fund",
+                "en": "https://www.givinggreen.earth/giving-green-fund",
+                "es": "https://www.givinggreen.earth/giving-green-fund"
+              },
+              "evidencia": "https://www.givinggreen.earth/recommendations"
+            },
+            {
+              "nome": {
+                "pt": "Clean Air Task Force",
+                "en": "Clean Air Task Force",
+                "es": "Clean Air Task Force"
+              },
+              "o_que": {
+                "pt": "Trabalha por energia limpa e firme e por menos emissões na indústria.",
+                "en": "Works for clean, firm power and lower industrial emissions.",
+                "es": "Trabaja por energía limpia y firme y por menos emisiones en la industria."
+              },
+              "criterio": {
+                "pt": "Na lista de melhores organizações de clima da Giving Green pelo sétimo ano seguido (2026–2027).",
+                "en": "On Giving Green's list of top climate nonprofits for the seventh year in a row (2026–2027).",
+                "es": "En la lista de las mejores organizaciones de clima de Giving Green por séptimo año seguido (2026–2027)."
+              },
+              "url": {
+                "pt": "https://www.catf.us/",
+                "en": "https://www.catf.us/",
+                "es": "https://www.catf.us/"
+              },
+              "evidencia": "https://www.givinggreen.earth/recommendations"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

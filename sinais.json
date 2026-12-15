@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T09:15:36+00:00",
+ "atualizado_em": "2026-12-15T12:14:25+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -386,6 +386,27 @@
    }
   },
   {
+   "id": 232,
+   "data": "2026-12-03",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.temperatura",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Strongest El Niño on record set to last until at least March 2027",
+    "es": "El Niño más fuerte registrado durará al menos hasta marzo de 2027",
+    "pt": "El Niño mais forte já registrado deve durar até pelo menos março de 2027"
+   },
+   "resumo": {
+    "en": "The WMO says the current El Niño is the strongest since records began in 1950, with the Pacific up to 3.6 °C above normal. Its effects on heat, droughts and floods should continue through much of 2027.",
+    "es": "La OMM dice que El Niño actual es el más fuerte desde el inicio de los registros, en 1950, con el Pacífico hasta 3,6 °C por encima de lo normal. Sus efectos sobre calor, sequías e inundaciones seguirán buena parte de 2027.",
+    "pt": "A OMM diz que o El Niño atual é o mais forte desde o início dos registros, em 1950, com o Pacífico até 3,6 °C acima do normal. Os efeitos sobre calor, secas e enchentes devem seguir por boa parte de 2027."
+   },
+   "fonte": {
+    "nome": "OMM (Organização Meteorológica Mundial)",
+    "link": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
    "id": 37,
    "data": "2026-12-03",
    "cavaleiro": "morte",
@@ -425,6 +446,27 @@
    "fonte": {
     "nome": "OMS (Disease Outbreak News)",
     "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+   }
+  },
+  {
+   "id": 231,
+   "data": "2026-11-30",
+   "cavaleiro": "conquista",
+   "indicador": "conquista.incidentes",
+   "tom": "alerta",
+   "titulo": {
+    "en": "US confirms AI-agent attacks on governments and critical infrastructure",
+    "es": "EE. UU. confirma ataques con agentes de IA a gobiernos e infraestructura crítica",
+    "pt": "EUA confirmam ataques com agentes de IA a governos e infraestrutura crítica"
+   },
+   "resumo": {
+    "en": "The US cybersecurity agency (CISA) says it has responded to numerous incidents involving AI tools that automate intrusions, such as ARTEX, Cairn and PentAGI, at federal agencies, local governments and critical infrastructure.",
+    "es": "La agencia de ciberseguridad de EE. UU. (CISA) dice haber respondido a numerosos incidentes con herramientas de IA que automatizan intrusiones, como ARTEX, Cairn y PentAGI, en agencias federales, gobiernos locales e infraestructura crítica.",
+    "pt": "A agência de cibersegurança dos EUA (CISA) diz ter respondido a numerosos incidentes com ferramentas de IA que automatizam invasões, como ARTEX, Cairn e PentAGI, em órgãos federais, governos locais e infraestrutura crítica."
+   },
+   "fonte": {
+    "nome": "CISA (EUA)",
+    "link": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d"
    }
   },
   {

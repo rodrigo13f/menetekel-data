@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T09:15:27+00:00",
+ "atualizado_em": "2026-12-15T09:15:30+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -26,6 +26,27 @@
     }
    },
    {
+    "chave": "guerra.deslocados",
+    "indicador": "guerra.deslocados",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Pessoas deslocadas à força",
+     "en": "Forcibly displaced people",
+     "es": "Personas desplazadas por la fuerza"
+    },
+    "n": 3,
+    "ultimo": {
+     "id": 191,
+     "data": "2026-12-14",
+     "titulo": {
+      "en": "Violence in Sudan displaces more than 257,000 people",
+      "es": "La violencia en Sudán desplaza a más de 257.000 personas",
+      "pt": "Violência no Sudão desloca mais de 257 mil pessoas"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168997"
+    }
+   },
+   {
     "chave": "guerra.conflitos",
     "indicador": "guerra.conflitos",
     "cavaleiro": "guerra",
@@ -45,31 +66,31 @@
      },
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168998"
     }
-   },
-   {
-    "chave": "guerra.mortes_conflito",
-    "indicador": "guerra.mortes_conflito",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Mortes em conflitos armados",
-     "en": "Deaths in armed conflicts",
-     "es": "Muertes en conflictos armados"
-    },
-    "n": 2,
-    "ultimo": {
-     "id": 189,
-     "data": "2026-12-14",
-     "titulo": {
-      "en": "Human cost of Ukraine war reaches highest level since 2022",
-      "es": "El costo humano de la guerra en Ucrania alcanza su nivel más alto desde 2022",
-      "pt": "Custo humano da guerra na Ucrânia atinge maior nível desde 2022"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169001"
-    }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 191,
+   "data": "2026-12-14",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Violence in Sudan displaces more than 257,000 people",
+    "es": "La violencia en Sudán desplaza a más de 257.000 personas",
+    "pt": "Violência no Sudão desloca mais de 257 mil pessoas"
+   },
+   "resumo": {
+    "en": "Insecurity in Sudan’s Blue Nile state displaced more than 257,000 people this year, roughly half of them children, according to a UNICEF update.",
+    "es": "La inseguridad en el estado sudanés del Nilo Azul desplazó a más de 257.000 personas este año, aproximadamente la mitad de ellas niños, según una actualización de UNICEF.",
+    "pt": "A insegurança no estado do Nilo Azul deslocou mais de 257 mil pessoas neste ano, cerca da metade delas crianças, segundo atualização do UNICEF."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168997"
+   }
+  },
   {
    "id": 190,
    "data": "2026-12-14",

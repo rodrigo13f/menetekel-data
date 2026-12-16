@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T12:14:25+00:00",
+ "atualizado_em": "2026-12-16T09:15:26+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -13,16 +13,37 @@
      "en": "International public health emergencies",
      "es": "Emergencias de salud pública internacionales"
     },
+    "n": 5,
+    "ultimo": {
+     "id": 278,
+     "data": "2026-12-15",
+     "titulo": {
+      "en": "WHO recorded 401 acute public health events in 2025",
+      "es": "La OMS registró 401 eventos agudos de salud pública en 2025",
+      "pt": "OMS registrou 401 eventos agudos de saúde pública em 2025"
+     },
+     "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+    }
+   },
+   {
+    "chave": "guerra.conflitos",
+    "indicador": "guerra.conflitos",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Conflitos armados ativos",
+     "en": "Active armed conflicts",
+     "es": "Conflictos armados activos"
+    },
     "n": 4,
     "ultimo": {
-     "id": 115,
-     "data": "2026-12-11",
+     "id": 237,
+     "data": "2026-12-15",
      "titulo": {
-      "en": "Ebola outbreak tops 13,000 confirmed cases in DR Congo",
-      "es": "Brote de ébola supera los 13.000 casos confirmados en la RDC",
-      "pt": "Surto de Ebola supera 13 mil casos confirmados na RDC"
+      "en": "UN finds Russia imposed curriculum on children in occupied areas",
+      "es": "La ONU concluye que Rusia impuso un currículo a niños en zonas ocupadas",
+      "pt": "ONU conclui que Rússia impôs currículo a crianças em áreas ocupadas"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169007"
     }
    },
    {
@@ -45,31 +66,52 @@
      },
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168997"
     }
-   },
-   {
-    "chave": "guerra.conflitos",
-    "indicador": "guerra.conflitos",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Conflitos armados ativos",
-     "en": "Active armed conflicts",
-     "es": "Conflictos armados activos"
-    },
-    "n": 3,
-    "ultimo": {
-     "id": 190,
-     "data": "2026-12-14",
-     "titulo": {
-      "en": "UN reports intensifying Russian attacks in Ukraine",
-      "es": "La ONU informa de una intensificación de los ataques rusos en Ucrania",
-      "pt": "ONU relata intensificação de ataques russos na Ucrânia"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168998"
-    }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 278,
+   "data": "2026-12-15",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
+   "titulo": {
+    "en": "WHO recorded 401 acute public health events in 2025",
+    "es": "La OMS registró 401 eventos agudos de salud pública en 2025",
+    "pt": "OMS registrou 401 eventos agudos de saúde pública em 2025"
+   },
+   "resumo": {
+    "en": "In 2025, WHO received reports of 401 acute public health events under the International Health Regulations. Infectious diseases accounted for nearly 80% of the events.",
+    "es": "En 2025, la OMS recibió informes de 401 eventos agudos de salud pública bajo el Reglamento Sanitario Internacional. Las enfermedades infecciosas representaron casi el 80% de los eventos.",
+    "pt": "Em 2025, a OMS recebeu relatos de 401 eventos agudos de saúde pública sob o Regulamento Sanitário Internacional. Doenças infecciosas representaram quase 80% dos eventos."
+   },
+   "fonte": {
+    "nome": "OMS (Disease Outbreak News)",
+    "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+   }
+  },
+  {
+   "id": 237,
+   "data": "2026-12-15",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN finds Russia imposed curriculum on children in occupied areas",
+    "es": "La ONU concluye que Rusia impuso un currículo a niños en zonas ocupadas",
+    "pt": "ONU conclui que Rússia impôs currículo a crianças em áreas ocupadas"
+   },
+   "resumo": {
+    "en": "An independent UN inquiry found that Russia imposed a curriculum, including patriotic and military education, on Ukrainian children in occupied areas, constituting persecution as a crime against humanity.",
+    "es": "Una investigación independiente de la ONU concluyó que Rusia impuso a niños ucranianos en zonas ocupadas un currículo con educación patriótica y militar, lo que constituyó persecución como crimen de lesa humanidad.",
+    "pt": "Uma investigação independente da ONU concluiu que a Rússia impôs a crianças ucranianas em áreas ocupadas um currículo com educação patriótica e militar, caracterizando perseguição como crime contra a humanidade."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169007"
+   }
+  },
   {
    "id": 191,
    "data": "2026-12-14",

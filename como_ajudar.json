@@ -1,9 +1,14 @@
 {
   "revisado_em": "2026-12-15",
   "titulo": {
-    "pt": "Como ajudar",
-    "en": "How to help",
-    "es": "Cómo ayudar"
+    "pt": "Como agir",
+    "en": "Take action",
+    "es": "Cómo actuar"
+  },
+  "subtitulo": {
+    "pt": "Para se proteger e para ajudar",
+    "en": "To protect yourself and to help",
+    "es": "Para protegerse y para ayudar"
   },
   "topo": {
     "pt": "O índice mostra para onde vamos no ritmo atual. O ritmo depende de escolhas, inclusive as pequenas.",
@@ -47,6 +52,16 @@
       "pt": "No dia a dia",
       "en": "In everyday life",
       "es": "En el día a día"
+    },
+    "proteger": {
+      "pt": "Para se proteger",
+      "en": "To protect yourself",
+      "es": "Para protegerse"
+    },
+    "ajudar": {
+      "pt": "Para ajudar",
+      "en": "To help",
+      "es": "Para ayudar"
     },
     "instituicoes": {
       "pt": "Quem faz isso em grande escala",
@@ -143,6 +158,43 @@
                 "es": "https://www.shadowserver.org/"
               },
               "evidencia": "https://www.shadowserver.org/who-we-are/"
+            }
+          ],
+          "grupos": [
+            {
+              "tipo": "proteger",
+              "titulo": {
+                "pt": "Para se proteger",
+                "en": "To protect yourself",
+                "es": "Para protegerse"
+              },
+              "acoes": [
+                {
+                  "pt": "Ative a verificação em duas etapas e deixe as atualizações automáticas ligadas. As falhas exploradas que medimos são fechadas justamente por atualizações.",
+                  "en": "Turn on two-step verification and keep automatic updates on. The exploited flaws we measure are closed precisely by updates.",
+                  "es": "Active la verificación en dos pasos y mantenga las actualizaciones automáticas. Las fallas explotadas que medimos se corrigen justamente con actualizaciones."
+                },
+                {
+                  "pt": "Combine uma \"palavra-senha\" com a família contra golpes de voz e vídeo feitos com IA. Desconfie de qualquer pedido urgente de dinheiro.",
+                  "en": "Agree on a \"safe word\" with your family against AI voice and video scams. Be wary of any urgent request for money.",
+                  "es": "Acuerde una \"palabra clave\" con su familia contra estafas de voz y video hechas con IA. Desconfíe de cualquier pedido urgente de dinero."
+                }
+              ]
+            },
+            {
+              "tipo": "ajudar",
+              "titulo": {
+                "pt": "Para ajudar",
+                "en": "To help",
+                "es": "Para ayudar"
+              },
+              "acoes": [
+                {
+                  "pt": "Confira a fonte antes de compartilhar e participe da vida cívica: vote, acompanhe e valorize imprensa, justiça e eleições independentes.",
+                  "en": "Check the source before sharing and take part in civic life: vote, follow up, and value an independent press, courts and elections.",
+                  "es": "Verifique la fuente antes de compartir y participe en la vida cívica: vote, dé seguimiento y valore una prensa, una justicia y unas elecciones independientes."
+                }
+              ]
             }
           ],
           "sem_instituicao": {
@@ -249,6 +301,33 @@
               },
               "evidencia": "https://www.charitynavigator.org/ein/133433452"
             }
+          ],
+          "grupos": [
+            {
+              "tipo": "ajudar",
+              "titulo": {
+                "pt": "Para ajudar",
+                "en": "To help",
+                "es": "Para ayudar"
+              },
+              "acoes": [
+                {
+                  "pt": "Acolha quem chega: na sua cidade há refugiados precisando de aula de idioma, emprego e documentos.",
+                  "en": "Welcome newcomers: in your city there are refugees who need language classes, jobs and paperwork help.",
+                  "es": "Acoja a quien llega: en su ciudad hay refugiados que necesitan clases de idioma, empleo y documentos."
+                },
+                {
+                  "pt": "Não compartilhe conteúdo que desumaniza um povo inteiro.",
+                  "en": "Don't share content that dehumanizes an entire people.",
+                  "es": "No comparta contenido que deshumaniza a un pueblo entero."
+                },
+                {
+                  "pt": "Doe para quem atende todos os lados.",
+                  "en": "Give to those who help people on every side.",
+                  "es": "Done a quienes atienden a todos los lados."
+                }
+              ]
+            }
           ]
         }
       ]
@@ -320,6 +399,28 @@
                 "es": "https://helenkellerintl.org/"
               },
               "evidencia": "https://www.givewell.org/charities/top-charities"
+            }
+          ],
+          "grupos": [
+            {
+              "tipo": "ajudar",
+              "titulo": {
+                "pt": "Para ajudar",
+                "en": "To help",
+                "es": "Para ayudar"
+              },
+              "acoes": [
+                {
+                  "pt": "Planeje as compras e aproveite as sobras.",
+                  "en": "Plan your shopping and make use of leftovers.",
+                  "es": "Planifique las compras y aproveche las sobras."
+                },
+                {
+                  "pt": "Doe para o banco de alimentos da sua cidade.",
+                  "en": "Give to your local food bank.",
+                  "es": "Done al banco de alimentos de su ciudad."
+                }
+              ]
             }
           ]
         }
@@ -421,6 +522,43 @@
               },
               "evidencia": "https://www.charitynavigator.org/ein/133433452"
             }
+          ],
+          "grupos": [
+            {
+              "tipo": "proteger",
+              "titulo": {
+                "pt": "Para se proteger",
+                "en": "To protect yourself",
+                "es": "Para protegerse"
+              },
+              "acoes": [
+                {
+                  "pt": "Mantenha as vacinas em dia, a sua e a das crianças. A vacinação é um dos nossos indicadores.",
+                  "en": "Keep vaccinations up to date, yours and your children's. Vaccination is one of our indicators.",
+                  "es": "Mantenga las vacunas al día, las suyas y las de los niños. La vacunación es uno de nuestros indicadores."
+                },
+                {
+                  "pt": "Use antibiótico só com receita: o uso errado cria superbactérias.",
+                  "en": "Use antibiotics only with a prescription: misuse creates superbugs.",
+                  "es": "Use antibióticos solo con receta: el mal uso crea superbacterias."
+                }
+              ]
+            },
+            {
+              "tipo": "ajudar",
+              "titulo": {
+                "pt": "Para ajudar",
+                "en": "To help",
+                "es": "Para ayudar"
+              },
+              "acoes": [
+                {
+                  "pt": "Se estiver doente, fique em casa.",
+                  "en": "If you are sick, stay home.",
+                  "es": "Si está enfermo, quédese en casa."
+                }
+              ]
+            }
           ]
         },
         {
@@ -493,6 +631,43 @@
                 "es": "https://www.catf.us/"
               },
               "evidencia": "https://www.givinggreen.earth/recommendations"
+            }
+          ],
+          "grupos": [
+            {
+              "tipo": "proteger",
+              "titulo": {
+                "pt": "Para se proteger",
+                "en": "To protect yourself",
+                "es": "Para protegerse"
+              },
+              "acoes": [
+                {
+                  "pt": "Cadastre seu CEP no alerta da Defesa Civil: mande um SMS com o CEP para 40199.",
+                  "en": "Sign up for your local emergency alerts.",
+                  "es": "Regístrese en las alertas de emergencia de su región."
+                }
+              ]
+            },
+            {
+              "tipo": "ajudar",
+              "titulo": {
+                "pt": "Para ajudar",
+                "en": "To help",
+                "es": "Para ayudar"
+              },
+              "acoes": [
+                {
+                  "pt": "Corte primeiro o que mais pesa: transporte, energia e alimentação.",
+                  "en": "Cut what weighs most first: transport, energy and food.",
+                  "es": "Recorte primero lo que más pesa: transporte, energía y alimentación."
+                },
+                {
+                  "pt": "Plante espécies nativas.",
+                  "en": "Plant native species.",
+                  "es": "Plante especies nativas."
+                }
+              ]
             }
           ]
         }

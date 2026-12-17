@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T09:15:29+00:00",
+ "atualizado_em": "2026-12-17T09:15:25+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -26,6 +26,27 @@
     }
    },
    {
+    "chave": "guerra.deslocados",
+    "indicador": "guerra.deslocados",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Pessoas deslocadas à força",
+     "en": "Forcibly displaced people",
+     "es": "Personas desplazadas por la fuerza"
+    },
+    "n": 4,
+    "ultimo": {
+     "id": 282,
+     "data": "2026-12-16",
+     "titulo": {
+      "en": "Haiti: over 30,000 displaced in two weeks of violence",
+      "es": "Haití: más de 30.000 desplazados en dos semanas de violencia",
+      "pt": "Haiti: mais de 30 mil deslocados em duas semanas de violência"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+    }
+   },
+   {
     "chave": "guerra.conflitos",
     "indicador": "guerra.conflitos",
     "cavaleiro": "guerra",
@@ -45,31 +66,52 @@
      },
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169007"
     }
-   },
-   {
-    "chave": "guerra.deslocados",
-    "indicador": "guerra.deslocados",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Pessoas deslocadas à força",
-     "en": "Forcibly displaced people",
-     "es": "Personas desplazadas por la fuerza"
-    },
-    "n": 3,
-    "ultimo": {
-     "id": 191,
-     "data": "2026-12-14",
-     "titulo": {
-      "en": "Violence in Sudan displaces more than 257,000 people",
-      "es": "La violencia en Sudán desplaza a más de 257.000 personas",
-      "pt": "Violência no Sudão desloca mais de 257 mil pessoas"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168997"
-    }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 310,
+   "data": "2026-12-16",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.mortes_infecciosas",
+   "tom": "esperanca",
+   "titulo": {
+    "en": "Bhutan certified malaria-free by WHO",
+    "es": "La OMS certifica a Bután como país libre de malaria",
+    "pt": "Butão é certificado pela OMS como livre de malária"
+   },
+   "resumo": {
+    "en": "The World Health Organization certified Bhutan as malaria-free, after decades of the country's commitment to tackling the disease.",
+    "es": "La Organización Mundial de la Salud certificó a Bután como país libre de malaria, tras décadas de compromiso del país para combatir la enfermedad.",
+    "pt": "A Organização Mundial da Saúde certificou o Butão como livre de malária, após décadas de compromisso do país no combate à doença."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169011"
+   }
+  },
+  {
+   "id": 282,
+   "data": "2026-12-16",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Haiti: over 30,000 displaced in two weeks of violence",
+    "es": "Haití: más de 30.000 desplazados en dos semanas de violencia",
+    "pt": "Haiti: mais de 30 mil deslocados em duas semanas de violência"
+   },
+   "resumo": {
+    "en": "Preliminary UN figures indicate that more than 30,000 people have fled violence in the Port-au-Prince area since November 30. Thousands remain stranded in Carrefour, where an anti-gang operation killed nearly 300 people in nine days.",
+    "es": "Cifras preliminares de la ONU indican que más de 30.000 personas huyeron de la violencia en la zona de Puerto Príncipe desde el 30 de noviembre. Miles siguen varadas en Carrefour, donde una operación contra pandillas mató a casi 300 personas en nueve días.",
+    "pt": "Números preliminares da ONU indicam que mais de 30 mil pessoas fugiram da violência na região de Porto Príncipe desde 30 de novembro. Milhares seguem retidas em Carrefour, onde uma operação contra gangues matou quase 300 pessoas em nove dias."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+   }
+  },
   {
    "id": 278,
    "data": "2026-12-15",

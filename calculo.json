@@ -1055,11 +1055,11 @@
         "es": "CO₂ en la atmósfera"
       },
       "fonte": "NOAA Global Monitoring Laboratory e Scripps",
-      "nota": 8.76,
+      "nota": 8.77,
       "peso": 0.5,
       "peso_cheio": 0.5,
       "peso_no_cavaleiro": 0.0833,
-      "contribuicao": 0.73,
+      "contribuicao": 0.731,
       "informativo": false,
       "estimado": false,
       "escala_log": false,
@@ -1070,23 +1070,23 @@
         "es": "promedio de los meses del año"
       },
       "ultimo_dado_texto": {
-        "pt": "outubro de 2026",
-        "en": "October 2026",
-        "es": "octubre de 2026"
+        "pt": "novembro de 2026",
+        "en": "November 2026",
+        "es": "noviembre de 2026"
       },
       "avisos": [],
-      "valor": 428.974,
+      "valor": 429.17,
       "valor_formatado": {
-        "pt": "429,0 ppm de CO₂",
-        "en": "429.0 ppm of CO₂",
-        "es": "429,0 ppm de CO₂"
+        "pt": "429,2 ppm de CO₂",
+        "en": "429.2 ppm of CO₂",
+        "es": "429,2 ppm de CO₂"
       },
       "piso": 280.0,
       "teto": 450.0,
       "formula": {
-        "pt": "(429,0 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,76",
-        "en": "(429.0 − 280.0) ÷ (450.0 − 280.0) × 10 = 8.76",
-        "es": "(429,0 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,76"
+        "pt": "(429,2 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,77",
+        "en": "(429.2 − 280.0) ÷ (450.0 − 280.0) × 10 = 8.77",
+        "es": "(429,2 − 280,0) ÷ (450,0 − 280,0) × 10 = 8,77"
       }
     },
     {
@@ -1431,9 +1431,9 @@
           "nota": 8.46,
           "peso": 0.5,
           "formula": {
-            "pt": "(9,37 × 1,0 + 8,76 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46",
-            "en": "(9.37 × 1.0 + 8.76 × 0.5 + 7.13 × 0.5 + 8.05 × 1.0) ÷ 3.0 = 8.46",
-            "es": "(9,37 × 1,0 + 8,76 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46"
+            "pt": "(9,37 × 1,0 + 8,77 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46",
+            "en": "(9.37 × 1.0 + 8.77 × 0.5 + 7.13 × 0.5 + 8.05 × 1.0) ÷ 3.0 = 8.46",
+            "es": "(9,37 × 1,0 + 8,77 × 0,5 + 7,13 × 0,5 + 8,05 × 1,0) ÷ 3,0 = 8,46"
           }
         },
         {
@@ -1460,10 +1460,10 @@
     }
   ],
   "total": {
-    "base": 6.0952,
+    "base": 6.0954,
     "interacao": 0.7005,
     "fator": 1.2,
-    "total": 5.6631,
+    "total": 5.6633,
     "interacoes": [
       {
         "a": "guerra",
@@ -1491,7 +1491,7 @@
         "a": "fome",
         "b": "morte",
         "coeficiente": 0.04,
-        "termo": 0.1062,
+        "termo": 0.1063,
         "formula": {
           "pt": "0,04 × 4,80 × 5,53 ÷ 10 = 0,106",
           "en": "0.04 × 4.80 × 5.53 ÷ 10 = 0.106",
@@ -1527,9 +1527,9 @@
       "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 6,10"
     },
     "formula": {
-      "pt": "(6,10 + 0,700) ÷ 1,20 = 5,66",
-      "en": "(6.10 + 0.700) ÷ 1.20 = 5.66",
-      "es": "(6,10 + 0,700) ÷ 1,20 = 5,66"
+      "pt": "(6,10 + 0,701) ÷ 1,20 = 5,66",
+      "en": "(6.10 + 0.701) ÷ 1.20 = 5.66",
+      "es": "(6,10 + 0,701) ÷ 1,20 = 5,66"
     }
   },
   "selos": {
@@ -1590,9 +1590,9 @@
         "es": "Al ritmo actual, el séptimo sello se rompe entre 2054 y 2091."
       },
       "explicacao": {
-        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,068 e 0,160 ponto por ano, o que leva o sétimo selo para entre 2054 e 2091. A data central, 2055, usa a inclinação do meio (0,153).",
-        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.068 and 0.160 points a year, which puts the seventh seal between 2054 and 2091. The central date, 2055, uses the middle slope (0.153).",
-        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,068 y 0,160 punto por año, lo que lleva el séptimo sello entre 2054 y 2091. La fecha central, 2055, usa la inclinación del medio (0,153)."
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,068 e 0,161 ponto por ano, o que leva o sétimo selo para entre 2054 e 2091. A data central, 2055, usa a inclinação do meio (0,153).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.068 and 0.161 points a year, which puts the seventh seal between 2054 and 2091. The central date, 2055, uses the middle slope (0.153).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,068 y 0,161 punto por año, lo que lleva el séptimo sello entre 2054 y 2091. La fecha central, 2055, usa la inclinación del medio (0,153)."
       }
     }
   }

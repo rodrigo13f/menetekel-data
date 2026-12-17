@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-17",
   "anos": [
     {
       "ano": 1990,
@@ -456,9 +456,9 @@
         "es": "La serie empieza en 1993, con 0,810 en el Red List Index; el dato oficial más reciente, de 2025, es 0,740 en el Red List Index. El peor año fue 2025 (nota 9,37) y el mejor, 1994 (6,85). Desde 2021, empeoró: la nota subió de 9,01 a 9,37. El valor de 2026 es estimado: la fuente aún no publicó el dato del año."
       },
       "morte.ambiente.co2": {
-        "pt": "A série começa em 1990, com 354,5 ppm de CO₂; o dado oficial mais recente, de 2026, é 429,0 ppm de CO₂. O pior ano foi 2026 (nota 8,76) e o melhor, 1990 (4,38). Desde 2021, piorou: a nota subiu de 8,02 para 8,76.",
-        "en": "The series starts in 1990, at 354.5 ppm of CO₂; the latest official figure, for 2026, is 429.0 ppm of CO₂. The worst year was 2026 (score 8.76) and the best, 1990 (4.38). Since 2021, it has worsened: the score rose from 8.02 to 8.76.",
-        "es": "La serie empieza en 1990, con 354,5 ppm de CO₂; el dato oficial más reciente, de 2026, es 429,0 ppm de CO₂. El peor año fue 2026 (nota 8,76) y el mejor, 1990 (4,38). Desde 2021, empeoró: la nota subió de 8,02 a 8,76."
+        "pt": "A série começa em 1990, com 354,5 ppm de CO₂; o dado oficial mais recente, de 2026, é 429,2 ppm de CO₂. O pior ano foi 2026 (nota 8,77) e o melhor, 1990 (4,38). Desde 2021, piorou: a nota subiu de 8,02 para 8,77.",
+        "en": "The series starts in 1990, at 354.5 ppm of CO₂; the latest official figure, for 2026, is 429.2 ppm of CO₂. The worst year was 2026 (score 8.77) and the best, 1990 (4.38). Since 2021, it has worsened: the score rose from 8.02 to 8.77.",
+        "es": "La serie empieza en 1990, con 354,5 ppm de CO₂; el dato oficial más reciente, de 2026, es 429,2 ppm de CO₂. El peor año fue 2026 (nota 8,77) y el mejor, 1990 (4,38). Desde 2021, empeoró: la nota subió de 8,02 a 8,77."
       },
       "morte.ambiente.desastres": {
         "pt": "A série começa em 1990, com nota 2,80; em 2025, a nota é 1,59. O pior ano foi 2002 (nota 8,00) e o melhor, 2021 (0,00). Desde 2021, piorou: a nota subiu de 0,00 para 1,59. O valor de 2026 é estimado: a fonte ainda não publicou o dado do ano. Este indicador é só informativo: aparece no site, mas não entra na conta. A licença da fonte não permite republicar os valores; mostramos só a nota.",
@@ -2015,7 +2015,7 @@
       },
       {
         "ano": 1975,
-        "valor": 331.129,
+        "valor": 331.128,
         "nota": 3.01
       },
       {
@@ -2030,12 +2030,12 @@
       },
       {
         "ano": 1978,
-        "valor": 335.414,
+        "valor": 335.415,
         "nota": 3.26
       },
       {
         "ano": 1979,
-        "valor": 336.836,
+        "valor": 336.835,
         "nota": 3.34
       },
       {
@@ -2060,7 +2060,7 @@
       },
       {
         "ano": 1984,
-        "valor": 344.868,
+        "valor": 344.869,
         "nota": 3.82
       },
       {
@@ -2070,7 +2070,7 @@
       },
       {
         "ano": 1986,
-        "valor": 347.607,
+        "valor": 347.608,
         "nota": 3.98
       },
       {

@@ -190,7 +190,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 1998,guerra.mortes_conflito,guerra,1.020059,3.9089,0
 1998,guerra.ogivas,guerra,35387.0,4.8142,0
 1998,morte.ambiente.biodiversidade,morte,0.8,7.2072,0
-1998,morte.ambiente.co2,morte,366.84,5.1082,0
+1998,morte.ambiente.co2,morte,366.83916666666664,5.1082,0
 1998,morte.ambiente.desastres,morte,,4.7317,0
 1998,morte.ambiente.mar,morte,-9.15123018315972,4.7712,0
 1998,morte.ambiente.temperatura,morte,0.6083333333333333,4.5417,0
@@ -366,7 +366,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2006,guerra.mortes_conflito,guerra,0.41846368,2.4092,0
 2006,guerra.ogivas,guerra,27061.0,3.6815,0
 2006,morte.ambiente.biodiversidade,morte,0.79,7.5676,0
-2006,morte.ambiente.co2,morte,382.08916666666664,6.0052,0
+2006,morte.ambiente.co2,morte,382.09,6.0053,0
 2006,morte.ambiente.desastres,morte,,6.5952,0
 2006,morte.ambiente.mar,morte,14.838990983506948,5.3710,0
 2006,morte.ambiente.temperatura,morte,0.6441666666666667,4.7208,0
@@ -388,7 +388,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2007,guerra.mortes_conflito,guerra,0.42452672,2.4334,0
 2007,guerra.ogivas,guerra,25533.0,3.4736,0
 2007,morte.ambiente.biodiversidade,morte,0.79,7.5676,0
-2007,morte.ambiente.co2,morte,384.02416666666664,6.1191,0
+2007,morte.ambiente.co2,morte,384.02500000000003,6.1191,0
 2007,morte.ambiente.desastres,morte,,3.1403,0
 2007,morte.ambiente.mar,morte,15.88385319184028,5.3971,0
 2007,morte.ambiente.temperatura,morte,0.6675,4.8375,0
@@ -520,7 +520,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2013,guerra.mortes_conflito,guerra,1.5785581,4.6438,0
 2013,guerra.ogivas,guerra,17680.0,2.4052,0
 2013,morte.ambiente.biodiversidade,morte,0.77,8.2883,0
-2013,morte.ambiente.co2,morte,396.7375,6.8669,0
+2013,morte.ambiente.co2,morte,396.7366666666667,6.8669,0
 2013,morte.ambiente.desastres,morte,,3.0210,0
 2013,morte.ambiente.mar,morte,36.44776581684028,5.9112,0
 2013,morte.ambiente.temperatura,morte,0.6783333333333333,4.8917,0
@@ -740,7 +740,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2023,guerra.mortes_conflito,guerra,2.0993817,5.1237,0
 2023,guerra.ogivas,guerra,12512.0,1.7022,0
 2023,morte.ambiente.biodiversidade,morte,0.75,9.0090,0
-2023,morte.ambiente.co2,morte,421.08166666666665,8.2989,0
+2023,morte.ambiente.co2,morte,421.0825,8.2990,0
 2023,morte.ambiente.desastres,morte,,1.1033,0
 2023,morte.ambiente.mar,morte,75.56440181684029,6.8891,0
 2023,morte.ambiente.temperatura,morte,1.1683333333333332,7.3417,0
@@ -762,7 +762,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2024,guerra.mortes_conflito,guerra,2.2978184,5.2757,0
 2024,guerra.ogivas,guerra,12121.0,1.6490,0
 2024,morte.ambiente.biodiversidade,morte,0.75,9.0090,0
-2024,morte.ambiente.co2,morte,424.6066666666666,8.5063,0
+2024,morte.ambiente.co2,morte,424.60833333333335,8.5064,0
 2024,morte.ambiente.desastres,morte,,1.4454,0
 2024,morte.ambiente.mar,morte,79.19175806684028,6.9798,0
 2024,morte.ambiente.temperatura,morte,1.2816666666666665,7.9083,0
@@ -784,7 +784,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2025,guerra.mortes_conflito,guerra,2.9795194,5.7129,0
 2025,guerra.ogivas,guerra,12241.0,1.6653,0
 2025,morte.ambiente.biodiversidade,morte,0.74,9.3694,0
-2025,morte.ambiente.co2,morte,427.34916666666663,8.6676,0
+2025,morte.ambiente.co2,morte,427.34833333333336,8.6675,0
 2025,morte.ambiente.desastres,morte,,1.5929,0
 2025,morte.ambiente.mar,morte,79.50598156684028,6.9876,0
 2025,morte.ambiente.temperatura,morte,1.1858333333333333,7.4292,0
@@ -806,7 +806,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2026,guerra.mortes_conflito,guerra,2.9795194,5.7129,1
 2026,guerra.ogivas,guerra,12187.0,1.6580,0
 2026,morte.ambiente.biodiversidade,morte,0.74,9.3694,1
-2026,morte.ambiente.co2,morte,428.974,8.7632,0
+2026,morte.ambiente.co2,morte,429.17,8.7747,0
 2026,morte.ambiente.desastres,morte,,1.5929,1
 2026,morte.ambiente.mar,morte,85.31249169184028,7.1328,0
 2026,morte.ambiente.temperatura,morte,1.309090909090909,8.0455,0

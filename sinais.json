@@ -1,9 +1,30 @@
 {
- "atualizado_em": "2026-12-17T09:15:27+00:00",
+ "atualizado_em": "2026-12-18T09:15:26+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
   "temas": [
+   {
+    "chave": "guerra.conflitos",
+    "indicador": "guerra.conflitos",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Conflitos armados ativos",
+     "en": "Active armed conflicts",
+     "es": "Conflictos armados activos"
+    },
+    "n": 6,
+    "ultimo": {
+     "id": 334,
+     "data": "2026-12-17",
+     "titulo": {
+      "en": "UN warns of humanitarian catastrophe in Yemen’s Taiz",
+      "es": "La ONU alerta de una catástrofe humanitaria en Taiz, Yemen",
+      "pt": "ONU alerta para catástrofe humanitária em Taiz, no Iêmen"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+    }
+   },
    {
     "chave": "morte.peste.emergencias",
     "indicador": "morte.peste.emergencias",
@@ -45,31 +66,73 @@
      },
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169018"
     }
-   },
-   {
-    "chave": "guerra.conflitos",
-    "indicador": "guerra.conflitos",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Conflitos armados ativos",
-     "en": "Active armed conflicts",
-     "es": "Conflictos armados activos"
-    },
-    "n": 4,
-    "ultimo": {
-     "id": 237,
-     "data": "2026-12-15",
-     "titulo": {
-      "en": "UN finds Russia imposed curriculum on children in occupied areas",
-      "es": "La ONU concluye que Rusia impuso un currículo a niños en zonas ocupadas",
-      "pt": "ONU conclui que Rússia impôs currículo a crianças em áreas ocupadas"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169007"
-    }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 334,
+   "data": "2026-12-17",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN warns of humanitarian catastrophe in Yemen’s Taiz",
+    "es": "La ONU alerta de una catástrofe humanitaria en Taiz, Yemen",
+    "pt": "ONU alerta para catástrofe humanitária em Taiz, no Iêmen"
+   },
+   "resumo": {
+    "en": "The UN human rights chief warned that civilians in Taiz City are on the brink of a humanitarian catastrophe. About one million people are effectively trapped in a war zone.",
+    "es": "El jefe de derechos humanos de la ONU advirtió que la población civil de Taiz está al borde de una catástrofe humanitaria. Cerca de un millón de personas están efectivamente atrapadas en una zona de guerra.",
+    "pt": "O chefe de direitos humanos da ONU alertou que civis na cidade de Taiz estão à beira de uma catástrofe humanitária. Cerca de um milhão de pessoas estão efetivamente presas em uma zona de guerra."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+   }
+  },
+  {
+   "id": 333,
+   "data": "2026-12-17",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.mortes_conflito",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Strike in Golan kills four UN peacekeepers",
+    "es": "Ataque en el Golán mata a cuatro integrantes de la fuerza de paz de la ONU",
+    "pt": "Ataque no Golã mata quatro integrantes da força de paz da ONU"
+   },
+   "resumo": {
+    "en": "An Israeli strike in the Golan killed four UN peacekeepers and injured 11 others. The Security Council met to discuss the force monitoring the Israel-Syria ceasefire.",
+    "es": "Un ataque israelí en el Golán mató a cuatro integrantes de la fuerza de paz de la ONU e hirió a otros 11. El Consejo de Seguridad se reunió para debatir sobre la fuerza que vigila el alto el fuego entre Israel y Siria.",
+    "pt": "Um ataque israelense no Golã matou quatro integrantes da força de paz da ONU e feriu outros 11. O Conselho de Segurança se reuniu para discutir a força que monitora o cessar-fogo entre Israel e Síria."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169019"
+   }
+  },
+  {
+   "id": 332,
+   "data": "2026-12-17",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN reports sharp rise in violence against civilians in South Sudan",
+    "es": "La ONU señala un fuerte aumento de la violencia contra civiles en Sudán del Sur",
+    "pt": "ONU aponta forte alta da violência contra civis no Sudão do Sul"
+   },
+   "resumo": {
+    "en": "New UN figures show a sharp rise in violence against civilians in South Sudan. The UN peacekeeping chief urged safe and unimpeded access for humanitarian aid.",
+    "es": "Nuevas cifras de la ONU muestran un fuerte aumento de la violencia contra civiles en Sudán del Sur. El jefe de paz de la ONU pidió acceso seguro y sin impedimentos para la ayuda humanitaria.",
+    "pt": "Novos dados da ONU mostram forte alta da violência contra civis no Sudão do Sul. O chefe das operações de paz pediu acesso seguro e sem impedimentos para a ajuda humanitária."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169023"
+   }
+  },
   {
    "id": 310,
    "data": "2026-12-16",

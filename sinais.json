@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T09:15:32+00:00",
+ "atualizado_em": "2026-12-19T09:15:19+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -70,6 +70,27 @@
   ]
  },
  "sinais": [
+  {
+   "id": 400,
+   "data": "2026-12-18",
+   "cavaleiro": "fome",
+   "indicador": "fome.crise_aguda",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Funding cuts threaten care for children in Afghanistan",
+    "es": "Recortes de fondos amenazan la atención infantil en Afganistán",
+    "pt": "Cortes de verba ameaçam atendimento a crianças no Afeganistão"
+   },
+   "resumo": {
+    "en": "UNICEF warned that more children may die as health centres close due to funding cuts. This year, a record one million people received treatment for acute malnutrition.",
+    "es": "UNICEF advirtió que podrían morir más niños al cerrar centros de salud por falta de fondos. Este año, un millón de personas recibió tratamiento por desnutrición aguda, una cifra récord.",
+    "pt": "A UNICEF alertou que mais crianças podem morrer com o fechamento de centros de saúde por falta de recursos. Neste ano, um recorde de um milhão de pessoas recebeu tratamento para desnutrição aguda."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169027"
+   }
+  },
   {
    "id": 334,
    "data": "2026-12-17",

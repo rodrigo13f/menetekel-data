@@ -1,6 +1,6 @@
 {
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-19",
   "anos": [
     {
       "ano": 1990,
@@ -255,7 +255,7 @@
     {
       "ano": 2015,
       "selos": 2.93,
-      "total": 4.19,
+      "total": 4.18,
       "conquista": 5.58,
       "guerra": 3.91,
       "fome": 3.68,
@@ -307,7 +307,7 @@
       "selos": 3.48,
       "total": 4.98,
       "conquista": 6.84,
-      "guerra": 4.13,
+      "guerra": 4.12,
       "fome": 4.41,
       "morte": 6.3,
       "estimado": false
@@ -1544,152 +1544,152 @@
     "guerra.gasto_militar": [
       {
         "ano": 1960,
-        "valor": 6.03991,
+        "valor": 6.03976,
         "nota": 10.0
       },
       {
         "ano": 1961,
-        "valor": 5.96855,
+        "valor": 5.9684,
         "nota": 10.0
       },
       {
         "ano": 1962,
-        "valor": 6.14426,
+        "valor": 6.14411,
         "nota": 10.0
       },
       {
         "ano": 1963,
-        "valor": 5.85963,
+        "valor": 5.8595,
         "nota": 10.0
       },
       {
         "ano": 1964,
-        "valor": 5.38313,
+        "valor": 5.38302,
         "nota": 10.0
       },
       {
         "ano": 1965,
-        "valor": 5.15864,
+        "valor": 5.15855,
         "nota": 10.0
       },
       {
         "ano": 1966,
-        "valor": 5.48421,
+        "valor": 5.48413,
         "nota": 10.0
       },
       {
         "ano": 1967,
-        "valor": 5.90265,
+        "valor": 5.91261,
         "nota": 10.0
       },
       {
         "ano": 1968,
-        "valor": 5.7424,
+        "valor": 5.75212,
         "nota": 10.0
       },
       {
         "ano": 1969,
-        "valor": 5.36113,
+        "valor": 5.36926,
         "nota": 10.0
       },
       {
         "ano": 1970,
-        "valor": 4.95942,
+        "valor": 4.9627,
         "nota": 10.0
       },
       {
         "ano": 1971,
-        "valor": 4.48181,
+        "valor": 4.48367,
         "nota": 10.0
       },
       {
         "ano": 1972,
-        "valor": 4.21412,
+        "valor": 4.21532,
         "nota": 10.0
       },
       {
         "ano": 1973,
-        "valor": 3.7944,
+        "valor": 3.79447,
         "nota": 10.0
       },
       {
         "ano": 1974,
-        "valor": 3.82633,
+        "valor": 3.82486,
         "nota": 10.0
       },
       {
         "ano": 1975,
-        "valor": 3.84234,
+        "valor": 3.84121,
         "nota": 10.0
       },
       {
         "ano": 1976,
-        "valor": 3.69936,
+        "valor": 3.69873,
         "nota": 10.0
       },
       {
         "ano": 1977,
-        "valor": 3.7683,
+        "valor": 3.76682,
         "nota": 10.0
       },
       {
         "ano": 1978,
-        "valor": 3.58592,
-        "nota": 9.75
+        "valor": 3.57875,
+        "nota": 9.7
       },
       {
         "ano": 1979,
-        "valor": 3.51255,
-        "nota": 9.26
+        "valor": 3.50745,
+        "nota": 9.23
       },
       {
         "ano": 1980,
-        "valor": 3.54154,
+        "valor": 3.54053,
         "nota": 9.45
       },
       {
         "ano": 1981,
-        "valor": 3.81278,
+        "valor": 3.81012,
         "nota": 10.0
       },
       {
         "ano": 1982,
-        "valor": 4.33076,
+        "valor": 4.32912,
         "nota": 10.0
       },
       {
         "ano": 1983,
-        "valor": 4.19328,
+        "valor": 4.1916,
         "nota": 10.0
       },
       {
         "ano": 1984,
-        "valor": 4.18481,
+        "valor": 4.18349,
         "nota": 10.0
       },
       {
         "ano": 1985,
-        "valor": 4.24215,
+        "valor": 4.24058,
         "nota": 10.0
       },
       {
         "ano": 1986,
-        "valor": 3.91321,
+        "valor": 3.91173,
         "nota": 10.0
       },
       {
         "ano": 1987,
-        "valor": 3.79039,
+        "valor": 3.79064,
         "nota": 10.0
       },
       {
         "ano": 1988,
-        "valor": 3.54913,
-        "nota": 9.5
+        "valor": 3.54952,
+        "nota": 9.51
       },
       {
         "ano": 1989,
-        "valor": 3.44521,
+        "valor": 3.4455,
         "nota": 8.82
       }
     ],

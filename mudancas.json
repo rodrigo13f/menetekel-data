@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-19",
   "eventos": [
     {
       "tipo": "dados",
@@ -12,17 +12,17 @@
       "tendencia_depois": 0.153,
       "itens": [
         {
-          "indicador": "morte.ambiente.co2_global",
-          "novos_periodos": 1,
-          "ultimo_periodo": "2026-09-01",
-          "correcoes": 76,
-          "cavaleiro": "morte"
-        },
-        {
           "indicador": "morte.ambiente.co2",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 47,
+          "cavaleiro": "morte"
+        },
+        {
+          "indicador": "morte.ambiente.co2_global",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-09-01",
+          "correcoes": 76,
           "cavaleiro": "morte"
         }
       ],
@@ -158,18 +158,18 @@
           "cavaleiro": "conquista"
         },
         {
-          "indicador": "morte.ambiente.mar",
-          "novos_periodos": 0,
-          "ultimo_periodo": null,
-          "correcoes": 2,
-          "cavaleiro": "morte"
-        },
-        {
           "indicador": "conquista.cves",
           "novos_periodos": 1,
           "ultimo_periodo": "2026-11-01",
           "correcoes": 0,
           "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "morte.ambiente.mar",
+          "novos_periodos": 0,
+          "ultimo_periodo": null,
+          "correcoes": 2,
+          "cavaleiro": "morte"
         }
       ],
       "delta_selos": 0.0
@@ -276,18 +276,18 @@
       "tendencia_depois": 0.137,
       "itens": [
         {
-          "indicador": "morte.ambiente.temperatura",
-          "novos_periodos": 1,
-          "ultimo_periodo": "2026-10-01",
-          "correcoes": 224,
-          "cavaleiro": "morte"
-        },
-        {
           "indicador": "conquista.cves",
           "novos_periodos": 0,
           "ultimo_periodo": null,
           "correcoes": 1,
           "cavaleiro": "conquista"
+        },
+        {
+          "indicador": "morte.ambiente.temperatura",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-10-01",
+          "correcoes": 224,
+          "cavaleiro": "morte"
         }
       ],
       "delta_selos": 0.0

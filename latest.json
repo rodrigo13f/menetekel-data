@@ -1,7 +1,7 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-19",
   "ano": 2026,
   "selos": 3.96,
   "selo_atual": 4,
@@ -1703,7 +1703,7 @@
         "en": "2025",
         "es": "2025"
       },
-      "valor": 2.47893,
+      "valor": 2.478789,
       "valor_formatado": {
         "pt": "2,48% do PIB",
         "en": "2.48% of GDP",
@@ -1726,17 +1726,17 @@
           "es": "% del PIB"
         },
         "melhor": {
-          "ano": 2018,
+          "ano": null,
           "valor": 2.105425
         },
         "pior": {
-          "ano": 1990,
+          "ano": null,
           "valor": 3.320773
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 1990: 2,11% do PIB (2018). Até 2025, o pior foi 3,32% do PIB (1990); a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 1990: 2.11% of GDP (2018). Up to 2025, the worst was 3.32% of GDP (1990); a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 1990: 2,11% del PIB (2018). Hasta 2025, el peor fue 3,32% del PIB (1990); la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 1990: 2,11% do PIB. Até 2025, o pior foi 3,32% do PIB; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 1990: 2.11% of GDP. Up to 2025, the worst was 3.32% of GDP; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 1990: 2,11% del PIB. Hasta 2025, el peor fue 3,32% del PIB; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {

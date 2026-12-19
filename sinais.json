@@ -1,9 +1,30 @@
 {
- "atualizado_em": "2026-12-19T09:15:19+00:00",
+ "atualizado_em": "2026-12-19T09:15:22+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
   "temas": [
+   {
+    "chave": "morte.peste.emergencias",
+    "indicador": "morte.peste.emergencias",
+    "cavaleiro": "morte",
+    "nome": {
+     "pt": "Emergências de saúde pública internacionais",
+     "en": "International public health emergencies",
+     "es": "Emergencias de salud pública internacionales"
+    },
+    "n": 7,
+    "ultimo": {
+     "id": 414,
+     "data": "2026-12-18",
+     "titulo": {
+      "en": "Bundibugyo virus Ebola outbreak in the Democratic Republic of the Congo",
+      "es": "Brote de ébola por el virus Bundibugyo en la República Democrática del Congo",
+      "pt": "Surto de Ebola por vírus Bundibugyo na República Democrática do Congo"
+     },
+     "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    }
+   },
    {
     "chave": "guerra.conflitos",
     "indicador": "guerra.conflitos",
@@ -23,27 +44,6 @@
       "pt": "ONU alerta para catástrofe humanitária em Taiz, no Iêmen"
      },
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
-    }
-   },
-   {
-    "chave": "morte.peste.emergencias",
-    "indicador": "morte.peste.emergencias",
-    "cavaleiro": "morte",
-    "nome": {
-     "pt": "Emergências de saúde pública internacionais",
-     "en": "International public health emergencies",
-     "es": "Emergencias de salud pública internacionales"
-    },
-    "n": 5,
-    "ultimo": {
-     "id": 278,
-     "data": "2026-12-15",
-     "titulo": {
-      "en": "WHO recorded 401 acute public health events in 2025",
-      "es": "La OMS registró 401 eventos agudos de salud pública en 2025",
-      "pt": "OMS registrou 401 eventos agudos de saúde pública em 2025"
-     },
-     "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
     }
    },
    {
@@ -70,6 +70,48 @@
   ]
  },
  "sinais": [
+  {
+   "id": 414,
+   "data": "2026-12-18",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Bundibugyo virus Ebola outbreak in the Democratic Republic of the Congo",
+    "es": "Brote de ébola por el virus Bundibugyo en la República Democrática del Congo",
+    "pt": "Surto de Ebola por vírus Bundibugyo na República Democrática do Congo"
+   },
+   "resumo": {
+    "en": "By 15 December 2026, 13,392 cases and 6,710 deaths had been confirmed across 69 health zones. Transmission continues in several provinces, and insecurity is hampering the response in some areas.",
+    "es": "Hasta el 15 de diciembre de 2026, se habían confirmado 13.392 casos y 6.710 muertes en 69 zonas sanitarias. La transmisión continúa en varias provincias y la inseguridad dificulta la respuesta en algunas zonas.",
+    "pt": "Até 15 de dezembro de 2026, foram confirmados 13.392 casos e 6.710 mortes em 69 zonas de saúde. A transmissão continua em várias províncias, e a insegurança dificulta a resposta em algumas áreas."
+   },
+   "fonte": {
+    "nome": "OMS (Disease Outbreak News)",
+    "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+   }
+  },
+  {
+   "id": 413,
+   "data": "2026-12-18",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Yellow fever: 164 confirmed cases in 10 African countries",
+    "es": "Fiebre amarilla: 164 casos confirmados en 10 países africanos",
+    "pt": "Febre amarela: 164 casos confirmados em 10 países africanos"
+   },
+   "resumo": {
+    "en": "Country reports recorded 164 confirmed yellow fever cases, including at least 43 deaths, in 10 African countries since January 1, 2026. Transmission continues in the WHO African Region.",
+    "es": "Los informes nacionales registraron 164 casos confirmados de fiebre amarilla, incluidas al menos 43 muertes, en 10 países africanos desde el 1 de enero de 2026. La transmisión continúa en la Región Africana de la OMS.",
+    "pt": "Relatos nacionais registraram 164 casos confirmados de febre amarela, incluindo pelo menos 43 mortes, em 10 países africanos desde 1º de janeiro de 2026. A transmissão continua na Região Africana da OMS."
+   },
+   "fonte": {
+    "nome": "OMS (Disease Outbreak News)",
+    "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+   }
+  },
   {
    "id": 400,
    "data": "2026-12-18",

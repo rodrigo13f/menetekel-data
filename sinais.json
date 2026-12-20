@@ -1,9 +1,30 @@
 {
- "atualizado_em": "2026-12-19T09:15:25+00:00",
+ "atualizado_em": "2026-12-20T09:15:23+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
   "temas": [
+   {
+    "chave": "guerra.conflitos",
+    "indicador": "guerra.conflitos",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Conflitos armados ativos",
+     "en": "Active armed conflicts",
+     "es": "Conflictos armados activos"
+    },
+    "n": 7,
+    "ultimo": {
+     "id": 419,
+     "data": "2026-12-18",
+     "titulo": {
+      "en": "UN sets final phase of peacekeeping mission in southern Lebanon",
+      "es": "La ONU define la fase final de la misión de paz en el sur del Líbano",
+      "pt": "ONU define fase final da missão de paz no sul do Líbano"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+    }
+   },
    {
     "chave": "morte.peste.emergencias",
     "indicador": "morte.peste.emergencias",
@@ -23,27 +44,6 @@
       "pt": "Surto de Ebola por vírus Bundibugyo na República Democrática do Congo"
      },
      "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
-    }
-   },
-   {
-    "chave": "guerra.conflitos",
-    "indicador": "guerra.conflitos",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Conflitos armados ativos",
-     "en": "Active armed conflicts",
-     "es": "Conflictos armados activos"
-    },
-    "n": 6,
-    "ultimo": {
-     "id": 334,
-     "data": "2026-12-17",
-     "titulo": {
-      "en": "UN warns of humanitarian catastrophe in Yemen’s Taiz",
-      "es": "La ONU alerta de una catástrofe humanitaria en Taiz, Yemen",
-      "pt": "ONU alerta para catástrofe humanitária em Taiz, no Iêmen"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020"
     }
    },
    {
@@ -70,6 +70,27 @@
   ]
  },
  "sinais": [
+  {
+   "id": 419,
+   "data": "2026-12-18",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN sets final phase of peacekeeping mission in southern Lebanon",
+    "es": "La ONU define la fase final de la misión de paz en el sur del Líbano",
+    "pt": "ONU define fase final da missão de paz no sul do Líbano"
+   },
+   "resumo": {
+    "en": "The Security Council voted to shape the mission’s final phase; it began in 1978. Peacekeepers will continue clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year.",
+    "es": "El Consejo de Seguridad votó para definir la fase final de la misión, que comenzó en 1978. Los cascos azules seguirán retirando explosivos y apoyando a la Marina libanesa mientras dejan el sur del país durante el próximo año.",
+    "pt": "O Conselho de Segurança votou para definir a fase final da missão, que começou em 1978. Os capacetes-azuis continuarão a remover explosivos e apoiar a Marinha libanesa enquanto deixam o sul do país ao longo do próximo ano."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+   }
+  },
   {
    "id": 414,
    "data": "2026-12-18",

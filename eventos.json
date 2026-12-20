@@ -191,18 +191,34 @@
       "ano": 2017,
       "geral": false,
       "cavaleiros": [
-        "conquista",
+        "conquista"
+      ],
+      "titulo": {
+        "pt": "WannaCry",
+        "en": "WannaCry",
+        "es": "WannaCry"
+      },
+      "frase": {
+        "pt": "Um ciberataque paralisa hospitais e empresas no mundo todo.",
+        "en": "A cyberattack paralyzes hospitals and companies worldwide.",
+        "es": "Un ciberataque paraliza hospitales y empresas en todo el mundo."
+      }
+    },
+    {
+      "ano": 2017,
+      "geral": false,
+      "cavaleiros": [
         "fome"
       ],
       "titulo": {
-        "pt": "WannaCry e alerta de fome",
-        "en": "WannaCry and famine warning",
-        "es": "WannaCry y alerta de hambruna"
+        "pt": "Alerta de fome",
+        "en": "Famine warning",
+        "es": "Alerta de hambruna"
       },
       "frase": {
-        "pt": "Um ciberataque paralisa hospitais e empresas no mundo todo; a ONU alerta para risco de fome em quatro países.",
-        "en": "A cyberattack paralyzes hospitals and companies worldwide; the UN warns of famine risk in four countries.",
-        "es": "Un ciberataque paraliza hospitales y empresas en todo el mundo; la ONU alerta de riesgo de hambruna en cuatro países."
+        "pt": "A ONU alerta para risco de fome em quatro países.",
+        "en": "The UN warns of famine risk in four countries.",
+        "es": "La ONU alerta de riesgo de hambruna en cuatro países."
       }
     },
     {

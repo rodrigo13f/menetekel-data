@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2026-12-19",
+  "atualizado_em": "2026-12-20",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2026-12-20",
+      "selos_antes": 3.96,
+      "selos_depois": 3.96,
+      "ano_setimo_selo_antes": 2055,
+      "ano_setimo_selo_depois": 2055,
+      "tendencia_antes": 0.153,
+      "tendencia_depois": 0.153,
+      "itens": [
+        {
+          "indicador": "morte.peste.mortes_infecciosas_bm",
+          "novos_periodos": 2,
+          "ultimo_periodo": "2023-01-01",
+          "correcoes": 6,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": 0.0
+    },
     {
       "tipo": "dados",
       "data": "2026-12-17",

@@ -786,7 +786,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2025,morte.ambiente.biodiversidade,morte,0.74,9.3694,0
 2025,morte.ambiente.co2,morte,427.34833333333336,8.6675,0
 2025,morte.ambiente.desastres,morte,,1.5929,0
-2025,morte.ambiente.mar,morte,79.50598156684028,6.9876,0
+2025,morte.ambiente.mar,morte,79.48803956684029,6.9872,0
 2025,morte.ambiente.temperatura,morte,1.1858333333333333,7.4292,0
 2025,morte.peste.emergencias,morte,1.6805555833333334,5.5081,0
 2025,morte.peste.mortes_infecciosas,morte,18.195676794951794,0.0000,1
@@ -808,7 +808,7 @@ ano,indicador,cavaleiro,valor,nota,estimado
 2026,morte.ambiente.biodiversidade,morte,0.74,9.3694,1
 2026,morte.ambiente.co2,morte,429.17,8.7747,0
 2026,morte.ambiente.desastres,morte,,1.5929,1
-2026,morte.ambiente.mar,morte,85.31249169184028,7.1328,0
+2026,morte.ambiente.mar,morte,85.3703023168403,7.1343,0
 2026,morte.ambiente.temperatura,morte,1.309090909090909,8.0455,0
 2026,morte.peste.emergencias,morte,1.6236559166666666,5.3216,0
 2026,morte.peste.mortes_infecciosas,morte,18.195676794951794,0.0000,1

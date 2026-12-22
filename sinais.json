@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T09:15:23+00:00",
+ "atualizado_em": "2026-12-22T09:15:32+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -13,16 +13,16 @@
      "en": "Active armed conflicts",
      "es": "Conflictos armados activos"
     },
-    "n": 7,
+    "n": 9,
     "ultimo": {
-     "id": 419,
-     "data": "2026-12-18",
+     "id": 493,
+     "data": "2026-12-21",
      "titulo": {
-      "en": "UN sets final phase of peacekeeping mission in southern Lebanon",
-      "es": "La ONU define la fase final de la misión de paz en el sur del Líbano",
-      "pt": "ONU define fase final da missão de paz no sul do Líbano"
+      "en": "Fighting spreads to Sudan’s Blue Nile State",
+      "es": "Los combates se extienden al estado sudanés del Nilo Azul",
+      "pt": "Combates se espalham pelo estado sudanês do Nilo Azul"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169038"
     }
    },
    {
@@ -47,29 +47,113 @@
     }
    },
    {
-    "chave": "guerra.deslocados",
-    "indicador": "guerra.deslocados",
+    "chave": "guerra.mortes_conflito",
+    "indicador": "guerra.mortes_conflito",
     "cavaleiro": "guerra",
     "nome": {
-     "pt": "Pessoas deslocadas à força",
-     "en": "Forcibly displaced people",
-     "es": "Personas desplazadas por la fuerza"
+     "pt": "Mortes em conflitos armados",
+     "en": "Deaths in armed conflicts",
+     "es": "Muertes en conflictos armados"
     },
     "n": 4,
     "ultimo": {
-     "id": 282,
-     "data": "2026-12-16",
+     "id": 490,
+     "data": "2026-12-21",
      "titulo": {
-      "en": "Haiti: over 30,000 displaced in two weeks of violence",
-      "es": "Haití: más de 30.000 desplazados en dos semanas de violencia",
-      "pt": "Haiti: mais de 30 mil deslocados em duas semanas de violência"
+      "en": "Attacks in Zaporizhzhia kill more than 10 and injure over 70",
+      "es": "Ataques en Zaporizhzhia dejan más de 10 muertos y 70 heridos",
+      "pt": "Ataques em Zaporizhzhia deixam mais de 10 mortos e 70 feridos"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169043"
     }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 493,
+   "data": "2026-12-21",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Fighting spreads to Sudan’s Blue Nile State",
+    "es": "Los combates se extienden al estado sudanés del Nilo Azul",
+    "pt": "Combates se espalham pelo estado sudanês do Nilo Azul"
+   },
+   "resumo": {
+    "en": "Fighting is spreading into Blue Nile State, and drone strikes are killing civilians across Sudan. Tensions with neighbouring Ethiopia are rising as ceasefire efforts remain stalled.",
+    "es": "Los combates se extienden al estado del Nilo Azul y los ataques con drones están matando a civiles en Sudán. Aumentan las tensiones con la vecina Etiopía mientras siguen estancados los esfuerzos para lograr un alto el fuego.",
+    "pt": "Os combates estão se espalhando pelo estado do Nilo Azul, e ataques com drones matam civis em várias partes do Sudão. As tensões com a vizinha Etiópia aumentam, enquanto os esforços por um cessar-fogo seguem paralisados."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169038"
+   }
+  },
+  {
+   "id": 492,
+   "data": "2026-12-21",
+   "cavaleiro": "fome",
+   "indicador": "fome.crise_aguda",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Famine projected in three areas of South Sudan by March",
+    "es": "Se proyecta hambruna en tres zonas de Sudán del Sur para marzo",
+    "pt": "Fome projetada para três áreas do Sudão do Sul até março"
+   },
+   "resumo": {
+    "en": "UN agencies warned that famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027.",
+    "es": "Agencias de la ONU advirtieron que se prevé que la hambruna afecte a tres zonas del estado de Jonglei, en Sudán del Sur, para finales de marzo de 2027.",
+    "pt": "Agências da ONU alertaram que a fome deve atingir três áreas do estado de Jonglei, no Sudão do Sul, até o fim de março de 2027."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169040"
+   }
+  },
+  {
+   "id": 491,
+   "data": "2026-12-21",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN warns of security vacuum risk in Lebanon",
+    "es": "La ONU advierte del riesgo de vacío de seguridad en Líbano",
+    "pt": "ONU alerta para risco de vazio de segurança no Líbano"
+   },
+   "resumo": {
+    "en": "The UN peacekeeping chief said the risk of a security vacuum in Lebanon is real when peacekeepers withdraw. UNIFIL’s mandate is due to end this month.",
+    "es": "El jefe de las operaciones de paz de la ONU afirmó que el riesgo de un vacío de seguridad en Líbano es real cuando se retiren los cascos azules. El mandato de la FPNUL termina a fin de mes.",
+    "pt": "O chefe de operações de paz da ONU afirmou que o risco de um vazio de segurança no Líbano é real quando os capacetes azuis se retirarem. O mandato da UNIFIL termina no fim deste mês."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169041"
+   }
+  },
+  {
+   "id": 490,
+   "data": "2026-12-21",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.mortes_conflito",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Attacks in Zaporizhzhia kill more than 10 and injure over 70",
+    "es": "Ataques en Zaporizhzhia dejan más de 10 muertos y 70 heridos",
+    "pt": "Ataques em Zaporizhzhia deixam mais de 10 mortos e 70 feridos"
+   },
+   "resumo": {
+    "en": "More than 10 people were reportedly killed and over 70 injured in attacks on the Ukrainian city of Zaporizhzhia over the past three days, OCHA said.",
+    "es": "Más de 10 personas habrían muerto y más de 70 resultado heridas en ataques contra la ciudad ucraniana de Zaporizhzhia en los últimos tres días, informó OCHA.",
+    "pt": "Mais de 10 pessoas teriam morrido e mais de 70 ficado feridas em ataques à cidade ucraniana de Zaporizhzhia nos últimos três dias, informou o OCHA."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+   }
+  },
   {
    "id": 419,
    "data": "2026-12-18",

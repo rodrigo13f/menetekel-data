@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T09:15:43+00:00",
+ "atualizado_em": "2026-12-23T09:15:32+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -13,16 +13,16 @@
      "en": "Active armed conflicts",
      "es": "Conflictos armados activos"
     },
-    "n": 9,
+    "n": 10,
     "ultimo": {
-     "id": 493,
-     "data": "2026-12-21",
+     "id": 530,
+     "data": "2026-12-22",
      "titulo": {
-      "en": "Fighting spreads to Sudan’s Blue Nile State",
-      "es": "Los combates se extienden al estado sudanés del Nilo Azul",
-      "pt": "Combates se espalham pelo estado sudanês do Nilo Azul"
+      "en": "Attacks force hundreds of thousands of children in Ukraine underground",
+      "es": "Ataques llevan a cientos de miles de niños en Ucrania bajo tierra",
+      "pt": "Ataques levam centenas de milhares de crianças na Ucrânia para o subsolo"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169038"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169054"
     }
    },
    {
@@ -70,6 +70,69 @@
   ]
  },
  "sinais": [
+  {
+   "id": 569,
+   "data": "2026-12-22",
+   "cavaleiro": "conquista",
+   "indicador": "conquista.kev",
+   "tom": "alerta",
+   "titulo": {
+    "en": "CISA Adds Two Exploited Vulnerabilities to KEV Catalog",
+    "es": "CISA añade dos vulnerabilidades explotadas al catálogo KEV",
+    "pt": "CISA adiciona duas vulnerabilidades exploradas ao catálogo KEV"
+   },
+   "resumo": {
+    "en": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+    "es": "La CISA añadió dos vulnerabilidades a su catálogo Known Exploited Vulnerabilities, con base en indicios de explotación activa.",
+    "pt": "A CISA adicionou ao catálogo Known Exploited Vulnerabilities duas vulnerabilidades com evidências de exploração ativa."
+   },
+   "fonte": {
+    "nome": "CISA (EUA)",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+   }
+  },
+  {
+   "id": 530,
+   "data": "2026-12-22",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Attacks force hundreds of thousands of children in Ukraine underground",
+    "es": "Ataques llevan a cientos de miles de niños en Ucrania bajo tierra",
+    "pt": "Ataques levam centenas de milhares de crianças na Ucrânia para o subsolo"
+   },
+   "resumo": {
+    "en": "UNICEF warned that relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more time underground, where they learn, sleep and, in some cases, undergo surgery.",
+    "es": "UNICEF advirtió que los ataques persistentes obligan a cientos de miles de niños en Ucrania a pasar más tiempo bajo tierra, donde estudian, duermen y, en algunos casos, se someten a cirugías.",
+    "pt": "A UNICEF alertou que ataques persistentes estão levando centenas de milhares de crianças na Ucrânia a passar mais tempo no subsolo, onde estudam, dormem e, em alguns casos, passam por cirurgias."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169054"
+   }
+  },
+  {
+   "id": 527,
+   "data": "2026-12-22",
+   "cavaleiro": "morte",
+   "indicador": "morte.ambiente.temperatura",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Super El Niño is expected to peak, with impacts into 2027",
+    "es": "El super El Niño alcanzaría su pico y tendría efectos en 2027",
+    "pt": "Super El Niño deve atingir pico e afetar 2027"
+   },
+   "resumo": {
+    "en": "The WMO said El Niño is approaching its peak and is expected to gradually weaken. Its impacts are expected to continue through 2027.",
+    "es": "La OMM informó que El Niño se acerca a su pico y se debilitaría gradualmente. Se espera que sus efectos continúen durante 2027.",
+    "pt": "A OMM informou que o fenômeno El Niño está se aproximando do pico e deve enfraquecer gradualmente. Seus impactos devem persistir ao longo de 2027."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169045"
+   }
+  },
   {
    "id": 493,
    "data": "2026-12-21",

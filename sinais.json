@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T09:15:39+00:00",
+ "atualizado_em": "2026-12-24T09:15:16+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -47,29 +47,92 @@
     }
    },
    {
-    "chave": "guerra.mortes_conflito",
-    "indicador": "guerra.mortes_conflito",
+    "chave": "guerra.deslocados",
+    "indicador": "guerra.deslocados",
     "cavaleiro": "guerra",
     "nome": {
-     "pt": "Mortes em conflitos armados",
-     "en": "Deaths in armed conflicts",
-     "es": "Muertes en conflictos armados"
+     "pt": "Pessoas deslocadas à força",
+     "en": "Forcibly displaced people",
+     "es": "Personas desplazadas por la fuerza"
     },
-    "n": 4,
+    "n": 5,
     "ultimo": {
-     "id": 490,
-     "data": "2026-12-21",
+     "id": 573,
+     "data": "2026-12-23",
      "titulo": {
-      "en": "Attacks in Zaporizhzhia kill more than 10 and injure over 70",
-      "es": "Ataques en Zaporizhzhia dejan más de 10 muertos y 70 heridos",
-      "pt": "Ataques em Zaporizhzhia deixam mais de 10 mortos e 70 feridos"
+      "en": "Sudan: 380,000 people displaced amid escalation",
+      "es": "Sudán: 380.000 personas desplazadas en medio de la escalada",
+      "pt": "Sudão: 380 mil pessoas deslocadas em meio à escalada"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169061"
     }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 598,
+   "data": "2026-12-23",
+   "cavaleiro": "morte",
+   "indicador": "morte.peste.emergencias",
+   "tom": "esperanca",
+   "titulo": {
+    "en": "WHO confirms Kenya is Ebola-free after 42 days without cases",
+    "es": "La OMS confirma que Kenia está libre de ébola tras 42 días sin casos",
+    "pt": "OMS confirma que o Quênia está livre de Ebola após 42 dias sem casos"
+   },
+   "resumo": {
+    "en": "WHO welcomed Kenya being free of Ebola after 42 days without confirmed cases. Transmission continues in the region, and the organization urged vigilance.",
+    "es": "La OMS celebró que Kenia está libre de ébola tras completar 42 días sin casos confirmados. La transmisión continúa en la región y la organización pidió mantener la vigilancia.",
+    "pt": "A OMS comemorou que o Quênia está livre de Ebola após completar 42 dias sem casos confirmados. A transmissão continua na região, e a organização pediu vigilância."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169060"
+   }
+  },
+  {
+   "id": 573,
+   "data": "2026-12-23",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Sudan: 380,000 people displaced amid escalation",
+    "es": "Sudán: 380.000 personas desplazadas en medio de la escalada",
+    "pt": "Sudão: 380 mil pessoas deslocadas em meio à escalada"
+   },
+   "resumo": {
+    "en": "UN agencies said fighting in Darfur, Kordofan and Blue Nile state continues to drive people from their homes and cut communities off from humanitarian aid.",
+    "es": "Agencias de la ONU dijeron que los combates en Darfur, Kordofán y el estado del Nilo Azul siguen obligando a la población a huir y dejando a comunidades sin acceso a la ayuda humanitaria.",
+    "pt": "Agências da ONU disseram que os combates em Darfur, Kordofan e no estado do Nilo Azul continuam forçando pessoas a fugir e deixando comunidades sem acesso à ajuda humanitária."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+   }
+  },
+  {
+   "id": 572,
+   "data": "2026-12-23",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.mortes_conflito",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Attacks in Ukraine kill at least 20 civilians",
+    "es": "Ataques en Ucrania dejan al menos 20 civiles muertos",
+    "pt": "Ataques na Ucrânia deixam ao menos 20 civis mortos"
+   },
+   "resumo": {
+    "en": "At least 20 civilians were killed and more than 70 injured in Ukraine over the past day, according to OCHA. Large-scale attacks hit Kyiv and Zaporizhzhia.",
+    "es": "Al menos 20 civiles murieron y más de 70 resultaron heridos en Ucrania durante el último día, según OCHA. Ataques a gran escala alcanzaron Kiev y Zaporizhzhia.",
+    "pt": "Ao menos 20 civis foram mortos e mais de 70 ficaram feridos na Ucrânia no último dia, segundo o OCHA. Ataques em grande escala atingiram Kiev e Zaporizhzhia."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+   }
+  },
   {
    "id": 569,
    "data": "2026-12-22",

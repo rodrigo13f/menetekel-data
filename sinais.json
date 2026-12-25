@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T09:15:22+00:00",
+ "atualizado_em": "2026-12-25T09:15:11+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -55,21 +55,42 @@
      "en": "Forcibly displaced people",
      "es": "Personas desplazadas por la fuerza"
     },
-    "n": 5,
+    "n": 6,
     "ultimo": {
-     "id": 573,
-     "data": "2026-12-23",
+     "id": 647,
+     "data": "2026-12-24",
      "titulo": {
-      "en": "Sudan: 380,000 people displaced amid escalation",
-      "es": "Sudán: 380.000 personas desplazadas en medio de la escalada",
-      "pt": "Sudão: 380 mil pessoas deslocadas em meio à escalada"
+      "en": "US plans to remove Somali refugees without permanent residency",
+      "es": "EE. UU. planea expulsar a refugiados somalíes sin residencia permanente",
+      "pt": "EUA planejam remover refugiados somalis sem residência permanente"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169061"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073"
     }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 647,
+   "data": "2026-12-24",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "US plans to remove Somali refugees without permanent residency",
+    "es": "EE. UU. planea expulsar a refugiados somalíes sin residencia permanente",
+    "pt": "EUA planejam remover refugiados somalis sem residência permanente"
+   },
+   "resumo": {
+    "en": "UN human rights chief Volker Türk criticized the US decision to remove Somali refugees without permanent residency and urged the administration to drop the plan.",
+    "es": "El alto comisionado de la ONU para los derechos humanos, Volker Türk, criticó la decisión de EE. UU. de expulsar a refugiados somalíes sin residencia permanente y pidió al Gobierno que abandone el plan.",
+    "pt": "O chefe de direitos humanos da ONU, Volker Türk, criticou a decisão dos EUA de remover refugiados somalis sem residência permanente e pediu que o governo abandone o plano."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169073"
+   }
+  },
   {
    "id": 598,
    "data": "2026-12-23",

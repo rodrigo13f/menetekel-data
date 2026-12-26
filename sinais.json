@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T09:15:11+00:00",
+ "atualizado_em": "2026-12-26T09:15:08+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -26,6 +26,27 @@
     }
    },
    {
+    "chave": "guerra.deslocados",
+    "indicador": "guerra.deslocados",
+    "cavaleiro": "guerra",
+    "nome": {
+     "pt": "Pessoas deslocadas à força",
+     "en": "Forcibly displaced people",
+     "es": "Personas desplazadas por la fuerza"
+    },
+    "n": 7,
+    "ultimo": {
+     "id": 658,
+     "data": "2026-12-25",
+     "titulo": {
+      "en": "Yemen: Fighting displaces hundreds of thousands and restricts humanitarian access",
+      "es": "Yemen: los combates desplazan a cientos de miles y restringen el acceso humanitario",
+      "pt": "Iêmen: combates deslocam centenas de milhares e restringem acesso humanitário"
+     },
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+    }
+   },
+   {
     "chave": "morte.peste.emergencias",
     "indicador": "morte.peste.emergencias",
     "cavaleiro": "morte",
@@ -45,31 +66,31 @@
      },
      "link": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
     }
-   },
-   {
-    "chave": "guerra.deslocados",
-    "indicador": "guerra.deslocados",
-    "cavaleiro": "guerra",
-    "nome": {
-     "pt": "Pessoas deslocadas à força",
-     "en": "Forcibly displaced people",
-     "es": "Personas desplazadas por la fuerza"
-    },
-    "n": 6,
-    "ultimo": {
-     "id": 647,
-     "data": "2026-12-24",
-     "titulo": {
-      "en": "US plans to remove Somali refugees without permanent residency",
-      "es": "EE. UU. planea expulsar a refugiados somalíes sin residencia permanente",
-      "pt": "EUA planejam remover refugiados somalis sem residência permanente"
-     },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073"
-    }
    }
   ]
  },
  "sinais": [
+  {
+   "id": 658,
+   "data": "2026-12-25",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Yemen: Fighting displaces hundreds of thousands and restricts humanitarian access",
+    "es": "Yemen: los combates desplazan a cientos de miles y restringen el acceso humanitario",
+    "pt": "Iêmen: combates deslocam centenas de milhares e restringem acesso humanitário"
+   },
+   "resumo": {
+    "en": "Fighting has displaced hundreds of thousands in Yemen as humanitarian access becomes more restricted. Pregnant women are giving birth without medical care.",
+    "es": "Los combates han desplazado a cientos de miles de personas en Yemen mientras se restringe el acceso humanitario. Mujeres embarazadas están dando a luz sin atención médica.",
+    "pt": "Os combates deslocam centenas de milhares de pessoas no Iêmen, enquanto o acesso humanitário fica mais restrito. Mulheres grávidas estão dando à luz sem atendimento médico."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+   }
+  },
   {
    "id": 647,
    "data": "2026-12-24",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T09:15:08+00:00",
+ "atualizado_em": "2026-12-28T09:15:11+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -70,6 +70,27 @@
   ]
  },
  "sinais": [
+  {
+   "id": 749,
+   "data": "2026-12-27",
+   "cavaleiro": "fome",
+   "indicador": "fome.crise_aguda",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Hunger deepens in South Sudan as famine threatens",
+    "es": "El hambre se agrava en Sudán del Sur mientras amenaza la hambruna",
+    "pt": "Fome se aprofunda no Sudão do Sul enquanto a fome extrema ameaça"
+   },
+   "resumo": {
+    "en": "Conflict, extreme weather, shrinking humanitarian assistance and access challenges are deepening hunger in South Sudan and pushing families toward catastrophe.",
+    "es": "El conflicto, el clima extremo, la reducción de la ayuda humanitaria y las dificultades de acceso agravan el hambre en Sudán del Sur y acercan a las familias a la catástrofe.",
+    "pt": "Conflito, clima extremo, redução da assistência humanitária e dificuldades de acesso aprofundam a fome no Sudão do Sul e aproximam famílias da catástrofe."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+   }
+  },
   {
    "id": 658,
    "data": "2026-12-25",

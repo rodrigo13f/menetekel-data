@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T09:15:11+00:00",
+ "atualizado_em": "2026-12-29T09:15:18+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -13,16 +13,16 @@
      "en": "Active armed conflicts",
      "es": "Conflictos armados activos"
     },
-    "n": 10,
+    "n": 11,
     "ultimo": {
-     "id": 530,
-     "data": "2026-12-22",
+     "id": 762,
+     "data": "2026-12-28",
      "titulo": {
-      "en": "Attacks force hundreds of thousands of children in Ukraine underground",
-      "es": "Ataques llevan a cientos de miles de niños en Ucrania bajo tierra",
-      "pt": "Ataques levam centenas de milhares de crianças na Ucrânia para o subsolo"
+      "en": "UN chief condemns US military attack on Cuba",
+      "es": "Secretario general de la ONU condena ataque militar de EE. UU. a Cuba",
+      "pt": "Secretário-geral da ONU condena ataque militar dos EUA a Cuba"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169054"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169081"
     }
    },
    {
@@ -70,6 +70,27 @@
   ]
  },
  "sinais": [
+  {
+   "id": 762,
+   "data": "2026-12-28",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "UN chief condemns US military attack on Cuba",
+    "es": "Secretario general de la ONU condena ataque militar de EE. UU. a Cuba",
+    "pt": "Secretário-geral da ONU condena ataque militar dos EUA a Cuba"
+   },
+   "resumo": {
+    "en": "António Guterres condemned the US military attack on Cuba and said it violates international law.",
+    "es": "António Guterres condenó el ataque militar de EE. UU. a Cuba y afirmó que viola el derecho internacional.",
+    "pt": "António Guterres condenou o ataque militar dos EUA a Cuba e afirmou que ele viola o direito internacional."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+   }
+  },
   {
    "id": 749,
    "data": "2026-12-27",

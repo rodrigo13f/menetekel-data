@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T09:15:18+00:00",
+ "atualizado_em": "2026-12-30T09:15:14+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -13,16 +13,16 @@
      "en": "Active armed conflicts",
      "es": "Conflictos armados activos"
     },
-    "n": 11,
+    "n": 12,
     "ultimo": {
-     "id": 762,
-     "data": "2026-12-28",
+     "id": 790,
+     "data": "2026-12-29",
      "titulo": {
-      "en": "UN chief condemns US military attack on Cuba",
-      "es": "Secretario general de la ONU condena ataque militar de EE. UU. a Cuba",
-      "pt": "Secretário-geral da ONU condena ataque militar dos EUA a Cuba"
+      "en": "Security Council debates US missile attack on Cuba",
+      "es": "El Consejo de Seguridad debate el ataque con misiles de EE. UU. a Cuba",
+      "pt": "Conselho de Segurança debate ataque com mísseis dos EUA a Cuba"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169085"
     }
    },
    {
@@ -70,6 +70,48 @@
   ]
  },
  "sinais": [
+  {
+   "id": 790,
+   "data": "2026-12-29",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.conflitos",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Security Council debates US missile attack on Cuba",
+    "es": "El Consejo de Seguridad debate el ataque con misiles de EE. UU. a Cuba",
+    "pt": "Conselho de Segurança debate ataque com mísseis dos EUA a Cuba"
+   },
+   "resumo": {
+    "en": "The UN Security Council held an emergency debate on a US missile attack on Cuba. Secretary-General António Guterres called for the force of law to prevail.",
+    "es": "El Consejo de Seguridad de la ONU celebró un debate de emergencia sobre un ataque con misiles de Estados Unidos contra Cuba. El secretario general António Guterres pidió que prevalezca la fuerza de la ley.",
+    "pt": "O Conselho de Segurança da ONU realizou um debate de emergência sobre um ataque com mísseis dos Estados Unidos contra Cuba. O secretário-geral António Guterres pediu que prevaleça a força da lei."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+   }
+  },
+  {
+   "id": 789,
+   "data": "2026-12-29",
+   "cavaleiro": "fome",
+   "indicador": "fome.crise_aguda",
+   "tom": "alerta",
+   "titulo": {
+    "en": "WFP cuts assistance to 900,000 people in Sudan amid funding shortfall",
+    "es": "El PMA reduce la asistencia a 900.000 personas en Sudán por falta de fondos",
+    "pt": "PMA reduz assistência a 900 mil pessoas no Sudão por falta de recursos"
+   },
+   "resumo": {
+    "en": "Funding shortfalls led the UN World Food Programme to cut assistance to 900,000 people in Sudan last month, including in areas at risk of famine.",
+    "es": "La falta de fondos llevó al Programa Mundial de Alimentos de la ONU a reducir la asistencia a 900.000 personas en Sudán el mes pasado, incluso en zonas con riesgo de hambruna.",
+    "pt": "A falta de recursos levou o Programa Mundial de Alimentos da ONU a reduzir a assistência a 900 mil pessoas no Sudão no mês passado, inclusive em áreas sob risco de fome."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+   }
+  },
   {
    "id": 762,
    "data": "2026-12-28",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T09:15:19+00:00",
+ "atualizado_em": "2027-01-01T09:15:13+00:00",
  "dias": 365,
  "radar": {
   "dias": 30,
@@ -34,16 +34,16 @@
      "en": "Forcibly displaced people",
      "es": "Personas desplazadas por la fuerza"
     },
-    "n": 8,
+    "n": 9,
     "ultimo": {
-     "id": 819,
-     "data": "2026-12-29",
+     "id": 872,
+     "data": "2026-12-31",
      "titulo": {
-      "en": "Displacement in Yemen exceeds 450,000 people since August",
-      "es": "El desplazamiento en Yemen supera las 450.000 personas desde agosto",
-      "pt": "Deslocamento no Iêmen supera 450 mil pessoas desde agosto"
+      "en": "Deaths and disappearances at sea reach 4,400 on migration routes",
+      "es": "Muertes y desapariciones en el mar llegan a 4.400 en rutas migratorias",
+      "pt": "Mortes e desaparecimentos no mar chegam a 4.400 em rotas migratórias"
      },
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087"
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169092"
     }
    },
    {
@@ -70,6 +70,27 @@
   ]
  },
  "sinais": [
+  {
+   "id": 872,
+   "data": "2026-12-31",
+   "cavaleiro": "guerra",
+   "indicador": "guerra.deslocados",
+   "tom": "alerta",
+   "titulo": {
+    "en": "Deaths and disappearances at sea reach 4,400 on migration routes",
+    "es": "Muertes y desapariciones en el mar llegan a 4.400 en rutas migratorias",
+    "pt": "Mortes e desaparecimentos no mar chegam a 4.400 em rotas migratórias"
+   },
+   "resumo": {
+    "en": "At least 4,400 refugees and migrants died or went missing this year across six major maritime routes, according to UNHCR. That amounts to almost 90 people a week.",
+    "es": "Al menos 4.400 refugiados y migrantes murieron o desaparecieron este año en seis grandes rutas marítimas, según ACNUR. El total equivale a casi 90 personas por semana.",
+    "pt": "Pelo menos 4.400 refugiados e migrantes morreram ou desapareceram neste ano em seis grandes rotas marítimas, segundo o ACNUR. O total equivale a quase 90 pessoas por semana."
+   },
+   "fonte": {
+    "nome": "ONU News",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169092"
+   }
+  },
   {
    "id": 836,
    "data": "2026-12-30",

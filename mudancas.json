@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2026-12-29",
+  "atualizado_em": "2027-01-01",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2027-01-01",
+      "selos_antes": 3.96,
+      "selos_depois": 3.89,
+      "ano_setimo_selo_antes": 2055,
+      "ano_setimo_selo_depois": 2072,
+      "tendencia_antes": 0.153,
+      "tendencia_depois": 0.1,
+      "itens": [
+        {
+          "indicador": "conquista.kev",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2026-12-01",
+          "correcoes": 0,
+          "cavaleiro": "conquista"
+        }
+      ],
+      "delta_selos": -0.07
+    },
     {
       "tipo": "dados",
       "data": "2026-12-20",

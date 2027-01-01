@@ -1,5 +1,5 @@
 {
-  "ano": 2026,
+  "ano": 2027,
   "versao_metodologia": "1.3.0",
   "passos_intro": {
     "pt": "O mapa acima mostra as ligações. Abaixo, cada uma delas com os números de hoje.",
@@ -337,7 +337,7 @@
       "peso_no_cavaleiro": 0.0,
       "contribuicao": 0.0,
       "informativo": true,
-      "estimado": false,
+      "estimado": true,
       "escala_log": true,
       "direcao": 1,
       "valor_do_ano": {
@@ -351,6 +351,11 @@
         "es": "2026"
       },
       "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
         {
           "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
           "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
@@ -386,13 +391,13 @@
         "es": "Vulnerabilidades de software registradas"
       },
       "fonte": "NVD (NIST)",
-      "nota": 9.78,
+      "nota": 8.0,
       "peso": 0.5,
       "peso_cheio": 0.5,
       "peso_no_cavaleiro": 0.25,
-      "contribuicao": 2.445,
+      "contribuicao": 2.0,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": true,
       "direcao": 1,
       "valor_do_ano": {
@@ -407,23 +412,28 @@
       },
       "avisos": [
         {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
+        {
           "pt": "Régua logarítmica: a conta usa o log₁₀ dos números.",
           "en": "Logarithmic scale: the calculation uses the log₁₀ of the numbers.",
           "es": "Escala logarítmica: la cuenta usa el log₁₀ de los números."
         }
       ],
-      "valor": 116785.090909,
+      "valor": 48151.0,
       "valor_formatado": {
-        "pt": "116.785 CVEs no ano",
-        "en": "116,785 CVEs in the year",
-        "es": "116.785 CVE en el año"
+        "pt": "48.151 CVEs no ano",
+        "en": "48,151 CVEs in the year",
+        "es": "48.151 CVE en el año"
       },
       "piso": 894.0,
       "teto": 130443.4447,
       "formula": {
-        "pt": "(5,07 − 2,95) ÷ (5,12 − 2,95) × 10 = 9,78",
-        "en": "(5.07 − 2.95) ÷ (5.12 − 2.95) × 10 = 9.78",
-        "es": "(5,07 − 2,95) ÷ (5,12 − 2,95) × 10 = 9,78"
+        "pt": "(4,68 − 2,95) ÷ (5,12 − 2,95) × 10 = 8,00",
+        "en": "(4.68 − 2.95) ÷ (5.12 − 2.95) × 10 = 8.00",
+        "es": "(4,68 − 2,95) ÷ (5,12 − 2,95) × 10 = 8,00"
       }
     },
     {
@@ -533,13 +543,13 @@
         "es": "Fallas de software explotadas en ataques reales"
       },
       "fonte": "CISA Known Exploited Vulnerabilities",
-      "nota": 3.68,
+      "nota": 4.62,
       "peso": 0.0,
       "peso_cheio": 0.0,
       "peso_no_cavaleiro": 0.0,
       "contribuicao": 0.0,
       "informativo": true,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -548,29 +558,34 @@
         "es": "suma de los meses del año (el año en curso se proyecta)"
       },
       "ultimo_dado_texto": {
-        "pt": "novembro de 2026",
-        "en": "November 2026",
-        "es": "noviembre de 2026"
+        "pt": "dezembro de 2026",
+        "en": "December 2026",
+        "es": "diciembre de 2026"
       },
       "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        },
         {
           "pt": "Informativo: tem nota, mas não entra na conta.",
           "en": "Informational: it has a score but does not enter the calculation.",
           "es": "Informativo: tiene nota, pero no entra en la cuenta."
         }
       ],
-      "valor": 355.636364,
+      "valor": 399.0,
       "valor_formatado": {
-        "pt": "356 falhas exploradas no ano",
-        "en": "356 exploited flaws in the year",
-        "es": "356 fallas explotadas en el año"
+        "pt": "399 falhas exploradas no ano",
+        "en": "399 exploited flaws in the year",
+        "es": "399 fallas explotadas en el año"
       },
       "piso": 186.0,
       "teto": 647.2,
       "formula": {
-        "pt": "(355,6 − 186,0) ÷ (647,2 − 186,0) × 10 = 3,68",
-        "en": "(355.6 − 186.0) ÷ (647.2 − 186.0) × 10 = 3.68",
-        "es": "(355,6 − 186,0) ÷ (647,2 − 186,0) × 10 = 3,68"
+        "pt": "(399,0 − 186,0) ÷ (647,2 − 186,0) × 10 = 4,62",
+        "en": "(399.0 − 186.0) ÷ (647.2 − 186.0) × 10 = 4.62",
+        "es": "(399,0 − 186,0) ÷ (647,2 − 186,0) × 10 = 4,62"
       }
     },
     {
@@ -639,7 +654,7 @@
       "peso_no_cavaleiro": 0.2,
       "contribuicao": 1.616,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -652,7 +667,13 @@
         "en": "2026",
         "es": "2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 119096154.0,
       "valor_formatado": {
         "pt": "119 milhões de pessoas",
@@ -788,7 +809,7 @@
       "peso_no_cavaleiro": 0.2,
       "contribuicao": 0.332,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -801,7 +822,13 @@
         "en": "2026",
         "es": "2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 12187.0,
       "valor_formatado": {
         "pt": "12.187 ogivas",
@@ -874,7 +901,7 @@
       "peso_no_cavaleiro": 0.2857,
       "contribuicao": 1.854,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -892,6 +919,11 @@
           "pt": "A licença da fonte não permite publicar o valor; publicamos só a nota.",
           "en": "The source's license does not allow publishing the value; we publish only the score.",
           "es": "La licencia de la fuente no permite publicar el valor; publicamos solo la nota."
+        },
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
         }
       ]
     },
@@ -1061,7 +1093,7 @@
       "peso_no_cavaleiro": 0.0833,
       "contribuicao": 0.731,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -1074,7 +1106,13 @@
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 429.17,
       "valor_formatado": {
         "pt": "429,2 ppm de CO₂",
@@ -1152,7 +1190,7 @@
       "peso_no_cavaleiro": 0.0833,
       "contribuicao": 0.595,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -1165,7 +1203,13 @@
         "en": "December 2026",
         "es": "diciembre de 2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 85.372728,
       "valor_formatado": {
         "pt": "85 mm acima da média 1993–2008",
@@ -1196,7 +1240,7 @@
       "peso_no_cavaleiro": 0.1667,
       "contribuicao": 1.343,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -1209,7 +1253,13 @@
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 1.311818,
       "valor_formatado": {
         "pt": "1,31 °C",
@@ -1240,7 +1290,7 @@
       "peso_no_cavaleiro": 0.1667,
       "contribuicao": 0.887,
       "informativo": false,
-      "estimado": false,
+      "estimado": true,
       "escala_log": false,
       "direcao": 1,
       "valor_do_ano": {
@@ -1253,7 +1303,13 @@
         "en": "December 2026",
         "es": "diciembre de 2026"
       },
-      "avisos": [],
+      "avisos": [
+        {
+          "pt": "Sem dado novo neste ano: usamos o último disponível.",
+          "en": "No new data this year: we use the latest available.",
+          "es": "Sin dato nuevo este año: usamos el último disponible."
+        }
+      ],
       "valor": 1.623656,
       "valor_formatado": {
         "pt": "1,62 emergências ativas por dia",
@@ -1377,11 +1433,11 @@
         "en": "Conquest",
         "es": "Conquista"
       },
-      "nota": 8.7,
+      "nota": 8.25,
       "formula": {
-        "pt": "(9,78 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,0 = 8,70",
-        "en": "(9.78 × 0.5 + 8.50 × 1.0 + 8.00 × 0.5) ÷ 2.0 = 8.70",
-        "es": "(9,78 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,0 = 8,70"
+        "pt": "(8,00 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,0 = 8,25",
+        "en": "(8.00 × 0.5 + 8.50 × 1.0 + 8.00 × 0.5) ÷ 2.0 = 8.25",
+        "es": "(8,00 × 0,5 + 8,50 × 1,0 + 8,00 × 0,5) ÷ 2,0 = 8,25"
       }
     },
     {
@@ -1460,10 +1516,10 @@
     }
   ],
   "total": {
-    "base": 6.096,
-    "interacao": 0.7007,
+    "base": 5.9849,
+    "interacao": 0.6814,
     "fator": 1.2,
-    "total": 5.6639,
+    "total": 5.5552,
     "interacoes": [
       {
         "a": "guerra",
@@ -1480,11 +1536,11 @@
         "a": "guerra",
         "b": "conquista",
         "coeficiente": 0.05,
-        "termo": 0.2327,
+        "termo": 0.2208,
         "formula": {
-          "pt": "0,05 × 5,35 × 8,70 ÷ 10 = 0,233",
-          "en": "0.05 × 5.35 × 8.70 ÷ 10 = 0.233",
-          "es": "0,05 × 5,35 × 8,70 ÷ 10 = 0,233"
+          "pt": "0,05 × 5,35 × 8,25 ÷ 10 = 0,221",
+          "en": "0.05 × 5.35 × 8.25 ÷ 10 = 0.221",
+          "es": "0,05 × 5,35 × 8,25 ÷ 10 = 0,221"
         }
       },
       {
@@ -1513,40 +1569,36 @@
         "a": "conquista",
         "b": "morte",
         "coeficiente": 0.03,
-        "termo": 0.1444,
+        "termo": 0.137,
         "formula": {
-          "pt": "0,03 × 8,70 × 5,53 ÷ 10 = 0,144",
-          "en": "0.03 × 8.70 × 5.53 ÷ 10 = 0.144",
-          "es": "0,03 × 8,70 × 5,53 ÷ 10 = 0,144"
+          "pt": "0,03 × 8,25 × 5,53 ÷ 10 = 0,137",
+          "en": "0.03 × 8.25 × 5.53 ÷ 10 = 0.137",
+          "es": "0,03 × 8,25 × 5,53 ÷ 10 = 0,137"
         }
       }
     ],
     "formula_base": {
-      "pt": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 6,10",
-      "en": "8.70 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 5.53 × 0.25 = 6.10",
-      "es": "8,70 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 6,10"
+      "pt": "8,25 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 5,98",
+      "en": "8.25 × 0.25 + 5.35 × 0.25 + 4.80 × 0.25 + 5.53 × 0.25 = 5.98",
+      "es": "8,25 × 0,25 + 5,35 × 0,25 + 4,80 × 0,25 + 5,53 × 0,25 = 5,98"
     },
     "formula": {
-      "pt": "(6,10 + 0,701) ÷ 1,20 = 5,66",
-      "en": "(6.10 + 0.701) ÷ 1.20 = 5.66",
-      "es": "(6,10 + 0,701) ÷ 1,20 = 5,66"
+      "pt": "(5,98 + 0,681) ÷ 1,20 = 5,56",
+      "en": "(5.98 + 0.681) ÷ 1.20 = 5.56",
+      "es": "(5,98 + 0,681) ÷ 1,20 = 5,56"
     }
   },
   "selos": {
-    "selos": 3.96,
+    "selos": 3.89,
     "formula": {
-      "pt": "5,66 × 7 ÷ 10 = 3,96",
-      "en": "5.66 × 7 ÷ 10 = 3.96",
-      "es": "5,66 × 7 ÷ 10 = 3,96"
+      "pt": "5,56 × 7 ÷ 10 = 3,89",
+      "en": "5.56 × 7 ÷ 10 = 3.89",
+      "es": "5,56 × 7 ÷ 10 = 3,89"
     }
   },
   "projecao": {
-    "tendencia": 0.1534,
+    "tendencia": 0.1002,
     "serie": [
-      {
-        "ano": 2022,
-        "total": 5.318
-      },
       {
         "ano": 2023,
         "total": 5.188
@@ -1561,38 +1613,42 @@
       },
       {
         "ano": 2026,
-        "total": 5.664
+        "total": 5.555
+      },
+      {
+        "ano": 2027,
+        "total": 5.555
       }
     ],
     "situacao": "piora",
-    "ano_setimo_selo": 2055,
+    "ano_setimo_selo": 2072,
     "formula": {
-      "pt": "(10 − 5,66) ÷ 0,153 = 28,3 → 2055",
-      "en": "(10 − 5.66) ÷ 0.153 = 28.3 → 2055",
-      "es": "(10 − 5,66) ÷ 0,153 = 28,3 → 2055"
+      "pt": "(10 − 5,56) ÷ 0,100 = 44,4 → 2072",
+      "en": "(10 − 5.56) ÷ 0.100 = 44.4 → 2072",
+      "es": "(10 − 5,56) ÷ 0,100 = 44,4 → 2072"
     },
     "faixa": {
-      "de": 2053,
-      "ate": 2091,
+      "de": 2059,
+      "ate": 2104,
       "curta": {
-        "pt": "2053–2091",
-        "en": "2053–2091",
-        "es": "2053–2091"
+        "pt": "2059–2104",
+        "en": "2059–2104",
+        "es": "2059–2104"
       },
       "entre": {
-        "pt": "entre 2053 e 2091",
-        "en": "between 2053 and 2091",
-        "es": "entre 2053 y 2091"
+        "pt": "entre 2059 e 2104",
+        "en": "between 2059 and 2104",
+        "es": "entre 2059 y 2104"
       },
       "frase": {
-        "pt": "No ritmo atual, o sétimo selo se rompe entre 2053 e 2091.",
-        "en": "At the current pace, the seventh seal breaks between 2053 and 2091.",
-        "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2091."
+        "pt": "No ritmo atual, o sétimo selo se rompe entre 2059 e 2104.",
+        "en": "At the current pace, the seventh seal breaks between 2059 and 2104.",
+        "es": "Al ritmo actual, el séptimo sello se rompe entre 2059 y 2104."
       },
       "explicacao": {
-        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,068 e 0,162 ponto por ano, o que leva o sétimo selo para entre 2053 e 2091. A data central, 2055, usa a inclinação do meio (0,153).",
-        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.068 and 0.162 points a year, which puts the seventh seal between 2053 and 2091. The central date, 2055, uses the middle slope (0.153).",
-        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,068 y 0,162 punto por año, lo que lleva el séptimo sello entre 2053 y 2091. La fecha central, 2055, usa la inclinación del medio (0,153)."
+        "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,058 e 0,143 ponto por ano, o que leva o sétimo selo para entre 2059 e 2104. A data central, 2072, usa a inclinação do meio (0,100).",
+        "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.058 and 0.143 points a year, which puts the seventh seal between 2059 and 2104. The central date, 2072, uses the middle slope (0.100).",
+        "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,058 y 0,143 punto por año, lo que lleva el séptimo sello entre 2059 y 2104. La fecha central, 2072, usa la inclinación del medio (0,100)."
       }
     }
   }

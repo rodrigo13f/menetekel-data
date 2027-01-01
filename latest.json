@@ -1,38 +1,38 @@
 {
   "projeto": "Mene Tekel",
   "versao_metodologia": "1.3.0",
-  "atualizado_em": "2026-12-29",
-  "ano": 2026,
-  "selos": 3.96,
+  "atualizado_em": "2027-01-01",
+  "ano": 2027,
+  "selos": 3.89,
   "selo_atual": 4,
-  "fracao_selo_atual": 0.96,
-  "total": 5.66,
-  "tendencia_pontos_ano": 0.153,
+  "fracao_selo_atual": 0.89,
+  "total": 5.56,
+  "tendencia_pontos_ano": 0.1,
   "situacao": "piora",
-  "ano_setimo_selo": 2055,
+  "ano_setimo_selo": 2072,
   "data_exibir": "fixa",
   "faixa_setimo_selo": {
-    "de": 2053,
-    "ate": 2091,
+    "de": 2059,
+    "ate": 2104,
     "curta": {
-      "pt": "2053–2091",
-      "en": "2053–2091",
-      "es": "2053–2091"
+      "pt": "2059–2104",
+      "en": "2059–2104",
+      "es": "2059–2104"
     },
     "entre": {
-      "pt": "entre 2053 e 2091",
-      "en": "between 2053 and 2091",
-      "es": "entre 2053 y 2091"
+      "pt": "entre 2059 e 2104",
+      "en": "between 2059 and 2104",
+      "es": "entre 2059 y 2104"
     },
     "frase": {
-      "pt": "No ritmo atual, o sétimo selo se rompe entre 2053 e 2091.",
-      "en": "At the current pace, the seventh seal breaks between 2053 and 2091.",
-      "es": "Al ritmo actual, el séptimo sello se rompe entre 2053 y 2091."
+      "pt": "No ritmo atual, o sétimo selo se rompe entre 2059 e 2104.",
+      "en": "At the current pace, the seventh seal breaks between 2059 and 2104.",
+      "es": "Al ritmo actual, el séptimo sello se rompe entre 2059 y 2104."
     },
     "explicacao": {
-      "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,068 e 0,162 ponto por ano, o que leva o sétimo selo para entre 2053 e 2091. A data central, 2055, usa a inclinação do meio (0,153).",
-      "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.068 and 0.162 points a year, which puts the seventh seal between 2053 and 2091. The central date, 2055, uses the middle slope (0.153).",
-      "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,068 y 0,162 punto por año, lo que lleva el séptimo sello entre 2053 y 2091. La fecha central, 2055, usa la inclinación del medio (0,153)."
+      "pt": "O ritmo varia de um ano para outro. Medimos a inclinação entre cada par dos últimos 5 anos: metade delas fica entre 0,058 e 0,143 ponto por ano, o que leva o sétimo selo para entre 2059 e 2104. A data central, 2072, usa a inclinação do meio (0,100).",
+      "en": "The pace varies from year to year. We measure the slope between each pair of the last 5 years: half of them fall between 0.058 and 0.143 points a year, which puts the seventh seal between 2059 and 2104. The central date, 2072, uses the middle slope (0.100).",
+      "es": "El ritmo varía de un año a otro. Medimos la inclinación entre cada par de los últimos 5 años: la mitad queda entre 0,058 y 0,143 punto por año, lo que lleva el séptimo sello entre 2059 y 2104. La fecha central, 2072, usa la inclinación del medio (0,100)."
     }
   },
   "marco_quatro_cavaleiros": null,
@@ -643,13 +643,15 @@
     ]
   },
   "momento_historico": {
-    "tipo": "desde_inicio",
-    "ano": 1990
+    "tipo": "ranking",
+    "posicao": 1,
+    "inicio": 1990,
+    "anos": 38
   },
   "selos_texto": {
-    "pt": "3,96",
-    "en": "3.96",
-    "es": "3,96"
+    "pt": "3,89",
+    "en": "3.89",
+    "es": "3,89"
   },
   "apresentacao": {
     "pt": "No livro do Apocalipse, um rolo está fechado com sete selos. Ao abrir os quatro primeiros, saem quatro cavaleiros: Conquista, Guerra, Fome e Morte (Ap 6). Aqui, essa imagem é uma metáfora: os selos medem, com dados oficiais, o quanto o mundo se aproxima do colapso. Não é profecia nem previsão: o futuro depende das escolhas de hoje.",
@@ -657,47 +659,47 @@
     "es": "En el libro del Apocalipsis, un rollo está cerrado con siete sellos. Al abrir los cuatro primeros, salen cuatro jinetes: Conquista, Guerra, Hambre y Muerte (Ap 6). Aquí esa imagen es una metáfora: los sellos miden, con datos oficiales, cuánto se acerca el mundo al colapso. No es profecía ni pronóstico: el futuro depende de las decisiones de hoy."
   },
   "em_poucas_palavras": {
-    "pt": "O Mene Tekel reúne 19 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 9 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel brings together 19 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 9 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel reúne 19 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 9 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel reúne 19 indicadores oficiais de risco global (guerras, fome, doenças, clima e tecnologia) numa escala de sete selos. Zero é um mundo sem pobreza extrema, fome ou guerras, com democracia plena e clima estável; sete, todos os riscos no limite crítico. Cada selo se rompe quando o risco somado dos quatro cavaleiros chega ao nível dele, e volta a se fechar se o risco cair. No ritmo atual, um novo selo se rompe a cada 14 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel brings together 19 official indicators of global risk (war, hunger, disease, climate and technology) on a scale of seven seals. Zero is a world without extreme poverty, hunger or war, with full democracy and a stable climate; seven, every risk at its critical limit. Each seal breaks when the combined risk of the four horsemen reaches its level, and closes again if the risk falls. At the current pace, a new seal breaks every 14 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel reúne 19 indicadores oficiales de riesgo global (guerras, hambre, enfermedades, clima y tecnología) en una escala de siete sellos. Cero es un mundo sin pobreza extrema, hambre ni guerras, con democracia plena y clima estable; siete, todos los riesgos en el límite crítico. Cada sello se rompe cuando el riesgo sumado de los cuatro jinetes llega a su nivel, y vuelve a cerrarse si el riesgo baja. Al ritmo actual, un nuevo sello se rompe cada 14 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "em_poucas_palavras_curto": {
-    "pt": "O Mene Tekel mede o risco global com 19 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 9 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
-    "en": "Mene Tekel measures global risk with 19 official indicators. At the current pace, a new seal breaks every 9 years. But it has been different: between 1990 and 1999, the seals were closing.",
-    "es": "Mene Tekel mide el riesgo global con 19 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 9 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
+    "pt": "O Mene Tekel mede o risco global com 19 indicadores oficiais. No ritmo atual, um novo selo se rompe a cada 14 anos. Mas já foi diferente: entre 1990 e 1999, os selos se fechavam.",
+    "en": "Mene Tekel measures global risk with 19 official indicators. At the current pace, a new seal breaks every 14 years. But it has been different: between 1990 and 1999, the seals were closing.",
+    "es": "Mene Tekel mide el riesgo global con 19 indicadores oficiales. Al ritmo actual, un nuevo sello se rompe cada 14 años. Pero ya fue distinto: entre 1990 y 1999, los sellos se cerraban."
   },
   "resumo": {
-    "pt": "O mundo melhorou de 1990 a 2013 e piora desde então: hoje está no pior nível da série. Quem mais pesa é a Conquista: inteligência artificial, cibersegurança e o recuo da democracia. Mas não está escrito: se o mundo voltasse ao ritmo de 1990–1999, os selos começariam a se fechar.",
-    "en": "The world improved from 1990 to 2013 and has been getting worse since: today it is at the worst level of the series. Conquest weighs the most: artificial intelligence, cybersecurity and democratic backsliding. But it is not written: if the world returned to the pace of 1990–1999, the seals would begin to close.",
-    "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy está en el peor nivel de la serie. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
+    "pt": "O mundo melhorou de 1990 a 2013 e piora desde então: hoje é o 1º ano mais crítico desde 1990. Quem mais pesa é a Conquista: inteligência artificial, cibersegurança e o recuo da democracia. Mas não está escrito: se o mundo voltasse ao ritmo de 1990–1999, os selos começariam a se fechar.",
+    "en": "The world improved from 1990 to 2013 and has been getting worse since: today is the 1st most critical year since 1990. Conquest weighs the most: artificial intelligence, cybersecurity and democratic backsliding. But it is not written: if the world returned to the pace of 1990–1999, the seals would begin to close.",
+    "es": "El mundo mejoró de 1990 a 2013 y empeora desde entonces: hoy es el 1.º año más crítico desde 1990. Lo que más pesa es la Conquista: inteligencia artificial, ciberseguridad y el retroceso de la democracia. Pero no está escrito: si el mundo volviera al ritmo de 1990–1999, los sellos empezarían a cerrarse."
   },
   "ritmo": {
-    "tendencia_pontos_ano": 0.153,
-    "anos_por_selo": 9.3,
+    "tendencia_pontos_ano": 0.1,
+    "anos_por_selo": 14.3,
     "comparacao_desde": 2023,
     "frase": {
-      "pt": "No ritmo atual, um novo selo se rompe a cada 9 anos.",
-      "en": "At the current pace, a new seal breaks every 9 years.",
-      "es": "Al ritmo actual, un nuevo sello se rompe cada 9 años."
+      "pt": "No ritmo atual, um novo selo se rompe a cada 14 anos.",
+      "en": "At the current pace, a new seal breaks every 14 years.",
+      "es": "Al ritmo actual, un nuevo sello se rompe cada 14 años."
     }
   },
   "cenarios": [
     {
       "id": "atual",
-      "de": 2022,
-      "ate": 2026,
-      "tendencia_pontos_ano": 0.153,
+      "de": 2023,
+      "ate": 2027,
+      "tendencia_pontos_ano": 0.1,
       "situacao": "piora",
-      "ano_setimo_selo": 2055,
+      "ano_setimo_selo": 2072,
       "ritmo": {
-        "pt": "um novo selo se rompe a cada 9 anos",
-        "en": "a new seal breaks every 9 years",
-        "es": "un nuevo sello se rompe cada 9 años"
+        "pt": "um novo selo se rompe a cada 14 anos",
+        "en": "a new seal breaks every 14 years",
+        "es": "un nuevo sello se rompe cada 14 años"
       },
       "titulo": {
-        "pt": "Ritmo atual (2022–2026)",
-        "en": "Current pace (2022–2026)",
-        "es": "Ritmo actual (2022–2026)"
+        "pt": "Ritmo atual (2023–2027)",
+        "en": "Current pace (2023–2027)",
+        "es": "Ritmo actual (2023–2027)"
       },
       "contexto": {
         "pt": "o mundo está piorando",
@@ -711,7 +713,7 @@
       "ate": 2019,
       "tendencia_pontos_ano": 0.05,
       "situacao": "piora",
-      "ano_setimo_selo": 2114,
+      "ano_setimo_selo": 2117,
       "ritmo": {
         "pt": "um novo selo se rompe a cada 29 anos",
         "en": "a new seal breaks every 29 years",
@@ -754,8 +756,8 @@
   ],
   "cavaleiros": {
     "conquista": {
-      "nota": 8.7,
-      "cobertura": 0.33,
+      "nota": 8.25,
+      "cobertura": 0.0,
       "nome": {
         "pt": "Conquista",
         "en": "Conquest",
@@ -776,11 +778,11 @@
         "nota": 8.5
       },
       "mais_subiu": {
-        "indicador": "conquista.cves",
-        "desde": 2021,
-        "de": 6.25,
-        "para": 9.78,
-        "subiu": 3.53,
+        "indicador": "conquista.incidentes",
+        "desde": 2022,
+        "de": 5.57,
+        "para": 8.0,
+        "subiu": 2.43,
         "informativo": false
       },
       "indicadores": [
@@ -793,7 +795,7 @@
     },
     "guerra": {
       "nota": 5.35,
-      "cobertura": 0.4,
+      "cobertura": 0.0,
       "nome": {
         "pt": "Guerra",
         "en": "War",
@@ -815,10 +817,10 @@
       },
       "mais_subiu": {
         "indicador": "guerra.gasto_militar",
-        "desde": 2021,
-        "de": 0.24,
+        "desde": 2022,
+        "de": 0.54,
         "para": 2.46,
-        "subiu": 2.22,
+        "subiu": 1.92,
         "informativo": false
       },
       "indicadores": [
@@ -831,7 +833,7 @@
     },
     "fome": {
       "nota": 4.8,
-      "cobertura": 0.25,
+      "cobertura": 0.0,
       "nome": {
         "pt": "Fome",
         "en": "Famine",
@@ -851,14 +853,7 @@
         "indicador": "fome.fpi",
         "nota": 6.49
       },
-      "mais_subiu": {
-        "indicador": "fome.crise_aguda",
-        "desde": 2021,
-        "de": 8.26,
-        "para": 8.88,
-        "subiu": 0.62,
-        "informativo": false
-      },
+      "mais_subiu": null,
       "indicadores": [
         "fome.crise_aguda",
         "fome.fpi",
@@ -868,7 +863,7 @@
     },
     "morte": {
       "nota": 5.53,
-      "cobertura": 0.57,
+      "cobertura": 0.0,
       "nome": {
         "pt": "Morte",
         "en": "Death",
@@ -890,10 +885,10 @@
       },
       "mais_subiu": {
         "indicador": "morte.ambiente.temperatura",
-        "desde": 2021,
-        "de": 5.74,
+        "desde": 2022,
+        "de": 5.95,
         "para": 8.06,
-        "subiu": 2.32,
+        "subiu": 2.1,
         "informativo": false
       },
       "indicadores": [
@@ -925,7 +920,7 @@
       "peso": 0.0,
       "informativo": true,
       "nota": 8.36,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-01-01",
       "ultimo_dado_texto": {
         "pt": "2026",
@@ -940,6 +935,7 @@
       },
       "etiquetas": [
         "informativo",
+        "estimado",
         "regra",
         "escala_log"
       ],
@@ -994,27 +990,23 @@
       "licenca": "Domínio público (governo dos EUA)",
       "peso": 0.5,
       "informativo": false,
-      "nota": 9.78,
-      "estimado": false,
+      "nota": 8.0,
+      "estimado": true,
       "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
         "pt": "novembro de 2026",
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "valor": 116785.090909,
+      "valor": 48151.0,
       "valor_formatado": {
-        "pt": "116.785 CVEs no ano",
-        "en": "116,785 CVEs in the year",
-        "es": "116.785 CVE en el año"
-      },
-      "valor_parcial": {
-        "pt": "projeção para o ano inteiro, com dados de jan a nov",
-        "en": "full-year projection, with data from Jan to Nov",
-        "es": "proyección para el año completo, con datos de ene a nov"
+        "pt": "48.151 CVEs no ano",
+        "en": "48,151 CVEs in the year",
+        "es": "48.151 CVE en el año"
       },
       "etiquetas": [
         "meio_peso",
+        "estimado",
         "historica",
         "escala_log"
       ],
@@ -1039,9 +1031,9 @@
           "valor": 48150.999994
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 1999: 894 CVEs no ano (1999). Até 2025, o pior foi 48.151 CVEs no ano (2025); a nota 10 fica um pouco além dele. Escala logarítmica. Hoje já passou desse nível. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 1999: 894 CVEs in the year (1999). Up to 2025, the worst was 48,151 CVEs in the year (2025); a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 1999: 894 CVE en el año (1999). Hasta 2025, el peor fue 48.151 CVE en el año (2025); la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 1999: 894 CVEs no ano (1999). Até 2026, o pior foi 48.151 CVEs no ano (2025); a nota 10 fica um pouco além dele. Escala logarítmica. Hoje já passou desse nível. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 1999: 894 CVEs in the year (1999). Up to 2026, the worst was 48,151 CVEs in the year (2025); a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 1999: 894 CVE en el año (1999). Hasta 2026, el peor fue 48.151 CVE en el año (2025); la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {
@@ -1172,9 +1164,9 @@
           "ano": 2025
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 2012, alcançado em 2013. Até 2025, o pior foi em 2025; a nota 10 fica um pouco além dele. Escala logarítmica. Hoje já passou desse nível. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 2012, reached in 2013. Up to 2025, the worst was in 2025; a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 2012, alcanzado en 2013. Hasta 2025, el peor fue en 2025; la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 2012, alcançado em 2013. Até 2026, o pior foi em 2025; a nota 10 fica um pouco além dele. Escala logarítmica. Hoje já passou desse nível. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 2012, reached in 2013. Up to 2026, the worst was in 2025; a score of 10 sits a little beyond it. Logarithmic scale. Today it is already beyond that level. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 2012, alcanzado en 2013. Hasta 2026, el peor fue en 2025; la nota 10 queda un poco más allá. Escala logarítmica. Hoy ya superó ese nivel. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {
@@ -1210,27 +1202,23 @@
       "licenca": "CC0 1.0",
       "peso": 0.0,
       "informativo": true,
-      "nota": 3.68,
-      "estimado": false,
-      "ultimo_dado": "2026-11-01",
+      "nota": 4.62,
+      "estimado": true,
+      "ultimo_dado": "2026-12-01",
       "ultimo_dado_texto": {
-        "pt": "novembro de 2026",
-        "en": "November 2026",
-        "es": "noviembre de 2026"
+        "pt": "dezembro de 2026",
+        "en": "December 2026",
+        "es": "diciembre de 2026"
       },
-      "valor": 355.636364,
+      "valor": 399.0,
       "valor_formatado": {
-        "pt": "356 falhas exploradas no ano",
-        "en": "356 exploited flaws in the year",
-        "es": "356 fallas explotadas en el año"
-      },
-      "valor_parcial": {
-        "pt": "projeção para o ano inteiro, com dados de jan a nov",
-        "en": "full-year projection, with data from Jan to Nov",
-        "es": "proyección para el año completo, con datos de ene a nov"
+        "pt": "399 falhas exploradas no ano",
+        "en": "399 exploited flaws in the year",
+        "es": "399 fallas explotadas en el año"
       },
       "etiquetas": [
         "informativo",
+        "estimado",
         "historica"
       ],
       "peso_no_cavaleiro": 0.0,
@@ -1254,9 +1242,9 @@
           "valor": 554.96
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 2022: 186 falhas exploradas no ano (2024). Até 2025, o pior foi 555 falhas exploradas no ano; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 2022: 186 exploited flaws in the year (2024). Up to 2025, the worst was 555 exploited flaws in the year; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 2022: 186 fallas explotadas en el año (2024). Hasta 2025, el peor fue 555 fallas explotadas en el año; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 2022: 186 falhas exploradas no ano (2024). Até 2026, o pior foi 555 falhas exploradas no ano; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 2022: 186 exploited flaws in the year (2024). Up to 2026, the worst was 555 exploited flaws in the year; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 2022: 186 fallas explotadas en el año (2024). Hasta 2026, el peor fue 555 fallas explotadas en el año; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {
@@ -1350,19 +1338,15 @@
       "peso": 1.0,
       "informativo": false,
       "nota": 6.49,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
         "pt": "novembro de 2026",
         "en": "November 2026",
         "es": "noviembre de 2026"
       },
-      "valor_parcial": {
-        "pt": "média de jan a nov",
-        "en": "average from Jan to Nov",
-        "es": "promedio de ene a nov"
-      },
       "etiquetas": [
+        "estimado",
         "historica"
       ],
       "peso_no_cavaleiro": 0.286,
@@ -1377,9 +1361,9 @@
           "ano": 2022
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 1990, alcançado em 2000. Até 2025, o pior foi em 2022; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 1990, reached in 2000. Up to 2025, the worst was in 2022; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 1990, alcanzado en 2000. Hasta 2025, el peor fue en 2022; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 1990, alcançado em 2000. Até 2026, o pior foi em 2022; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 1990, reached in 2000. Up to 2026, the worst was in 2022; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 1990, alcanzado en 2000. Hasta 2026, el peor fue en 2022; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {
@@ -1623,7 +1607,7 @@
       "peso": 1.0,
       "informativo": false,
       "nota": 8.08,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-01-01",
       "ultimo_dado_texto": {
         "pt": "meados de 2026",
@@ -1642,6 +1626,7 @@
         "es": "situación en junio de 2026 (informe semestral); la cifra del año completo sale en junio de 2027"
       },
       "etiquetas": [
+        "estimado",
         "meta"
       ],
       "peso_no_cavaleiro": 0.2,
@@ -1734,9 +1719,9 @@
           "valor": 3.320773
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 1990: 2,11% do PIB. Até 2025, o pior foi 3,32% do PIB; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 1990: 2.11% of GDP. Up to 2025, the worst was 3.32% of GDP; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 1990: 2,11% del PIB. Hasta 2025, el peor fue 3,32% del PIB; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 1990: 2,11% do PIB. Até 2026, o pior foi 3,32% do PIB; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 1990: 2.11% of GDP. Up to 2026, the worst was 3.32% of GDP; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 1990: 2,11% del PIB. Hasta 2026, el peor fue 3,32% del PIB; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {
@@ -1843,7 +1828,7 @@
       "peso": 1.0,
       "informativo": false,
       "nota": 1.66,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-01-01",
       "ultimo_dado_texto": {
         "pt": "2026",
@@ -1857,6 +1842,7 @@
         "es": "12.187 ojivas"
       },
       "etiquetas": [
+        "estimado",
         "meta"
       ],
       "peso_no_cavaleiro": 0.2,
@@ -1980,7 +1966,7 @@
       "peso": 0.5,
       "informativo": false,
       "nota": 8.77,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
         "pt": "novembro de 2026",
@@ -1993,13 +1979,9 @@
         "en": "429.2 ppm of CO₂",
         "es": "429,2 ppm de CO₂"
       },
-      "valor_parcial": {
-        "pt": "média de jan a nov",
-        "en": "average from Jan to Nov",
-        "es": "promedio de ene a nov"
-      },
       "etiquetas": [
         "meio_peso",
+        "estimado",
         "limite"
       ],
       "peso_no_cavaleiro": 0.083,
@@ -2117,7 +2099,7 @@
       "peso": 0.5,
       "informativo": false,
       "nota": 7.13,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-12-01",
       "ultimo_dado_texto": {
         "pt": "dezembro de 2026",
@@ -2132,6 +2114,7 @@
       },
       "etiquetas": [
         "meio_peso",
+        "estimado",
         "regra"
       ],
       "peso_no_cavaleiro": 0.083,
@@ -2186,7 +2169,7 @@
       "peso": 1.0,
       "informativo": false,
       "nota": 8.06,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-11-01",
       "ultimo_dado_texto": {
         "pt": "novembro de 2026",
@@ -2199,12 +2182,8 @@
         "en": "1.31 °C",
         "es": "1,31 °C"
       },
-      "valor_parcial": {
-        "pt": "média de jan a nov",
-        "en": "average from Jan to Nov",
-        "es": "promedio de ene a nov"
-      },
       "etiquetas": [
+        "estimado",
         "limite"
       ],
       "peso_no_cavaleiro": 0.167,
@@ -2259,7 +2238,7 @@
       "peso": 1.0,
       "informativo": false,
       "nota": 5.32,
-      "estimado": false,
+      "estimado": true,
       "ultimo_dado": "2026-12-01",
       "ultimo_dado_texto": {
         "pt": "dezembro de 2026",
@@ -2273,6 +2252,7 @@
         "es": "1,62 emergencias activas por día"
       },
       "etiquetas": [
+        "estimado",
         "meta"
       ],
       "peso_no_cavaleiro": 0.167,
@@ -2365,9 +2345,9 @@
           "valor": 32.434303
         },
         "explicacao": {
-          "pt": "0 = o melhor nível desde 2000: 18,3% das mortes. Até 2025, o pior foi 32,4% das mortes; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
-          "en": "0 = the best level since 2000: 18.3% of deaths. Up to 2025, the worst was 32.4% of deaths; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
-          "es": "0 = el mejor nivel desde 2000: 18,3% de las muertes. Hasta 2025, el peor fue 32,4% de las muertes; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
+          "pt": "0 = o melhor nível desde 2000: 18,3% das mortes. Até 2026, o pior foi 32,4% das mortes; a nota 10 fica um pouco além dele. Nota baixa quer dizer o melhor que já estivemos, não problema resolvido.",
+          "en": "0 = the best level since 2000: 18.3% of deaths. Up to 2026, the worst was 32.4% of deaths; a score of 10 sits a little beyond it. A low score means the best we have ever been, not a solved problem.",
+          "es": "0 = el mejor nivel desde 2000: 18,3% de las muertes. Hasta 2026, el peor fue 32,4% de las muertes; la nota 10 queda un poco más allá. Una nota baja significa lo mejor que hemos estado, no un problema resuelto."
         }
       },
       "sobre": {

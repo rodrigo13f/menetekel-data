@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2027-01-01",
+  "atualizado_em": "2027-01-02",
   "eventos": [
+    {
+      "tipo": "dados",
+      "data": "2027-01-02",
+      "selos_antes": 3.89,
+      "selos_depois": 3.93,
+      "ano_setimo_selo_antes": 2072,
+      "ano_setimo_selo_depois": 2069,
+      "tendencia_antes": 0.1,
+      "tendencia_depois": 0.107,
+      "itens": [
+        {
+          "indicador": "morte.peste.emergencias",
+          "novos_periodos": 1,
+          "ultimo_periodo": "2027-01-01",
+          "correcoes": 0,
+          "cavaleiro": "morte"
+        }
+      ],
+      "delta_selos": 0.04
+    },
     {
       "tipo": "dados",
       "data": "2027-01-01",
